@@ -1,0 +1,2 @@
+Fileject was installed with the MSI for a single user.
+Settings and sites are kept in this folder, updates replace the exe itself.

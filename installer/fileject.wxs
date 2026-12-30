@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  MSI for a single user, built by make-release.ps1 with WiX 5. No admin rights needed.
+  Variables: Version, Src (folder with Fileject.exe and the texts), Icon
+  Installs to %LOCALAPPDATA%\Programs\Fileject. Settings and sites are kept next to the exe, as in the portable zip.
+  user-installed.txt only tells the program how it was installed (USER_MARKER in src/edition.rs).
+-->
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="Fileject" Manufacturer="DarkParad0xum" Version="$(Version)" UpgradeCode="77AAE607-497D-4485-9F2D-4AEC9CC89F31"
+           Scope="perUser" Language="1033" Codepage="1252" Compressed="yes">
+    <SummaryInformation Description="Fileject, FTP, SFTP and WebDAV client" Manufacturer="DarkParad0xum" />
+    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="A newer version of Fileject is already installed." />
+    <MediaTemplate EmbedCab="yes" CompressionLevel="high" />
+
+    <Icon Id="fileject.ico" SourceFile="$(Icon)" />
+    <Property Id="ARPPRODUCTICON" Value="fileject.ico" />
+    <Property Id="ARPNOMODIFY" Value="1" />
+    <Property Id="ARPURLINFOABOUT" Value="https://github.com/DarkParad0xum/Fileject" />
+
+    <!-- Program Files is not redirected for per-user installations, so the folder is spelled out -->
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="UserPrograms" Name="Programs">
+        <Directory Id="INSTALLFOLDER" Name="Fileject" />
+      </Directory>
+    </StandardDirectory>
+
+    <ComponentGroup Id="Program" Directory="INSTALLFOLDER">
+      <Component Id="Exe">
+        <File Id="FilejectExe" Source="$(Src)\Fileject.exe" KeyPath="yes" />
+        <!-- left behind by the built-in updater -->
+        <RemoveFile Id="UpdOld" Name="Fileject.exe.old*" On="uninstall" />
+        <RemoveFile Id="UpdNew" Name="Fileject.exe.new" On="uninstall" />
+        <RemoveFolder Id="RmInstall" On="uninstall" />
+      </Component>
+      <File Id="Readme" Source="$(Src)\README.txt" />
+      <File Id="Changelog" Source="$(Src)\CHANGELOG.md" />
+      <File Id="Licenses" Source="$(Src)\LICENSES.txt" />
+      <Component Id="UserInstalled">
+        <File Id="UserMarker" Source="$(sys.SOURCEFILEDIR)user-installed.txt" KeyPath="yes" />
+      </Component>
+    </ComponentGroup>
+
+    <StandardDirectory Id="ProgramMenuFolder">
+      <Component Id="StartMenu">
+        <Shortcut Id="StartFileject" Name="Fileject" Description="FTP, SFTP and WebDAV client" Target="[#FilejectExe]" WorkingDirectory="INSTALLFOLDER" />
+        <RegistryValue Root="HKMU" Key="Software\Fileject\Installer" Name="StartMenu" Type="integer" Value="1" KeyPath="yes" />
+      </Component>
+    </StandardDirectory>
+
+    <Feature Id="Main" Title="Fileject">
+      <ComponentGroupRef Id="Program" />
+      <ComponentRef Id="StartMenu" />
+    </Feature>
+  </Package>
+</Wix>

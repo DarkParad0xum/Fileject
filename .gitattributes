@@ -1,0 +1,3 @@
+# Testschluessel werden byteweise mit puttygen verglichen: Zeilenenden nie umwandeln
+testdata/ssh-key/** -text
+src/sshkeys/testdata/* -text

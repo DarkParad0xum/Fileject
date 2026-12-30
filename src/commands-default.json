@@ -1,0 +1,466 @@
+[
+  {
+    "name": "",
+    "cmds": []
+  },
+  {
+    "name": "glFTPd",
+    "cmds": [],
+    "groups": [
+      {
+        "name": "Accounts",
+        "cmds": [
+          {
+            "name": "Create user",
+            "lines": "SITE ADDUSER %d[User] %d[Password] %d[ident@host]"
+          },
+          {
+            "name": "Create user in a group",
+            "lines": "SITE GADDUSER %d[Group] %d[User] %d[Password] %d[ident@host]"
+          },
+          {
+            "name": "Rename user",
+            "lines": "SITE RENUSER %d[User] %d[New name]"
+          },
+          {
+            "name": "New password",
+            "lines": "SITE CHPASS %d[User] %d[Password]"
+          },
+          {
+            "name": "Edit a field",
+            "lines": "SITE CHANGE %d[User] %d[Field, for example ratio] %d[Value]"
+          },
+          {
+            "name": "Set or clear flags",
+            "lines": "SITE CHANGE %d[User] flags %d[For example +3 or -3]"
+          },
+          {
+            "name": "Join or leave groups",
+            "lines": "SITE CHGRP %d[User] %d[Groups]"
+          },
+          {
+            "name": "Group admin on or off",
+            "lines": "SITE CHGADMIN %d[User] %d[Group]"
+          },
+          {
+            "name": "Allow address",
+            "lines": "SITE ADDIP %d[User] %d[ident@host]"
+          },
+          {
+            "name": "Remove address",
+            "lines": "SITE DELIP %d[User] %d[ident@host or number]"
+          },
+          {
+            "name": "Delete user",
+            "lines": "SITE DELUSER %d[User]"
+          },
+          {
+            "name": "Restore user",
+            "lines": "SITE READD %d[User (empty: list deleted users)]"
+          },
+          {
+            "name": "Remove deleted users for good",
+            "lines": "SITE PURGE %d[User (empty: ALL deleted users)]"
+          }
+        ],
+        "groups": [
+          {
+            "name": "Look up",
+            "cmds": [
+              {
+                "name": "List users",
+                "lines": "SITE USERS %d[name*, flag or =group (empty: all)]"
+              },
+              {
+                "name": "User details",
+                "lines": "SITE USER %d[User]"
+              },
+              {
+                "name": "User file",
+                "lines": "SITE SHOW %d[User]"
+              },
+              {
+                "name": "Flags",
+                "lines": "SITE FLAGS %d[User]"
+              },
+              {
+                "name": "Statistics",
+                "lines": "SITE STATS %d[User (empty: yourself)]"
+              },
+              {
+                "name": "Last seen",
+                "lines": "SITE SEEN %d[User]"
+              }
+            ]
+          },
+          {
+            "name": "Credits",
+            "cmds": [
+              {
+                "name": "Give",
+                "lines": "SITE GIVE %d[User] %d[Amount in KB, or with M, G, T] %d[Message]"
+              },
+              {
+                "name": "Take away",
+                "lines": "SITE TAKE %d[User] %d[Amount in KB, or with M, G, T] %d[Message]"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Groups",
+        "cmds": [
+          {
+            "name": "List groups",
+            "lines": "SITE GROUPS"
+          },
+          {
+            "name": "Group details",
+            "lines": "SITE GINFO %d[Group]"
+          },
+          {
+            "name": "Create group",
+            "lines": "SITE GRPADD %d[Group] %d[Description]"
+          },
+          {
+            "name": "Set description",
+            "lines": "SITE GRPNFO %d[Group] %d[Description]"
+          },
+          {
+            "name": "Limit logins",
+            "lines": "SITE GRPCHANGE %d[Group] max_logins %d[Number]"
+          },
+          {
+            "name": "Rename group",
+            "lines": "SITE GRPREN %d[Group] %d[New name]"
+          },
+          {
+            "name": "Delete group",
+            "lines": "SITE GRPDEL %d[Group]"
+          }
+        ]
+      },
+      {
+        "name": "Releases",
+        "cmds": [
+          {
+            "name": "Newest folders",
+            "lines": "SITE NEW %d[How many]"
+          },
+          {
+            "name": "Find folder",
+            "lines": "SITE SEARCH %d[Words]"
+          },
+          {
+            "name": "Find folder in the dupe list",
+            "lines": "SITE DUPE %d[Words]"
+          },
+          {
+            "name": "Find file in the dupe list",
+            "lines": "SITE FDUPE %d[File name]"
+          },
+          {
+            "name": "Remove from the dupe list",
+            "lines": "SITE UNDUPE %d[File name, * allowed]"
+          },
+          {
+            "name": "Add folder to the index",
+            "lines": "SITE UPDATE %f"
+          },
+          {
+            "name": "Nuke",
+            "lines": "SITE NUKE {%f} %d[Multiplier] %d[Reason]\nLIST -al"
+          },
+          {
+            "name": "Undo nuke",
+            "lines": "SITE UNNUKE {%d[Folder without the nuke prefix|%f]} %d[Reason]\nLIST -al"
+          },
+          {
+            "name": "List nukes",
+            "lines": "SITE NUKES"
+          },
+          {
+            "name": "List undone nukes",
+            "lines": "SITE UNNUKES"
+          },
+          {
+            "name": "Permissions",
+            "lines": "SITE CHMOD %d[Mode, for example 755] %f\nLIST -al"
+          },
+          {
+            "name": "Wipe with subfolders",
+            "lines": "SITE WIPE -r %f\nLIST -al"
+          }
+        ]
+      },
+      {
+        "name": "Requests",
+        "cmds": [
+          {
+            "name": "Show requests",
+            "lines": "SITE REQUEST"
+          },
+          {
+            "name": "New request",
+            "lines": "SITE REQUEST %d[Request]\nLIST -al"
+          },
+          {
+            "name": "Mark as filled",
+            "lines": "SITE REQFILLED %d[Number]\nLIST -al"
+          }
+        ]
+      },
+      {
+        "name": "Sessions",
+        "cmds": [
+          {
+            "name": "Who is online",
+            "lines": "SITE WHO"
+          },
+          {
+            "name": "Who is online, in detail",
+            "lines": "SITE SWHO"
+          },
+          {
+            "name": "Recent logins",
+            "lines": "SITE LASTON"
+          },
+          {
+            "name": "Disconnect user",
+            "lines": "SITE KICK %d[User]"
+          },
+          {
+            "name": "End process",
+            "lines": "SITE KILL %d[Process ID]"
+          }
+        ]
+      },
+      {
+        "name": "Messages",
+        "cmds": [
+          {
+            "name": "Read",
+            "lines": "SITE MSG READ"
+          },
+          {
+            "name": "Write",
+            "lines": "SITE MSG %d[User, =group or *] %d[Message]"
+          },
+          {
+            "name": "Empty the trash",
+            "lines": "SITE MSG PURGE"
+          },
+          {
+            "name": "Read one-liners",
+            "lines": "SITE ONEL"
+          },
+          {
+            "name": "Add one-liner",
+            "lines": "SITE ONEL %d[Text]"
+          }
+        ]
+      },
+      {
+        "name": "My account",
+        "cmds": [
+          {
+            "name": "Change password",
+            "lines": "SITE PASSWD %d[New password]"
+          },
+          {
+            "name": "Show tagline",
+            "lines": "SITE TAGLINE"
+          },
+          {
+            "name": "Set tagline",
+            "lines": "SITE TAGLINE %d[Text]"
+          },
+          {
+            "name": "Show flags",
+            "lines": "SITE FLAGS"
+          },
+          {
+            "name": "Show idle limit",
+            "lines": "SITE IDLE"
+          },
+          {
+            "name": "Set idle limit",
+            "lines": "SITE IDLE %d[Seconds]"
+          },
+          {
+            "name": "Colors on",
+            "lines": "SITE COLOR on"
+          },
+          {
+            "name": "Colors off",
+            "lines": "SITE COLOR off"
+          },
+          {
+            "name": "X-DUPE on",
+            "lines": "SITE XDUPE 3"
+          },
+          {
+            "name": "X-DUPE off",
+            "lines": "SITE XDUPE 0"
+          }
+        ]
+      },
+      {
+        "name": "Rankings",
+        "cmds": [
+          {
+            "name": "Most nuked users",
+            "lines": "SITE NUKETOP"
+          },
+          {
+            "name": "Traffic",
+            "lines": "SITE TRAFFIC"
+          }
+        ],
+        "groups": [
+          {
+            "name": "Users, upload",
+            "cmds": [
+              {
+                "name": "Today",
+                "lines": "SITE DAYUP"
+              },
+              {
+                "name": "This week",
+                "lines": "SITE WKUP"
+              },
+              {
+                "name": "This month",
+                "lines": "SITE MONTHUP"
+              },
+              {
+                "name": "All time",
+                "lines": "SITE ALUP"
+              }
+            ]
+          },
+          {
+            "name": "Users, download",
+            "cmds": [
+              {
+                "name": "Today",
+                "lines": "SITE DAYDN"
+              },
+              {
+                "name": "This week",
+                "lines": "SITE WKDN"
+              },
+              {
+                "name": "This month",
+                "lines": "SITE MONTHDN"
+              },
+              {
+                "name": "All time",
+                "lines": "SITE ALDN"
+              }
+            ]
+          },
+          {
+            "name": "Groups, upload",
+            "cmds": [
+              {
+                "name": "Today",
+                "lines": "SITE GPDAYUP"
+              },
+              {
+                "name": "This week",
+                "lines": "SITE GPWK"
+              },
+              {
+                "name": "This month",
+                "lines": "SITE GPMONTHUP"
+              },
+              {
+                "name": "All time",
+                "lines": "SITE GPAL"
+              }
+            ]
+          },
+          {
+            "name": "Groups, download",
+            "cmds": [
+              {
+                "name": "Today",
+                "lines": "SITE GPDAYDN"
+              },
+              {
+                "name": "This week",
+                "lines": "SITE GPWD"
+              },
+              {
+                "name": "This month",
+                "lines": "SITE GPMONTHDN"
+              },
+              {
+                "name": "All time",
+                "lines": "SITE GPAD"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Server",
+        "cmds": [
+          {
+            "name": "Help",
+            "lines": "SITE HELP"
+          },
+          {
+            "name": "Version",
+            "lines": "SITE VERS"
+          },
+          {
+            "name": "Time",
+            "lines": "SITE TIME"
+          },
+          {
+            "name": "Status line",
+            "lines": "SITE STAT"
+          },
+          {
+            "name": "Welcome message",
+            "lines": "SITE WELCOME"
+          },
+          {
+            "name": "Folder aliases",
+            "lines": "SITE ALIAS"
+          },
+          {
+            "name": "Search path for folders",
+            "lines": "SITE CDPATH"
+          }
+        ],
+        "groups": [
+          {
+            "name": "Logs",
+            "cmds": [
+              {
+                "name": "Logins",
+                "lines": "SITE LOGINS %d[Days back (empty: all)]"
+              },
+              {
+                "name": "Errors",
+                "lines": "SITE ERRLOG %d[Days back (empty: all)]"
+              },
+              {
+                "name": "System",
+                "lines": "SITE SYSLOG %d[Days back (empty: all)]"
+              },
+              {
+                "name": "Requests",
+                "lines": "SITE REQLOG %d[Days back (empty: all)]"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

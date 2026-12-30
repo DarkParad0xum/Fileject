@@ -1,0 +1,2584 @@
+[UTF8/MIXED]
+[Options]
+NAME=Dutch
+VER=2
+REV=1
+AUTH=Fileject
+
+[Strings]
+; %d Object(s) found.
+ACEB3C4F=%d object(en) gevonden.
+; %s could not be read: %s
+182194F0=%s kan niet worden gelezen: %s
+; %s File
+4177DF1C=%s bestand
+; %s Files
+0F4EE49B=%s bestanden
+; %s Folder
+99C1D1F5=%s map
+; %s Folders
+D6400849=%s mappen
+; %s Free
+80C628C4=%s vrij
+; %s handshake completed
+073A7023=%s-handshake voltooid
+; %s is already the new version
+85585A45=%s is al de nieuwe versie
+; %s is still stored as %s
+D7AA0DEC=%s is nog opgeslagen als %s
+; %s occurs twice
+A018BE6B=%s komt twee keer voor
+; %s Total
+CB54459C=%s totaal
+; %s was not replaced: %s
+CFCDC3E4=%s is niet vervangen: %s
+; %s was not written: %s
+3257DAD2=%s is niet geschreven: %s
+; %s. Not everything could be restored: %s
+CF072557=%s. Niet alles kon worden hersteld: %s
+; &Add
+9E0BC3EB=&Toevoegen
+; &Anonymous
+07006042=A&noniem
+; &Apply
+DAFB138E=Toe&passen
+; &Calculate Used Site Space
+EC234AA9=&Gebruikte siteruimte berekenen
+; &Cancel
+D179B23F=&Annuleren
+; &Close
+74D51E55=&Sluiten
+; &Commands
+11884194=&Opdrachten
+; &Connect
+7C25AB45=&Verbinden
+; &Connection Type
+667DEC86=Verbindings&type
+; &Details
+7ACC59D0=&Details
+; &Directory
+8349C936=&Map
+; &Disconnect
+A943D44F=Ver&breken
+; &Edit Commands
+3F4B9E89=Opdrachten &bewerken
+; &Edit on server
+A04805D2=Op server be&werken
+; &Export
+C5E361D9=&Exporteren
+; &File
+854A6B8B=&Bestand
+; &General
+C6C36410=&Algemeen
+; &Graph
+6E919A4D=&Grafiek
+; &Help
+01520137=&Help
+; &Horizontal
+FA7A9B90=&Horizontaal
+; &Import Sites
+15EB5A80=Sites &importeren
+; &Invert Selection
+26CBE753=Selectie &omkeren
+; &Load
+2CD3B986=&Laden
+; &Login Type
+38659B92=Aan&meldtype
+; &No
+7076FD02=&Nee
+; &Options
+D8DFA8DD=O&pties
+; &Paste
+FB82E709=&Plakken
+; &Queue
+1829E0F2=&Wachtrij
+; &Raw Command (quote)
+DF8FE4DB=&Raw-opdracht (QUOTE)
+; &Replace
+0477761F=&Vervangen
+; &Sites
+DBD435F2=&Sites
+; &Tools
+8D2E41E6=E&xtra
+; &Transfer
+CB82F178=Over&dragen
+; &User Name
+3A236703=&Gebruikersnaam
+; &View
+F728F615=B&eeld
+; &Yes
+16F685A5=&Ja
+; (auto detect)
+3B9FEFCB=(automatisch herkennen)
+; (default)
+3C3D0DD8=(standaard)
+; (none)
+070BE925=(geen)
+; .pub does not match
+1DA18174=.pub komt niet overeen
+; .pub is missing
+CD4232C5=.pub ontbreekt
+; 0 means unlimited
+516EC149=0 betekent onbeperkt
+; A different key was accepted for this server before. This can be maintenance on the server or someone intercepting the connection. Only continue if you know why it changed.
+8A1BAFE5=Voor deze server is eerder een andere sleutel geaccepteerd. Dat kan onderhoud aan de server zijn, of iemand die de verbinding onderschept. Ga alleen verder als u weet waarom de sleutel is gewijzigd.
+; A program by
+54E24724=Een programma van
+; A semicolon separates several commands
+889F0E9D=Een puntkomma scheidt meerdere opdrachten
+; Abort
+3B749B20=Afbreken
+; Aborted
+E1D57D46=Afgebroken
+; About
+74350DE7=Info
+; About Fileject
+1745CC71=Over Fileject
+; Accept once
+546AC73A=Eenmalig accepteren
+; Access violation
+A674F471=Toegangsfout
+; Account
+B28B6F38=Account
+; Action
+406089A4=Actie
+; Activate Fileject window on connect
+D0F46C6A=Fileject-venster activeren bij verbinden
+; Active
+4CB2F934=Actief
+; Active Edits
+4354FA01=Actieve bewerkingen
+; Active Mode (PORT)
+BC2F54F5=Actieve modus (PORT)
+; Add
+C5573507=Toevoegen
+; Add Bookmark
+2CD5D1C1=Bladwijzer toevoegen
+; Add file type
+73C2E346=Bestandstype toevoegen
+; Add or remove further key folders
+886BFD4A=Meer sleutelmappen toevoegen of verwijderen
+; Add the connected server
+112D102C=Verbonden server toevoegen
+; Add to config
+E51A283C=Aan config toevoegen
+; Add to Queue
+40B5FFC9=Aan wachtrij toevoegen
+; Address
+C2F3561D=Adres
+; Advanced
+45F80A27=Geavanceerd
+; Advanced Transfer
+C7CC9431=Geavanceerde overdracht
+; All
+0355373D=Alle
+; All Files
+E2C80DF9=Alle bestanden
+; All files
+230922FD=Alle bestanden
+; All files are transferred in the order of the priority list. Files that are not in it keep their original order.
+03A925AE=Alle bestanden worden overgedragen in de volgorde van de prioriteitenlijst. Bestanden die er niet in staan, houden hun oorspronkelijke volgorde.
+; All hosts
+FDF1041D=Alle hosts
+; Also remember files edited on the server
+E546DEA2=Ook op de server bewerkte bestanden onthouden
+; Also remember quick connections
+2FE10EA0=Ook snelle verbindingen onthouden
+; Alt
+1039AF6B=Alt
+; Always
+A108392D=Altijd
+; Always accept
+188B91ED=Altijd accepteren
+; always included
+634B6B7C=altijd inbegrepen
+; Always on Top
+BC2E86DF=Altijd op voorgrond
+; an exclamation mark
+E59359D5=een uitroepteken
+; and
+07F59B6D=en
+; Announce this IP address in active mode
+EED6BD7A=Dit IP-adres melden in actieve modus
+; Anonymous
+40C06F0D=Anoniem
+; ANSI (Windows-1252)
+6C62FEF3=ANSI (Windows-1252)
+; Any date
+3DAAB1C9=Elke datum
+; Any size
+60F4A2D9=Elke grootte
+; Application
+22C75216=Toepassing
+; Applications
+EFF8BD08=Toepassingen
+; Apply
+7CEEA31B=Toepassen
+; Apply changes recursively to subfolders and files
+4BE26ECD=Wijzigingen ook op submappen en bestanden toepassen
+; Apply changes to the saved site
+1B77F21E=Wijzigingen in de opgeslagen site overnemen
+; Apply To
+163D17D3=Geldt voor
+; Apply to:
+338FCEA6=Toepassen op:
+; As .ppk (PuTTY format 3) beside the key, with the same password
+E4A09265=Als .ppk (PuTTY-indeling 3) naast de sleutel, met hetzelfde wachtwoord
+; As in the settings
+2AA2DB5B=Zoals in de instellingen
+; Ascending
+12B0B60D=Oplopend
+; ASCII
+266E1849=ASCII
+; ASCII File Types
+BB0E2B1B=ASCII-bestandstypen
+; Ask
+506BAC00=Vragen
+; asks for a value (\? masks a question mark)
+4867ED0E=vraagt om een waarde (\? staat voor een vraagteken)
+; asks for a value first
+021FCC31=vraagt eerst om een waarde
+; Association List
+A7E5A044=Koppelingen
+; Asterisk
+C4B66A1B=Melding
+; At least
+D5CB4F6E=Minstens
+; At most
+F7DFFDB3=Hoogstens
+; At the next connection Fileject asks again.
+095E43F2=Bij de volgende verbinding vraagt Fileject het opnieuw.
+; At the next connection Fileject asks again. The old state is kept as known_hosts.old.
+2E4AF4DA=Bij de volgende verbinding vraagt Fileject het opnieuw. De oude versie blijft bewaard als known_hosts.old.
+; Attempt to auto-detect timezone offset
+A7B6EB36=Tijdzoneverschil automatisch proberen te bepalen
+; Attrib
+DD3F650A=Kenmerk
+; Attributes
+7EC69DA0=Kenmerken
+; Attributes (CHMOD)
+E057AA89=Kenmerken (CHMOD)
+; Authentication failed
+5AE01ACB=Aanmelding mislukt
+; Authentication failed. Check username and password
+9BCE9A63=Aanmelding mislukt. Controleer gebruikersnaam en wachtwoord
+; Auto
+C6888AC4=Auto
+; Auto Transfer
+E3001A98=Automatisch overdragen
+; Automatic
+FB91D6B3=Automatisch
+; Automatically open new sessions in PuTTY
+28558B57=Nieuwe sessies automatisch in PuTTY openen
+; Back by small amount
+B61341E6=Iets terug
+; Back up or restore settings
+F3BF60F0=Back-up van instellingen maken of terugzetten
+; Background
+F335B780=Achtergrond
+; Background (offline)
+FAD876FB=Achtergrond (offline)
+; Background Color
+1BFB31A3=Achtergrondkleur
+; Backup
+385CD49A=Back-up
+; Backup copy
+2BA4C6D7=Reservekopie
+; Bad gateway
+AAEDCE73=Ongeldig antwoord van gateway
+; Before a download, check that the disk has room
+099410C4=Voor het downloaden controleren of er genoeg schijfruimte is
+; Begin in the folder used last
+198F3719=In de laatst gebruikte map beginnen
+; Begin in these folders
+6BD30939=In deze mappen beginnen
+; Behavior
+C2DDC2E6=Gedrag
+; Beta
+2FA3AB5D=Bèta
+; Between
+10E7219B=Tussen
+; Binary
+C14CEC33=Binair
+; Bookmarks
+FA2343E3=Bladwijzers
+; Border
+C0596E41=Rand
+; Both
+5BE8962F=Beide
+; Bottom
+8EF37792=Onder
+; bytes
+B19943CE=bytes
+; C++ exception
+15B05591=C++-uitzondering
+; Cache directories
+5AA88E88=Mappen in cache opslaan
+; Calculate used site space complete
+22A8B263=Berekenen van gebruikte siteruimte voltooid
+; Cancel
+51BAC044=Annuleren
+; Cancelled
+7B047964=Geannuleerd
+; Cannot find
+8FAEAE34=Niet gevonden:
+; Capitals in file names
+20930F2A=Hoofdletters in bestandsnamen
+; Caption
+39C170F9=Titel
+; Case Sensitive
+F423C0DC=Hoofdlettergevoelig
+; Certificate
+A700559D=Certificaat
+; Certificates
+951720A7=Certificaten
+; Change file type
+29C0D852=Bestandstype wijzigen
+; Change host pattern, HostName, User, Port and key
+B59B6E7A=Hostpatroon, HostName, User, Port en sleutel wijzigen
+; Change name, comment and password
+6180BAD7=Naam, opmerking en wachtwoord wijzigen
+; Change Password
+C4910AF7=Wachtwoord wijzigen
+; Change selective transfer
+A23885B3=Selectieve overdracht wijzigen
+; Change Site Manager Password
+6D822F5B=Wachtwoord Sitebeheer wijzigen
+; Changes
+EF9D81A1=Wijzigingen
+; Changes not uploaded, local copy kept
+7FCED8E4=Wijzigingen niet geüpload, lokale kopie blijft bewaard
+; Character Encoding
+BB63C6BC=Tekencodering
+; Character:
+7A74BBEA=Teken:
+; Check
+FD4F8317=Controleren
+; Check for updates
+9AE57457=Naar updates zoeken
+; Check for updates at startup and then every
+1CF0FDFB=Naar updates zoeken bij het starten en daarna elke
+; Check now
+756B126B=Nu controleren
+; Checksum does not match
+44FD5247=Controlesom klopt niet
+; Choose what to do with the existing file.
+F4E59574=Kies wat er met het bestaande bestand moet gebeuren.
+; Choose your own program for a file type instead of the one set in Windows.
+0BCB2220=Kies een eigen programma voor een bestandstype in plaats van het programma dat in Windows is ingesteld.
+; Choose...
+D1CCE3C6=Kiezen...
+; Ciphers
+5A2DE312=Versleuteling
+; Classic
+7C521831=Classic
+; Clear
+2470DE02=Wissen
+; Clear History
+6F85D0F6=Geschiedenis wissen
+; Clear Marked List
+C51BF3AA=Markeerlijst wissen
+; Clear Queue
+E1062D7C=Wachtrij wissen
+; Clear search
+3ECA2836=Zoekopdracht wissen
+; Click a command, then press the new key combination. Del clears it, Esc cancels.
+B284722C=Klik op een opdracht en druk op de nieuwe toetscombinatie. Del wist deze, Esc annuleert.
+; Client Certificate
+ADD3D613=Clientcertificaat
+; Clip&board
+401DF7AF=&Klembord
+; Clipboard
+0D2A4635=Klembord
+; clipboard content
+650F9FA9=inhoud van het klembord
+; Close
+D2C0AEC0=Sluiten
+; Close window
+E2B4C840=Venster sluiten
+; Closing while files are being transferred
+933FDA0E=Sluiten terwijl er bestanden worden overgedragen
+; Closing with entries left in the queue
+E078B807=Sluiten met items in de wachtrij
+; Color
+A79767ED=Kleur
+; Colors
+C512C6A9=Kleuren
+; Column:
+6C73001F=Kolom:
+; Command
+4177D348=Opdracht
+; command
+8ECAEAD4=opdracht
+; Command &line for the server
+35A9A652=Opdracht&regel voor de server
+; Command channel is now unencrypted (CCC)
+FD2791D5=Besturingskanaal is nu onversleuteld (CCC)
+; Command to stay connected
+24F5D0C4=Opdracht om verbonden te blijven
+; Commands
+6348717A=Opdrachten
+; Commands to send after the login
+64B38B0C=Opdrachten die na het aanmelden worden verzonden
+; Comment
+5BC96BF0=Opmerking
+; Comment:
+A9E80D48=Opmerking:
+; Comments above it stay. The old state is kept as config.old.
+63696127=Opmerkingen erboven blijven staan. De oude versie blijft bewaard als config.old.
+; Compare both folders
+CAC196E1=Beide mappen vergelijken
+; Compare Date
+FE181A16=Datum vergelijken
+; Compare Size
+A3460906=Grootte vergelijken
+; Compiled on
+F1114535=Gecompileerd op
+; completed at the next connection
+26F1A91F=wordt bij de volgende verbinding aangevuld
+; Compression
+EEE26782=Compressie
+; Compression (MODE Z)
+8457329D=Compressie (MODE Z)
+; Confirmations
+8757C56B=Bevestigingen
+; Conflict, the parent folder may be missing
+1DACF91A=Conflict, mogelijk ontbreekt de bovenliggende map
+; Connect
+BB72C083=Verbinden
+; Connect timeout
+B02D9FAE=Time-out bij verbinden
+; Connected
+98469A16=Verbonden
+; Connected to
+5DE806A6=Verbonden met
+; Connecting to
+C9D58837=Verbinden met
+; Connecting to %s (ip = %s) Port: %s
+21472F10=Verbinden met %s (ip = %s) Poort: %s
+; Connecting...
+82C461E5=Verbinden...
+; Connection
+66AA70B6=Verbinding
+; Connection attempts
+1445E6E0=Verbindingspogingen
+; Connection closed
+8B895216=Verbinding gesloten
+; Connection lost
+7512CA10=Verbinding verbroken
+; Connection Type
+19BBB6AD=Verbindingstype
+; Contacting the server
+60731629=Contact maken met de server
+; Copy
+ED8814BC=Kopiëren
+; Copy fingerprint
+A5085554=Vingerafdruk kopiëren
+; Copy public key
+E5B86DD5=Openbare sleutel kopiëren
+; Copy the folder listing
+EC53FC9D=Mapoverzicht kopiëren
+; Copy to clipboard
+436CF3B1=Naar klembord kopiëren
+; Copy URL
+7D8CD81C=URL kopiëren
+; Create
+887AE5CD=Maken
+; Create a new host entry
+D0215463=Een nieuw hostitem maken
+; Create a new key
+7891BC64=Een nieuwe sleutel maken
+; Create a rule set with the button above.
+E3A0FF50=Maak een regelset met de knop hierboven.
+; Create folder
+7F7D5C4C=Map maken
+; Create folders without trailing slash
+CB0BAA38=Mappen maken zonder slash aan het einde
+; Create Time
+B31952DB=Aanmaakdatum
+; Created
+7D808E24=Gemaakt
+; Creating key...
+85906F59=Sleutel maken...
+; creating the folder
+5C2BA7CE=bij maken van de map
+; Ctrl
+A210DE44=Ctrl
+; Cu&t
+6E69B475=K&nippen
+; current folder
+F14B7361=huidige map
+; Custom
+F22813AD=Aangepast
+; Custom Commands
+2145A484=Eigen opdrachten
+; Custom Rules
+69132ABD=Eigen regels
+; Customize toolbar ...
+C254B02B=Werkbalk aanpassen ...
+; Cut
+88BDD21D=Knippen
+; Daily
+4F5C846E=Dagelijks
+; Dark
+BB4E12C5=Donker
+; Dark themes
+0BDA4990=Donkere thema's
+; Data connection from a foreign address refused
+B697D75D=Dataverbinding vanaf een vreemd adres geweigerd
+; Data connection to %s, port %s
+EF6D1BD7=Dataverbinding met %s, poort %s
+; Data Folder
+174C12F7=Gegevensmap
+; Date
+0AAC9844=Datum
+; Date Modified
+F94C20AD=Gewijzigd op
+; day(s)
+E03CF805=dag(en)
+; days
+EBE4FC66=dagen
+; Decide by content when set to Auto
+B180DBC0=Bij Auto op basis van de inhoud beslissen
+; Default
+2CE33943=Standaard
+; default
+E35E00DF=standaard
+; Default background
+C4D7FE36=Standaardachtergrond
+; Default encoding:
+4A86E68F=Standaardcodering:
+; Del
+D45C4E9F=Del
+; Delete
+3DBE79B1=Verwijderen
+; Delete "Host %s" with its options from the config?
+A1F3334D="Host %s" met bijbehorende opties uit de config verwijderen?
+; Delete %s (%s) from the known hosts?
+BDE7DF73=%s (%s) uit de bekende hosts verwijderen?
+; Delete a new folder if nothing could be uploaded
+3C41421B=Nieuwe map verwijderen als er niets kon worden geüpload
+; Delete All
+A1A22B0A=Alles verwijderen
+; Delete Entry
+6EE6ECF8=Item verwijderen
+; Delete Host Entry
+F80D47BC=Hostitem verwijderen
+; Delete Key
+102AF17E=Sleutel verwijderen
+; Delete Logs
+E8A23B71=Logboeken verwijderen
+; Delete the entry, for example when a server has a new key
+980C0FD0=Item verwijderen, bijvoorbeeld als een server een nieuwe sleutel heeft
+; Delete the host entry from the config
+60A7EF4A=Het hostitem uit de config verwijderen
+; Delete the restore queue file?
+CCB13AD9=Herstelbestand van de wachtrij verwijderen?
+; Delete the selection?
+F916E183=Selectie verwijderen?
+; Delete this key permanently?
+9A8CDF08=Deze sleutel definitief verwijderen?
+; deleting
+4D1A50C0=bij verwijderen
+; Deleting a saved queue
+EC7A9F6A=Een opgeslagen wachtrij verwijderen
+; Deleting entries from the queue
+28864C9D=Items uit de wachtrij verwijderen
+; Deleting files and folders
+2A9F467D=Bestanden en mappen verwijderen
+; Deleting...
+4AA90BEF=Verwijderen...
+; Descending
+5F7FBEA0=Aflopend
+; Description
+EB78CFF1=Beschrijving
+; Desktop not found
+F5C4660A=Bureaublad niet gevonden
+; Desktop shortcut
+C37BC698=Snelkoppeling op bureaublad
+; Details
+BD9B3216=Details
+; Direct (FXP)
+13E6FC51=Direct (FXP)
+; Direction
+BCBB5310=Richting
+; Directory Count
+78DBBEB1=Aantal mappen
+; Directory of
+D35C34A0=Inhoud van
+; Disable
+80F874CD=Uitschakelen
+; Disable synchronized browsing
+B5E8F147=Gesynchroniseerd bladeren uitschakelen
+; Disabled
+7D880CB5=Uitgeschakeld
+; Disconnect
+4F674841=Verbreken
+; Disconnect idle servers while transferring
+58EC81F4=Verbinding met inactieve servers tijdens overdracht verbreken
+; Display
+C36C4B3F=Weergave
+; Do not compare size of ASCII files
+EF3E92D6=Grootte van ASCII-bestanden niet vergelijken
+; Do not follow directory links
+58B7E3A4=Koppelingen naar mappen niet volgen
+; Do not set file times after upload
+C2FFD5D6=Bestandstijd niet instellen na het uploaden
+; Do not trust %s any more?
+B2EEF24C=%s niet meer vertrouwen?
+; Do not trust this certificate any more
+45D3AA82=Dit certificaat niet meer vertrouwen
+; Done
+B01F4F95=Gereed
+; Dotted
+DB99C4A1=Gestippeld
+; Double Click
+0D1A0659=Dubbelklikken
+; Double-click a file or drag it to the other side to transfer it. Dragging also works from and to Windows Explorer. To send several files together, put them in the queue first and then start it.
+B2DF6FFE=Dubbelklik op een bestand of sleep het naar de andere kant om het over te dragen. Slepen werkt ook van en naar Windows Verkenner. Wilt u meerdere bestanden samen verzenden, zet ze dan eerst in de wachtrij en start die daarna.
+; Down
+BCCD3F05=Omlaag
+; Download
+816CE026=Downloaden
+; downloading
+30C9F0F4=bij downloaden
+; Downloading %s
+6F5E57DE=%s downloaden
+; Downloading update
+B7FDBFD1=Update downloaden
+; Downloading update information
+E3C7ED43=Updategegevens downloaden
+; Downwards
+200DEA9F=Omlaag
+; Drag && drop
+FCA75F10=Slepen en neerzetten
+; Drag Drop
+8390F2FF=Drag && drop
+; Dragging to and from Explorer
+FA4C39ED=Slepen van en naar Verkenner
+; Drawing: CPU, no graphics card
+591BA37F=Tekenen: CPU, geen grafische kaart
+; Drawing: WebGL in the browser
+5D0C11EC=Tekenen: WebGL in de browser
+; Drop-down button
+8B369588=Vervolgkeuzeknop
+; E&xit
+6ADD8CE5=&Afsluiten
+; E-mail address for anonymous logins
+AE124960=E-mailadres voor anonieme aanmeldingen
+; Each line is sent to the server as a raw command.
+21A630D3=Elke regel wordt als raw-opdracht naar de server verzonden.
+; Edit
+21077124=Bewerken
+; Edit anyway
+F4EF262C=Toch bewerken
+; Edit Bookmark
+947E1393=Bladwijzer bewerken
+; Edit Commands
+D42292A2=Opdrachten bewerken
+; Edit File
+6418D370=Bestand bewerken
+; Edit files on the server
+FA7B9ED4=Bestanden op de server bewerken
+; Edit History
+3FB8AAA9=Bewerkingsgeschiedenis
+; Edit Host Entry
+8C4908FC=Hostitem bewerken
+; Edit Key
+B5A1F8EE=Sleutel bewerken
+; Edit opens a file from the server. Every time you save it, it is uploaded again.
+044CF18C=Bewerken opent een bestand van de server. Telkens als u het opslaat, wordt het opnieuw geüpload.
+; Edit Rule
+AE5F49AC=Regel bewerken
+; Edited file is back on the server
+870E8F30=Bewerkt bestand staat weer op de server
+; Empty: putty.exe is searched in PATH, next to Fileject and in Program Files\PuTTY.
+E48C4FED=Leeg: putty.exe wordt gezocht in PATH, naast Fileject en in Program Files\PuTTY.
+; Enable
+F40CCD04=Inschakelen
+; Enable Cache
+82C51DA3=Cache gebruiken
+; Enable compression
+D8006C3E=Compressie inschakelen
+; Enable highlighting
+DE6844DF=Markering inschakelen
+; Enable Ident
+C7CC0EF6=Ident inschakelen
+; Enabled
+9F448218=Ingeschakeld
+; Encoding
+913E9B19=Codering
+; Encoding:
+70F4A064=Codering:
+; Encrypt file lists
+51B8DE37=Bestandslijsten versleutelen
+; Encrypt transferred files
+8D1E9612=Overgedragen bestanden versleutelen
+; Encrypted
+D589C2D0=Versleuteld
+; encrypted PEM is not supported
+F59646D4=versleutelde PEM wordt niet ondersteund
+; Encryption
+14E0D86B=Versleuteling
+; End
+38B17551=Einde
+; Enter a mask, for example *.txt:
+7865C321=Voer een masker in, bijvoorbeeld *.txt:
+; Enter a name for the queue:
+FB0F7814=Voer een naam voor de wachtrij in:
+; Enter a value:
+C1AFEC8A=Voer een waarde in:
+; Enter Key
+99CFA274=Enter-toets
+; Enter the command to send to the server:
+90A30264=Voer de opdracht voor de server in:
+; Enter the limit in KB/s:
+52462823=Voer de limiet in KB/s in:
+; Enter the name of the new file:
+D47BE0D2=Voer de naam van het nieuwe bestand in:
+; Enter the name of the new folder:
+80DDAC52=Voer de naam van de nieuwe map in:
+; Enter the name of the new group:
+A46E2000=Voer de naam van de nieuwe groep in:
+; Enter the name or part of the name to find:
+CDDB3D25=Voer de naam of een deel ervan in:
+; Enter the new name:
+4363B5B1=Voer de nieuwe naam in:
+; Enter the new password for the Site Manager.
+779988A9=Voer het nieuwe wachtwoord voor Sitebeheer in.
+; Enter the path of the file on the server:
+9DB085FE=Voer het pad van het bestand op de server in:
+; Enter the permissions as an octal number, for example 644:
+7B881D88=Voer de rechten in als octaal getal, bijvoorbeeld 644:
+; Enter the target folder:
+FF1B6F8A=Voer de doelmap in:
+; Entries received so far:
+BCE50326=Tot nu toe ontvangen items:
+; Entries with %s are not deleted
+D53F5355=Items met %s worden niet verwijderd
+; Entries without a type come from an older version and are completed at the next connection.
+21ABCB8E=Items zonder type komen uit een oudere versie en worden bij de volgende verbinding aangevuld.
+; Error
+9C1C9375=Fout
+; Error/Transfer Status
+55D00B45=Fout-/overdrachtsstatus
+; Evaluation
+5C7EA6A5=Proefversie
+; Event
+FA6F25A3=Gebeurtenis
+; Every
+62A90443=Elke
+; Exclamation
+1D6130C3=Waarschuwing
+; Execute
+30DE2942=Uitvoeren
+; Execute File
+AD525B7F=Bestand uitvoeren
+; Existing file:
+6AC4B460=Bestaand bestand:
+; Existing Progress
+ACBBBFE7=Al overgedragen
+; Exit
+343B2B30=Afsluiten
+; Expand folders on their own
+3F34B46B=Mappen vanzelf uitvouwen
+; Expire after
+EE4C4E9B=Vervalt na
+; Explorer
+1E89CEB8=Verkenner
+; Export to Clipboard
+0AD523DF=Naar klembord exporteren
+; Export...
+9A3E5E0A=Exporteren...
+; Exported %s sites.
+52E0ED62=%s sites geëxporteerd.
+; Extension
+1D46BFD4=Extensie
+; External Applications
+2BBD12B3=Externe toepassingen
+; F&ormat
+DA97462D=&Opmaak
+; Failed
+9927A641=Mislukt
+; Fault in a Windows component
+49A65F10=Fout in een Windows-onderdeel
+; File
+2CAD992E=Bestand
+; File &Associations
+1A59408A=Best&andskoppelingen
+; File already exists
+14084C80=Bestand bestaat al
+; File Associations
+81A93F88=Bestandskoppelingen
+; File Browser
+2389D759=Bestandsbrowser
+; File changed, not uploaded
+48D69E40=Bestand gewijzigd, niet geüpload
+; File Count
+5BB26795=Aantal bestanden
+; File Exists
+91986A2C=Bestand bestaat al
+; File Exists Rules
+1FDE549D=Regels bestaande bestanden
+; File is missing in the update information
+1ED573B3=Bestand ontbreekt in de updategegevens
+; File List
+9475CAF5=Bestandslijst
+; File list on the server
+94C5F7AF=Bestandslijst op de server
+; File Listing
+329A90B7=Bestandslijsten
+; File Mask
+AFD2F1DD=Bestandsmasker
+; File Name
+8E9E4CEB=Bestandsnaam
+; File Pattern
+5A2624ED=Bestandspatroon
+; File Rules
+57F1BACB=Bestandsregels
+; File too large for the server
+258F4708=Bestand te groot voor de server
+; File Transfer
+947609FA=Bestandsoverdracht
+; File types to leave out
+82CF5E0D=Bestandstypen die worden overgeslagen
+; Fileject closes and starts again to load the restored files.
+4A4AD0FF=Fileject wordt afgesloten en opnieuw gestart om de herstelde bestanden te laden.
+; Fileject could not start, the window could not be opened.
+7FF660AF=Fileject kon niet starten, het venster kon niet worden geopend.
+; Fileject is up to date
+AD6ED5C6=Fileject is bijgewerkt
+; Fileject negotiates the strongest of these that both sides support.
+0046A4B4=Fileject kiest de sterkste methode die beide kanten ondersteunen.
+; Files
+C7F46F5D=Bestanden
+; Files && Folders
+239CF258=Bestanden && mappen
+; Files Only
+F3FCEDC1=Alleen bestanden
+; Files with these extensions are transferred in ASCII mode when the transfer mode is Auto.
+8DC242FE=Bestanden met deze extensies worden in ASCII-modus overgedragen als de overdrachtsmodus op Auto staat.
+; Filter
+78685A2B=Filter
+; Filters
+B7CA5E11=Filters
+; Final
+2D1473C2=Definitief
+; Find
+699CCB3A=Zoeken
+; Find &Next
+F6024D9D=Volgende &zoeken
+; Find what:
+4CF0D043=Zoeken naar:
+; Find...
+E20807DE=Zoeken...
+; Fingerprint
+7A97FA9D=Vingerafdruk
+; Finished
+5F39C96A=Voltooid
+; first selected file
+85381C21=het eerste geselecteerde bestand
+; Fit file list columns to their content
+29C29EEF=Kolommen van bestandslijsten aan inhoud aanpassen
+; Fit queue columns to their content
+1DEC32EF=Kolommen van de wachtrij aan inhoud aanpassen
+; Fixed
+5F08E136=Vast
+; Flash the window when all transfers are done
+8CCF764A=Venster laten knipperen als alle overdrachten klaar zijn
+; Folder
+EB0E0CFB=Map
+; Folder %s could not be created: %s
+32053069=Map %s kon niet worden gemaakt: %s
+; Folder Bookmarks
+AA48584E=Mapbladwijzers
+; Folder Cache
+0F075BC2=Mapcache
+; Folder for downloads
+FDDD8650=Map voor downloads
+; Folder not reachable: %s
+8DB01AE5=Map niet bereikbaar: %s
+; Folder on the server that holds the website
+EC73B64D=Map op de server met de website
+; Folder Rules
+C7DAA919=Mapregels
+; Folder Tree
+F38D2F3E=Mappenstructuur
+; Folder tree
+53BF8000=Mappenstructuur
+; Folders
+318AEA93=Mappen
+; Folders Only
+63D7FE13=Alleen mappen
+; Folders...
+4CEAC1DB=Mappen...
+; Font
+70A6A7EC=Lettertype
+; Font Size
+BE07DF17=Tekengrootte
+; Font size
+1E357029=Tekengrootte
+; Fonts
+B2C2C7FF=Lettertypen
+; For file types without a program of their own.
+42E3806C=Voor bestandstypen zonder eigen programma.
+; For SFTP, enter a key file in the Site Manager. Without a key file and password, Fileject asks Pageant. Keys are created and managed under Options > SSH Key Management.
+4A3292E0=Voer voor SFTP een sleutelbestand in bij Sitebeheer. Zonder sleutelbestand en wachtwoord gebruikt Fileject Pageant. Sleutels maakt en beheert u onder Opties > SSH-sleutelbeheer.
+; Forbidden
+A1B9764E=Toegang geweigerd
+; Format
+D91677E9=Indeling
+; Forward by small amount
+A7E7B584=Iets vooruit
+; Friday
+B71EB376=Vrijdag
+; from
+B91AA170=vanaf
+; Full URI in the Destination header
+3CC473B1=Volledige URI in de Destination-header
+; FXP Download
+B95DD3BA=FXP-download
+; FXP is only possible between two FTP servers
+E1A9E4AA=FXP is alleen mogelijk tussen twee FTP-servers
+; FXP Total
+2CF75396=FXP totaal
+; FXP Transfer
+8173F20A=FXP-overdracht
+; FXP Upload
+82EC742F=FXP-upload
+; General
+01940FD6=Algemeen
+; Generate
+027001ED=Genereren
+; Give up staying connected after
+C3870B79=Stoppen met verbonden blijven na
+; Give way to other traffic (QoS)
+E878DC85=Ander verkeer voorrang geven (QoS)
+; Global
+EFA98EB5=Globaal
+; Go to both folders
+FE869D1A=Naar beide mappen gaan
+; Go to Line
+9566FAEB=Naar regel gaan
+; Go to Line...
+F5764495=Naar regel gaan...
+; Go to the source
+E31E9E0D=Naar de bron gaan
+; Go to the target
+FAFBCE82=Naar het doel gaan
+; Graph
+C8842AD8=Grafiek
+; Graph background
+CDE0753B=Grafiekachtergrond
+; Graphics
+39BFDE0E=Grafisch
+; Grid
+8E127609=Raster
+; Grid lines
+7F6B3227=Rasterlijnen
+; Grid Style
+C21629DF=Rasterstijl
+; Group
+AC016BC1=Groep
+; Group exchange is always tried last. If a list has nothing checked, the defaults apply.
+D4FCF329=Group exchange wordt altijd als laatste geprobeerd. Is er in een lijst niets aangevinkt, dan gelden de standaardwaarden.
+; Group:
+F8C1C572=Groep:
+; Groups
+F7C13C46=Groepen
+; hashed
+9C2CDD20=gehasht
+; Help
+A8B5F392=Help
+; Hibernate
+6F8276A9=Sluimerstand
+; Hide files and folders that match
+33CDD01E=Overeenkomende bestanden en mappen verbergen
+; Hide password
+58D3634C=Wachtwoord verbergen
+; Highlight
+4B695A97=Markeren
+; Highlight the whole row
+CACC4A8F=De hele rij markeren
+; History
+E80749D7=Geschiedenis
+; Home
+D1E4A3EE=Startmap
+; Host
+6F15BCC3=Host
+; Host pattern
+F901887B=Hostpatroon
+; Host pattern is missing
+42F3AF00=Hostpatroon ontbreekt
+; Host pattern must not contain #
+62E59685=Hostpatroon mag geen # bevatten
+; How data connections are opened
+76D2BCCD=Opbouw van dataverbindingen
+; How servers exchange files
+618E34A6=Hoe servers bestanden uitwisselen
+; HTTP URL
+DA6E3FB7=HTTP-URL
+; Ident
+C58F57B6=Ident
+; Idle
+7C161A2B=Inactief
+; If a saved PuTTY session has the name of the site, it is loaded (colors, font).
+6E0472F2=Als een opgeslagen PuTTY-sessie dezelfde naam heeft als de site, wordt die geladen (kleuren, lettertype).
+; If no rule matches, the setting below the list applies.
+76357997=Als geen regel van toepassing is, geldt de instelling onder de lijst.
+; If no rule matches, then
+822BD950=Als geen regel van toepassing is, dan
+; If no rule matches:
+9F6898AD=Als geen regel van toepassing is:
+; Illegal instruction
+433CAA4F=Ongeldige instructie
+; Import
+9AE2CB2B=Importeren
+; Import from Clipboard
+07B7D2C5=Van klembord importeren
+; Import...
+48519251=Importeren...
+; In Folder
+C42887BF=In map
+; In passive mode, connect to the site's own address
+A340250B=In passieve modus het adres van de site zelf gebruiken
+; In Progress
+35086F9F=Bezig
+; In the last
+E9797A5F=In de laatste
+; Include all subfolders in the listing
+A2837772=Alle submappen in het overzicht opnemen
+; Include linked folders and their content
+584633E9=Gekoppelde mappen met inhoud meenemen
+; Info
+6BBB9E69=Info
+; Information
+AFE59754=Informatie
+; Information Bar
+E9D6EC2A=Informatiebalk
+; Ins
+B27809F2=Ins
+; Install Language File...
+CAF9F0B8=Taalbestand installeren...
+; Installed
+DA5088BB=Geïnstalleerd
+; installed for all users (centrally distributed)
+D9E573D1=geïnstalleerd voor alle gebruikers (centraal gedistribueerd)
+; installed for this user
+1F49E6B2=geïnstalleerd voor deze gebruiker
+; Installing
+AE483014=Installeren
+; Interface
+B6056E7E=Interface
+; Internal Editor
+F6BE2B07=Interne editor
+; Internal error
+6697E014=Interne fout
+; Internal error in the background, the action was not finished. Please read again and check.
+61F4BDC6=Interne fout op de achtergrond, de actie is niet voltooid. Lees de gegevens opnieuw en controleer ze.
+; Internal server error
+9083F5EA=Interne serverfout
+; Interval
+E0B08D9D=Interval
+; Invalid address
+9A1D1F26=Ongeldig adres
+; Invalid date or time
+9C3CCC0A=Ongeldige datum of tijd
+; Invalid release address
+03972FE5=Ongeldig releaseadres
+; Items found
+28BA210E=Gevonden items
+; its extension
+F07D3244=de extensie ervan
+; its modified time (Unix, UTC)
+7775C4EC=de wijzigingstijd ervan (Unix, UTC)
+; its name without extension
+99AB160A=de naam ervan zonder extensie
+; its owner / group
+F40B7679=de eigenaar / groep ervan
+; its size in bytes
+75E32903=de grootte ervan in bytes
+; Jost
+C51C7448=Jost
+; Keep Alives
+832BDC1E=Keep-alives
+; Keep connections alive
+3718E92B=Verbindingen in stand houden
+; Keep the previous version on the server when uploading
+D6F1D381=Bij het uploaden de vorige versie op de server bewaren
+; Keep the TCP connection alive
+3238D4CA=De TCP-verbinding in stand houden
+; Key
+B2DDED49=Sleutel
+; Key accepted, the server also wants the password.
+F7D877BC=Sleutel geaccepteerd, de server wil ook het wachtwoord.
+; Key converted for PuTTY
+61B525A1=Sleutel voor PuTTY geconverteerd
+; Key could not be converted for PuTTY
+6A350AB1=Sleutel kon niet voor PuTTY worden geconverteerd
+; Key exchange
+2513AC0A=Sleuteluitwisseling
+; Key file
+886CF891=Sleutelbestand
+; Key file could not be read
+EA6BC441=Sleutelbestand kon niet worden gelezen
+; Key Folders
+A0B0C246=Sleutelmappen
+; Key was not created: %s
+16C06422=Sleutel is niet gemaakt: %s
+; Key was not written: %s
+90300791=Sleutel is niet geschreven: %s
+; Keys
+14BCEBD2=Sleutels
+; Known hosts
+B6456E52=Bekende hosts
+; known_hosts has changed, please read it again
+4F79B79F=known_hosts is gewijzigd, lees het bestand opnieuw
+; Language
+2DAD13E3=Taal
+; Large
+98AA06BA=Groot
+; Large (125 %)
+5C2F52DE=Groot (125 %)
+; Large file
+B853A6D8=Groot bestand
+; Large info window at the tray icon
+81BED230=Groot informatievenster bij het systeemvakpictogram
+; Largest session log (MB)
+C01B8A72=Grootste sessielogboek (MB)
+; Last Connected
+45AFE3DD=Laatst verbonden
+; Last Reset
+463E1A96=Laatst gereset
+; Last Run Time
+35A97F78=Laatst uitgevoerd
+; Layout
+3D966ED4=Lay-out
+; Leave as is
+E7B87973=Zo laten
+; Leave the new password empty to keep the old one.
+B8F8AD60=Laat het nieuwe wachtwoord leeg om het oude te behouden.
+; Left
+DA554856=Links
+; Left folder tree
+BC992241=Linker mappenstructuur
+; Legacy Prompt
+12B55FD4=Eenvoudige vraag
+; Licenses
+86446D69=Licenties
+; Light
+AADB73F3=Licht
+; Light and dark like the browser
+A375314B=Licht en donker zoals de browser
+; Light and dark like Windows
+8EB19D17=Licht en donker zoals Windows
+; Light themes
+F2829D9D=Lichte thema's
+; Limit the download speed
+FB39EB16=Downloadsnelheid beperken
+; Limit the upload speed
+044753DA=Uploadsnelheid beperken
+; Line
+71261BC8=Lijn
+; Line break in command, not sent
+FC43FD72=Regeleinde in opdracht, niet verzonden
+; Line for authorized_keys to the clipboard
+61763B1A=Regel voor authorized_keys naar het klembord
+; Line number:
+A07BEA6E=Regelnummer:
+; Line:
+81C05AA6=Regel:
+; Lines kept in the status window
+DB972424=Aantal regels in het statusvenster
+; Lines starting with ; are comments.
+6B0C26B2=Regels die met ; beginnen zijn opmerkingen.
+; List
+E4FA5726=Lijst
+; List Command
+F0795681=LIST-opdracht
+; List Complete: %s bytes
+EE6CBE76=Lijst voltooid: %s bytes
+; List folders first
+643A07CB=Mappen eerst tonen
+; List Icons
+A71157BD=Lijstpictogrammen
+; List linked folders after normal ones
+77A0CE0F=Gekoppelde mappen na gewone mappen tonen
+; List of proxies
+A3B01A41=Lijst met proxy's
+; List Parameters
+76FCA759=LIST-parameters
+; LIST reloads the folder.
+77B981B4=LIST laadt de map opnieuw.
+; Listing from cache
+C4B5989D=Overzicht uit cache
+; Live Update
+6063A98F=LiveUpdate
+; LiveUpdate
+0A36D21F=LiveUpdate
+; LiveUpdate determines which updates are available.
+E80BDF91=LiveUpdate bepaalt welke updates beschikbaar zijn.
+; Load Queue
+F8DCABB2=Wachtrij laden
+; Local
+4A17A7EC=Lokaal
+; Local Browser
+4E75FBE2=Lokale browser
+; Local file list
+C77688BF=Lokale bestandslijst
+; Local IP address to use
+10EC9A99=Te gebruiken lokaal IP-adres
+; Local Path
+A3A63A2C=Lokaal pad
+; Local to local
+0B745888=Lokaal naar lokaal
+; Location
+A7E8EB9D=Locatie
+; Lock window size
+3491B554=Venstergrootte vergrendelen
+; Log Folder
+AB89FC4B=Logboekmap
+; Logging
+05285B66=Logboek
+; Login
+6BC9E414=Aanmelding
+; Login of an account with read access. Without a user name the field is used as access token.
+AB3933E9=Aanmelding van een account met leestoegang. Zonder gebruikersnaam wordt het veld als toegangstoken gebruikt.
+; Login refused, please check user and password or token
+FBEED6F1=Aanmelding geweigerd, controleer gebruiker en wachtwoord of token
+; Logs
+50BD6962=Logboeken
+; Look in:
+ABE80F1E=Zoeken in:
+; Lower case
+45AAFF30=Kleine letters
+; MACs
+2B3A844B=MAC's
+; Main
+1F1A625A=Bestandslijsten
+; Make Folder
+9B32AF28=Map maken
+; Manual Get
+BD88648B=Bestand op naam ophalen
+; Mark/Unmark
+1F2EE984=Markeren/demarkeren
+; Marked
+71B79099=Gemarkeerd
+; Marked List
+553E54C4=Markeerlijst
+; Marked list exported to clipboard.
+20C39FA5=Markeerlijst naar klembord geëxporteerd.
+; Marked list imported from clipboard
+878134A3=Markeerlijst van klembord geïmporteerd
+; Mask
+DF5D6C0E=Masker
+; Mask Select
+3EF0BE7E=Selecteren met masker
+; Max Value
+172A4B8C=Max. waarde
+; Maximize
+EF6A0E4E=Maximaliseren
+; Maximum
+D5D0CC9A=Maximum
+; May help when the connection breaks off during transfers. Some servers cannot handle it and then cause other errors.
+62C48BFC=Kan helpen als de verbinding tijdens overdrachten wegvalt. Sommige servers kunnen er niet mee overweg en geven dan andere fouten.
+; Medium
+C1DF4081=Middelgroot
+; Menu
+DD3795AD=Menu
+; Menu bar
+24749004=Menubalk
+; Menu in the title bar
+2400EE66=Menu in de titelbalk
+; Message
+790009E3=Bericht
+; Method not allowed by the server
+722EEB10=Methode niet toegestaan door de server
+; Minimize
+090AA1AF=Minimaliseren
+; Minimize to the notification area
+BD0952C3=Naar het systeemvak minimaliseren
+; Minimum
+D6232CD5=Minimum
+; minutes
+A06B4AA3=minuten
+; missing
+F0A07BD9=ontbreekt
+; Modified
+A61D0EFA=Gewijzigd
+; Monday
+D87E283F=Maandag
+; Monitor
+2EA8A019=Bewaking
+; month(s)
+E3F204C7=maand(en)
+; Monthly
+2518FF04=Maandelijks
+; More
+2B605D42=Meer
+; Move
+4F0C9846=Verplaatsen
+; Move Down
+4BD6F60C=Omlaag
+; Move down
+EBE45932=Omlaag
+; Move the key with .pub and .ppk to the recycle bin
+501A3711=De sleutel met .pub en .ppk naar de Prullenbak verplaatsen
+; Move this key to the recycle bin?
+1BF7DCB0=Deze sleutel naar de Prullenbak verplaatsen?
+; Move to folder
+9D8B5D84=Naar map verplaatsen
+; Move Up
+94FCFADB=Omhoog
+; Move up
+0178DE79=Omhoog
+; moving
+3F30E086=bij verplaatsen
+; Moving files and folders
+21450E50=Bestanden en mappen verplaatsen
+; My Computer
+C03AD36C=Deze pc
+; Name
+FE11D138=Naam
+; Name belongs to an OpenSSH file
+C2EE6748=Naam hoort bij een OpenSSH-bestand
+; Name contains a character Windows does not allow
+B1A1E859=Naam bevat een teken dat Windows niet toestaat
+; Name is already taken
+149119A2=Naam is al in gebruik
+; Name is missing
+EE5D3604=Naam ontbreekt
+; Name must not end with .pub, .ppk, .old, .bak or .tmp
+21FF1C36=Naam mag niet eindigen op .pub, .ppk, .old, .bak of .tmp
+; Name must not end with a dot or space
+FBA9F0D1=Naam mag niet eindigen op een punt of spatie
+; Name:
+3CF29F70=Naam:
+; Named:
+600FC546=Naam:
+; Navigation Tree
+D3CB6D10=Mappenstructuur
+; Never show the info window
+C22A596A=Informatievenster nooit tonen
+; New
+53AE02A5=Nieuw
+; New &Group
+A7F3406C=Nieuwe &groep
+; New &Site
+E0852A15=Nieuwe &site
+; New Command
+69D88C4D=Nieuwe opdracht
+; New File
+5AB438BB=Nieuw bestand
+; New File.txt
+69C32FA3=Nieuw bestand.txt
+; New file:
+8926C707=Nieuw bestand:
+; New Folder
+46E997C3=Nieuwe map
+; New Group
+2C1215AB=Nieuwe groep
+; New Host Entry
+812A7E62=Nieuw hostitem
+; New menu column after (lines)
+88433EC0=Nieuwe menukolom na (regels)
+; New password
+45801D05=Nieuw wachtwoord
+; New Progress
+AB35CBC0=Nieuw overgedragen
+; New Rule
+90F3A267=Nieuwe regel
+; New Rule Set
+13FDAD82=Nieuwe regelset
+; New Session
+3756B34D=Nieuwe sessie
+; New SSH Key
+A8C981E5=Nieuwe SSH-sleutel
+; New Task
+8455D58E=Nieuwe taak
+; New version
+97B38CC6=Nieuwe versie
+; New...
+C6A8C5AE=Nieuw...
+; Next attempt in %d seconds (no. %d)
+D043B8A2=Volgende poging over %d seconden (nr. %d)
+; Next Run Time
+75D27608=Volgende uitvoering
+; No
+F22E0CBD=Nee
+; No accepted FTPS certificates
+5E650639=Geen geaccepteerde FTPS-certificaten
+; No backup found in this folder
+7AFA73A0=Geen back-up gevonden in deze map
+; No entries in %s
+B3E36200=Geen items in %s
+; No files are being edited.
+84686A92=Er worden geen bestanden bewerkt.
+; No host entries in %s
+6B54673B=Geen hostitems in %s
+; No keys in %s and %s
+13F58461=Geen sleutels in %s en %s
+; No private key
+C5098AA5=Geen privésleutel
+; No Proxy
+57F6272B=Geen proxy
+; No SFTP connection
+F9D51322=Geen SFTP-verbinding
+; None
+DFA2AFF1=Geen
+; Normal
+26296DD2=Normaal
+; Not a folder
+926456E9=Geen map
+; not a readable key: %s
+45784509=geen leesbare sleutel: %s
+; Not connected
+EFC1065A=Niet verbonden
+; Not deleted: %s
+17797523=Niet verwijderd: %s
+; Not enough free disk space
+297F60D4=Onvoldoende vrije schijfruimte
+; Not enough space on the server
+38370E47=Onvoldoende ruimte op de server
+; Not for servers in the local network
+34EEF6FE=Niet voor servers in het lokale netwerk
+; Not Found
+B1748C4D=Niet gevonden
+; Not found in the archive
+AAE92580=Niet gevonden in het archief
+; Not found in the release
+E1527B01=Niet gevonden in de release
+; not in config
+3F557381=niet in config
+; Not possible for local files
+94D76E78=Niet mogelijk voor lokale bestanden
+; not readable
+A0717A4F=niet leesbaar
+; Not supported for WebDAV
+DA7C74E0=Niet ondersteund bij WebDAV
+; Note
+6F8F552A=Opmerking
+; Notes
+C0DA8988=Notities
+; Nothing found.
+15A1E5AA=Niets gevonden.
+; Now
+A941EA2F=Nu
+; Number of quick connections to remember
+7016DE46=Aantal snelle verbindingen dat wordt onthouden
+; Octal (e.g. 0755)
+5E74E4D9=Octaal (bijv. 0755)
+; Off
+13F11BA3=Uit
+; Offer saved queues at startup
+CABD57D5=Opgeslagen wachtrijen aanbieden bij het starten
+; OK
+D736D92D=OK
+; Old password
+69F15504=Oud wachtwoord
+; Old password is missing
+3CB07AA7=Oud wachtwoord ontbreekt
+; On transfer complete (default)
+D82D4296=Na voltooide overdracht (standaard)
+; On Transfer Complete:
+4DCBF807=Na voltooide overdracht:
+; Once
+D372DCEE=Eenmalig
+; One connection only
+3095E93C=Slechts één verbinding
+; Only during a connection
+528F833C=Alleen tijdens een verbinding
+; Only for ports other than 21 and with SSL/TLS
+4EE4DFAB=Alleen voor andere poorten dan 21 en met SSL/TLS
+; Only while a connection is being made
+5113A69D=Alleen tijdens het verbinden
+; Only with a key file (General tab)
+34700363=Alleen met een sleutelbestand (tabblad Algemeen)
+; Only with SFTP
+ABDD791C=Alleen bij SFTP
+; Open
+04422C9A=Openen
+; Open a new folder right away
+459A3E1F=Een nieuwe map meteen openen
+; Open a separate shell session in PuTTY?
+913D4645=Een aparte shellsessie in PuTTY openen?
+; Open Folder
+9E9A3BFB=Map openen
+; Open folders with a double click
+A03B49DD=Mappen met dubbelklik openen
+; Open in Editor
+01EF0A77=Openen in editor
+; Open in PuTTY
+0D39EEE5=Openen in PuTTY
+; Open in terminal
+2236389E=Openen in terminal
+; Open Telnet sessions in PuTTY for FTP sessions
+E40525B5=Telnet-sessies in PuTTY openen voor FTP-sessies
+; Open the config in Notepad, for Match, Include and further options
+0A6C029F=De config in Kladblok openen, voor Match, Include en andere opties
+; Open the key in PuTTYgen (%s)
+996ED6D3=De sleutel in PuTTYgen openen (%s)
+; Open the list of edited files when editing starts
+B0AEFEF7=De lijst met bewerkte bestanden openen als het bewerken begint
+; Open with
+D8175696=Openen met
+; Open with:
+0DBA1718=Openen met:
+; Open...
+4B24C02B=Openen...
+; Opening a second connection for the shell
+9237E4BD=Tweede verbinding voor de shell openen
+; Options
+1F88C31B=Opties
+; outdated
+AC8F66E1=verouderd
+; Overwrite
+A93002A5=Overschrijven
+; Overwrite All
+741F8EEB=Alles overschrijven
+; Own folder for the logs of each session
+43D170FB=Eigen map voor de logboeken van elke sessie
+; Own skip list
+7D4A9B83=Eigen overslaglijst
+; Owner
+0EA1C978=Eigenaar
+; Owner and Group
+F7FA51E4=Eigenaar en groep
+; Owner and group can only be changed with SFTP
+534307F0=Eigenaar en groep kunnen alleen bij SFTP worden gewijzigd
+; Owner:
+4ADE6EF8=Eigenaar:
+; Parent Directory
+25BF4CFF=Bovenliggende map
+; Partial Match
+36663625=Gedeeltelijke overeenkomst
+; Passive Mode (PASV)
+3BB3234B=Passieve modus (PASV)
+; Passphrase
+FD5060B3=Wachtwoordzin
+; Passphrase required
+CA9A53FE=Wachtwoordzin vereist
+; Password
+CCB42483=Wachtwoord
+; Password (optional)
+3B8746F1=Wachtwoord (optioneel)
+; Password is missing
+0D491BBD=Wachtwoord ontbreekt
+; Password of the key
+F37D94D4=Wachtwoord van de sleutel
+; Password or token:
+91738FB4=Wachtwoord of token:
+; Password sent by keyboard-interactive login.
+D38A2366=Wachtwoord verzonden via keyboard-interactive.
+; Password:
+60735081=Wachtwoord:
+; Passwords of the sites are then only obscured, not encrypted.
+D7CB5456=Wachtwoorden van de sites zijn dan alleen nog verhuld, niet versleuteld.
+; Paste
+5D97579C=Plakken
+; Path and Name
+F10A4D33=Pad en naam
+; Path to PuTTY terminal program:
+8F10493C=Pad naar het PuTTY-terminalprogramma:
+; Patterns
+E8DBBF86=Patronen
+; Patterns:
+103DCB95=Patronen:
+; Pause between attempts
+D875BE25=Pauze tussen pogingen
+; Pause once this file is done
+BF7AE2C0=Pauzeren zodra dit bestand klaar is
+; PC speaker
+A21EB7B5=Pc-luidspreker
+; PEM could not be read: %s
+87FB538F=PEM kan niet worden gelezen: %s
+; percent sign
+45842273=procentteken
+; Permissions were not copied: %s
+CCA2D879=Rechten zijn niet gekopieerd: %s
+; Play sounds
+AFB909A4=Geluiden afspelen
+; Please choose a queue file
+850D473C=Kies een wachtrijbestand
+; Please edit in the editor: Match (%s), Include (%s)
+1400CB1C=Bewerk dit in de editor: Match (%s), Include (%s)
+; Please enter a name
+C4F0A858=Voer een naam in
+; Please enter the new password on the SFTP tab of these sites: %s
+F50491E5=Voer het nieuwe wachtwoord in op het tabblad SFTP van deze sites: %s
+; Please wait...
+CEB4649D=Even geduld...
+; Port
+E3A3F2F2=Poort
+; Port must be between 1 and 65535
+D83B7198=Poort moet tussen 1 en 65535 liggen
+; portable
+C26DA664=portable
+; Position
+BF5A86A3=Positie
+; Precondition failed, the target may already exist
+E6788924=Voorwaarde niet vervuld, het doel bestaat mogelijk al
+; Preferences
+6FAD2922=Voorkeuren
+; Press the new key combination
+80AD1D97=Druk op de nieuwe toetscombinatie
+; Preview
+763816AC=Voorbeeld
+; Print...
+435522D1=Afdrukken...
+; Priority List
+E47EC614=Prioriteitenlijst
+; Private key for SFTP
+AE7CC73E=Privésleutel voor SFTP
+; Program for editing
+3D535012=Programma om te bewerken
+; Program for viewing
+00BE8770=Programma om te bekijken
+; Program:
+073FFE27=Programma:
+; Progress
+DB779010=Voortgang
+; Prompt
+6543690E=Vragen
+; prompt
+62EF6C38=vraag
+; Prompts
+FCD3A165=Vragen bij
+; Protect passwords
+7876EBC2=Wachtwoorden beveiligen
+; Protect the Site Manager with a password. Without it the sites cannot be opened, there is no way to recover it.
+1B3B2661=Sitebeheer met een wachtwoord beveiligen. Zonder dit wachtwoord kunnen de sites niet worden geopend, een vergeten wachtwoord is niet te herstellen.
+; Proxy
+B2B3E6BA=Proxy
+; Proxy authentication required
+4CE1D9B1=Aanmelding bij de proxy vereist
+; Proxy Server
+1AD68B25=Proxyserver
+; Public
+3C182B2B=Openbaar
+; Public key accepted (Pageant).
+5F77301E=Openbare sleutel geaccepteerd (Pageant).
+; Public key accepted.
+0866626B=Openbare sleutel geaccepteerd.
+; public only
+E006069F=alleen openbaar
+; Put at the end of the queue before the next attempt
+0F6F858F=Voor de volgende poging achteraan in de wachtrij zetten
+; Put into the notification area when minimized
+398D5211=Bij minimaliseren in het systeemvak plaatsen
+; Put the selected entries into the queue for deletion?
+F6FB5C88=De geselecteerde items in de wachtrij zetten om te verwijderen?
+; PuTTY file is outdated
+8EE3AE10=PuTTY-bestand is verouderd
+; PuTTY only
+CD81C24B=Alleen PuTTY
+; PuTTY only reads .ppk keys. Save one with PuTTYgen beside the key file (same name plus .ppk); until then PuTTY asks for the password or uses Pageant.
+D9CB1B25=PuTTY leest alleen .ppk-sleutels. Sla er met PuTTYgen een op naast het sleutelbestand (zelfde naam plus .ppk), tot die tijd vraagt PuTTY om het wachtwoord of gebruikt het Pageant.
+; PuTTY path in the preferences not found, searching automatically
+89914E5B=PuTTY-pad uit de voorkeuren niet gevonden, er wordt automatisch gezocht
+; PuTTY registry key:
+6A89F1A5=Registersleutel van PuTTY:
+; putty.exe not found
+AE67F9E6=putty.exe niet gevonden
+; PuTTYgen could not be started: %s
+7ADBC64F=PuTTYgen kon niet worden gestart: %s
+; PuTTYgen was not found (PuTTY not installed and no puttygen.exe beside Fileject.exe)
+7E112CD0=PuTTYgen is niet gevonden (PuTTY niet geïnstalleerd en geen puttygen.exe naast Fileject.exe)
+; Question
+4F812B18=Vraag
+; Queue
+BE3C5067=Wachtrij
+; Queue As
+3F2E3DF8=In wachtrij als
+; Queue Complete
+98EC5999=Wachtrij voltooid
+; Queue complete
+619A3BCF=Wachtrij voltooid
+; Queue Delete
+054E2842=In wachtrij: verwijderen
+; Queue File
+BD22A516=Wachtrijbestand
+; Queue file
+1D100A28=In de wachtrij
+; Queue file:
+21A68ECF=Wachtrijbestand:
+; Queue List
+75756B1E=Wachtrij
+; Queue Move
+DE83A47E=In wachtrij: verplaatsen
+; Queue Raw Command
+1AA1F75A=In wachtrij: raw-opdracht
+; Queue Rename
+E6C1008B=In wachtrij: hernoemen
+; Queue scheduled for
+48147201=Wachtrij gepland voor
+; Queue window
+B314A82E=Wachtrijvenster
+; Queue/Status
+B2144130=Wachtrij/status
+; Quick Connect
+77962B8E=Snel verbinden
+; Quick guide
+EED24072=Korte handleiding
+; Quit Fileject
+ED4C37C3=Fileject afsluiten
+; Quotation marks and line breaks are not allowed
+68ADF0B5=Aanhalingstekens en regeleinden zijn niet toegestaan
+; Read
+3865EE59=Lezen
+; Read only
+9C5E1AD4=Alleen-lezen
+; Read the files again
+5A41D413=De bestanden opnieuw lezen
+; readable by others
+D030A2AB=leesbaar voor anderen
+; Reading SSH keys...
+64CE4289=SSH-sleutels lezen...
+; Reading the list of releases
+79F3FFED=Lijst met releases lezen
+; Reason
+3C148D3A=Reden
+; Receive
+A0CE08AD=Ontvangen
+; Red: shortcut is used more than once.
+066F50E8=Rood: sneltoets wordt meer dan eens gebruikt.
+; Redo
+D2C0C394=Opnieuw
+; Refresh
+AF3C9967=Vernieuwen
+; Refresh Both Sides
+3B9D0879=Beide panelen vernieuwen
+; Reject names in a wrong character set
+A03B79D8=Namen met een verkeerde tekenset weigeren
+; Release address (Gitea or GitHub)
+2C8B9DA8=Releaseadres (Gitea of GitHub)
+; Release Date
+24E884B5=Releasedatum
+; Release Type
+02A8E4E6=Releasetype
+; Reload
+A514CB63=Opnieuw laden
+; Reload the list after a transfer
+D03E94BD=De lijst na een overdracht opnieuw laden
+; Remark
+E666DD0F=Toelichting
+; Remember edited files
+A7A9B44A=Bewerkte bestanden onthouden
+; Remember password
+2E0A27BE=Wachtwoord onthouden
+; Remember session password and pass it to PuTTY (SSH)
+797242DE=Sessiewachtwoord onthouden en aan PuTTY doorgeven (SSH)
+; Remote
+5D1A7A84=Extern
+; Remote Browser
+E9317A25=Externe browser
+; Remote Edit
+59E02534=Bewerken op server
+; Remote Path
+D3817021=Extern pad
+; Remove
+6F2C1806=Verwijderen
+; Remove only takes the folder off the list, the files stay.
+46929D25=Verwijderen haalt de map alleen uit de lijst, de bestanden blijven bestaan.
+; Remove password
+19E3B2C2=Wachtwoord verwijderen
+; Remove Selected
+4DFE29C7=Selectie verwijderen
+; Remove Site Manager Password
+9E5F946E=Wachtwoord Sitebeheer verwijderen
+; Remove the Site Manager password?
+5559D513=Het wachtwoord van Sitebeheer verwijderen?
+; Removed empty folder
+6E1034A9=Lege map verwijderd
+; Rename
+DE315178=Hernoemen
+; Repeat
+AFFBB6F6=Herhalen
+; Repeat password:
+9D924378=Wachtwoord herhalen:
+; Repeat task
+1BBA548C=Taak herhalen
+; Replace
+C3201DD9=Vervangen
+; Replace &All
+80A296D3=&Alles vervangen
+; Replace with:
+1DF841A1=Vervangen door:
+; Replace...
+5C19F4B3=Vervangen...
+; Replaced
+671100A1=Vervangen
+; Reply, left side
+4F6829B5=Antwoord, links
+; Reply, right side
+21D20B08=Antwoord, rechts
+; Report this address instead
+A897EE01=In plaats daarvan dit adres melden
+; Reset
+915C9049=Resetten
+; Resource is locked
+5276D036=Resource is vergrendeld
+; Restart computer
+91E8C96D=Computer opnieuw opstarten
+; Restore
+486A1663=Herstellen
+; Restore Fileject for confirmations
+17E4A95E=Fileject naar voren halen voor bevestigingen
+; Restore Queue
+85A2D726=Wachtrij herstellen
+; Restore Settings
+0E1E9590=Instellingen herstellen
+; Result
+14C6C425=Resultaat
+; Results
+501EDD88=Resultaten
+; Resume
+676DD596=Hervatten
+; Resume All
+6D8E36BF=Alles hervatten
+; Resume Support
+C1ED9635=Hervatten mogelijk
+; Resume uploads with APPE
+8E84B03F=Uploads hervatten met APPE
+; retrieving properties
+C9F5B554=bij ophalen van eigenschappen
+; Retry Count
+C3C712BC=Aantal pogingen
+; Retry Delay
+F484D645=Wachttijd voor poging
+; Right
+750B5A10=Rechts
+; Right folder tree
+099DB69D=Rechter mappenstructuur
+; Rule Set
+63BFF652=Regelset
+; Rules
+485BB638=Regels
+; Rules are checked from top to bottom, the first matching rule decides.
+0702E412=Regels worden van boven naar beneden gecontroleerd, de eerste passende regel beslist.
+; Rules are checked from top to bottom; the first rule whose size and date fit decides. Size and date compare the source with the existing target. Prompt asks during the transfer.
+41A9699B=Regels worden van boven naar beneden gecontroleerd. De eerste regel waarvan grootte en datum passen, beslist. Grootte en datum vergelijken de bron met het bestaande doel. Bij Vragen beslist u tijdens de overdracht.
+; Rules for transfers
+D924797E=Regels voor overdrachten
+; Run
+683BE220=Uitvoeren
+; Run failed transfers once more at the end
+7E306F89=Mislukte overdrachten aan het einde nog een keer uitvoeren
+; Run the following command on save:
+9DCE1500=De volgende opdracht uitvoeren bij opslaan:
+; Running for
+BD31C0FF=Looptijd
+; S&ession
+824EE7F6=Sess&ie
+; Same date
+49D4BD96=Zelfde datum
+; Same size
+148AAE86=Zelfde grootte
+; same, prefilled with the selected file
+D4E530A6=hetzelfde, vooraf ingevuld met het geselecteerde bestand
+; Saturday
+E91CD4E0=Zaterdag
+; Save
+F55495E0=Opslaan
+; Save As
+2EB0FAD7=Opslaan als
+; Save As...
+B7B72F3B=Opslaan als...
+; Save changes to this site?
+12FC3802=Wijzigingen in deze site opslaan?
+; Save changes?
+F265990D=Wijzigingen opslaan?
+; Save for PuTTY
+65D36FE0=Voor PuTTY opslaan
+; Save Path
+2DF566E9=Pad opslaan
+; Save Queue
+36B299C3=Wachtrij opslaan
+; Save the queue after every change
+F0724AC2=De wachtrij na elke wijziging opslaan
+; Save the queue when closing
+736F7E32=De wachtrij opslaan bij het sluiten
+; Save your servers in the Site Manager and connect from there. Quick Connect is for a one-time connection. Sites from FileZilla can be taken over with Sites > Import Sites.
+4CB20757=Sla uw servers op in Sitebeheer en maak van daaruit verbinding. Snel verbinden is bedoeld voor een eenmalige verbinding. Sites uit FileZilla kunt u overnemen met Sites > Sites importeren.
+; Saved Queues
+AE710781=Opgeslagen wachtrijen
+; Scale Values
+A60BDC64=Waarden op de as
+; Scan Depth
+E963BE87=Scandiepte
+; Schedule
+A34E73AD=Planning
+; Schedule At
+3DD0DCA1=Plannen om
+; Schedule End
+8E155B69=Einde planning
+; Schedule Start
+95F17D1B=Begin planning
+; Schedule task:
+94119B33=Taak plannen:
+; Scheduled queue started
+1AA442A1=Geplande wachtrij gestart
+; Scheduled queue stopped
+08949C97=Geplande wachtrij gestopt
+; Scheduled task
+2B5993CA=Geplande taak
+; Scheduled Tasks
+A1559232=Geplande taken
+; Search
+B35CDE91=Zoeken
+; Search Depth
+ED129468=Zoekdiepte
+; Search...
+9BF49121=Zoeken...
+; seconds
+2FD609E6=seconden
+; Secure site to site transfers (not supported by all servers)
+380DD737=Beveiligde overdracht van site naar site (niet door alle servers ondersteund)
+; Security
+3CEDB797=Beveiliging
+; Security > Set Site Manager Password protects the saved sites with a password.
+6562497E=Beveiliging > Wachtwoord Sitebeheer instellen beveiligt de opgeslagen sites met een wachtwoord.
+; Segoe UI
+95EF8684=Segoe UI
+; Select &All
+0D2831F4=&Alles selecteren
+; Select a command on the left or create a new one.
+ECAA987E=Selecteer links een opdracht of maak een nieuwe.
+; Select All
+27833D8A=Alles selecteren
+; Select all
+1FCE7B6A=Alles selecteren
+; Select key folder
+9017A88B=Sleutelmap selecteren
+; Select Marked
+24F9E743=Gemarkeerde selecteren
+; Select Queue
+F56DA5D0=Wachtrij selecteren
+; Select the items to restore
+C370E4C9=Selecteer de onderdelen die u wilt herstellen
+; Select the last used site when the Site Manager opens
+1F469EEA=De laatst gebruikte site selecteren als Sitebeheer opent
+; Select Unmatched
+7230DE08=Afwijkende selecteren
+; Selected
+61DFDDD0=Geselecteerd
+; Selected Site
+482E9729=Geselecteerde site
+; Selective &Transfer
+20046587=Selectieve over&dracht
+; Send
+074195F3=Verzenden
+; Send "Translate: f" header (IIS)
+8BB8B7F3=Header "Translate: f" verzenden (IIS)
+; Send a command now and then to stay connected
+07CC539E=Af en toe een opdracht verzenden om verbonden te blijven
+; Send command (QUOTE)
+B5D816E8=Opdracht verzenden (QUOTE)
+; Send commands unencrypted once logged in (CCC)
+3586E30A=Opdrachten na het aanmelden onversleuteld verzenden (CCC)
+; Send NOOP command during transfer. (not recommended)
+082AE339=NOOP-opdracht verzenden tijdens overdracht. (niet aanbevolen)
+; Send NOOP during transfer (not recommended)
+A8E85204=NOOP verzenden tijdens overdracht (niet aanbevolen)
+; Sent a keep-alive
+6F5A7D92=Keep-alive verzonden
+; Server
+5DC1D0C0=Server
+; Server Address
+0899B645=Serveradres
+; Server Certificate
+E4F80AF3=Servercertificaat
+; server does not support secure site to site transfers
+27C8AB33=server ondersteunt geen beveiligde overdracht van site naar site
+; Server error
+1F19BA94=Serverfout
+; Server not reachable
+D04F75F1=Server niet bereikbaar
+; Server peculiarities, only change when a server needs it:
+67023A8F=Eigenaardigheden van de server, alleen wijzigen als een server dit nodig heeft:
+; Server rejected the key
+FBAC4C3A=Server heeft de sleutel geweigerd
+; Server to server
+B4F786E7=Server naar server
+; Service unavailable
+D49A8588=Service niet beschikbaar
+; Session logs to keep (0 = all)
+DBC26E4C=Te bewaren sessielogboeken (0 = alle)
+; Set Active
+BD8A6FB7=Activeren
+; Set GID
+5ED7B10C=GID instellen
+; Set Site Manager Password
+C278CC0D=Wachtwoord Sitebeheer instellen
+; Set UID
+4175C612=UID instellen
+; setting properties
+2C4888D2=bij instellen van eigenschappen
+; Settings
+1C33C293=Instellingen
+; SFTP Encryption
+75F209CA=SFTP-versleuteling
+; SFTP has no command for this. Fileject can open a second connection with a shell on the server and run it there.
+D14D0A81=SFTP heeft hier geen opdracht voor. Fileject kan een tweede verbinding met een shell op de server openen en de opdracht daar uitvoeren.
+; SFTP is ready
+6CD7A3C2=SFTP is gereed
+; Shaded bars
+D047D18C=Balken met kleurverloop
+; Shift
+64CA1441=Shift
+; Shortcut
+D78E5DCA=Sneltoets
+; Shortcuts
+60686AF8=Sneltoetsen
+; Show confirmation
+83B24425=Bevestiging tonen
+; Show hidden entries and drives
+B05FDEF5=Verborgen items en stations tonen
+; Show hidden files (-a)
+A502B102=Verborgen bestanden tonen (-a)
+; Show labels
+A60A029F=Labels tonen
+; Show only errors and transfers at startup
+20CBF8D9=Bij het starten alleen fouten en overdrachten tonen
+; Show password
+90C2E0CB=Wachtwoord tonen
+; Show the log folder
+591FDCE8=De logboekmap tonen
+; Show the password while its field is active
+39047CF4=Het wachtwoord tonen zolang het veld actief is
+; Show the server's own listing
+54B1E31B=Het oorspronkelijke overzicht van de server tonen
+; Show the server's welcome message in a window
+E0F2C27D=Het welkomstbericht van de server in een venster tonen
+; Show toolbar
+95D61E71=Werkbalk tonen
+; Show warning when editing files larger than
+04C2BB4E=Waarschuwen bij het bewerken van bestanden groter dan
+; Shows skipped entries in
+BEB56CB4=Overgeslagen items tonen in
+; Shut down Windows
+CF5AA785=Windows afsluiten
+; Sign out of Windows
+613A4146=Afmelden bij Windows
+; Simple icons for all file types
+4D79FA0A=Eenvoudige pictogrammen voor alle bestandstypen
+; Single menu button
+FE3F952B=Eén menuknop
+; Site
+C971A6DA=Site
+; Site File Search
+3D388D73=Bestanden zoeken op server
+; Site File Search Complete
+98B36B4C=Zoeken naar bestanden op server voltooid
+; Site List
+26131F62=Sitelijst
+; Site Manager
+A37CA62A=Sitebeheer
+; Site Manager locked: the sites stay unavailable until the password is entered.
+7358DB10=Sitebeheer vergrendeld: de sites blijven ontoegankelijk totdat het wachtwoord is ingevoerd.
+; Site Name
+3CF8997C=Sitenaam
+; Site not found
+5E68F152=Site niet gevonden
+; Site to Site (FXP)
+9BCED1A8=Site naar site (FXP)
+; Site:
+72C17C53=Site:
+; Sites
+7DC18567=Sites
+; Size
+57F28B54=Grootte
+; Size Format
+FDC62D31=Grootte-indeling
+; Size is:
+7EE458F6=Grootte is:
+; Size:
+785F5159=Grootte:
+; Skip
+5844FA43=Overslaan
+; Skip All
+BD35CC1F=Alles overslaan
+; Skip files on the list
+FF88E844=Bestanden op de lijst overslaan
+; Skip List
+31247639=Overslaglijst
+; Skip the certificate check on data connections
+62FB737B=Certificaat bij dataverbindingen niet controleren
+; skiplist
+7DE9C85C=overslaglijst
+; Skipped
+14DB349E=Overgeslagen
+; Skipped: %s
+A18B622A=Overgeslagen: %s
+; Slightly larger (110 %)
+656B498E=Iets groter (110 %)
+; Small
+B484C517=Klein
+; Small (90 %)
+4212AF5C=Klein (90 %)
+; SOCKS4 proxy is not supported for WebDAV
+968F5D18=SOCKS4-proxy wordt niet ondersteund voor WebDAV
+; Software\9bis.com\KiTTY
+5348A87B=Software\9bis.com\KiTTY
+; Software\SimonTatham\PuTTY
+8B220D6B=Software\SimonTatham\PuTTY
+; Solid
+65F9E2B8=Effen
+; Sort
+F1165D1C=Sorteren
+; Sort By
+C267B740=Sorteren op
+; Sort by:
+5A5D56F8=Sorteren op:
+; Sort file lists by
+66111D1E=Bestandslijsten sorteren op
+; Sound Events
+09285C85=Geluiden
+; Source is larger
+72031184=Bron is groter
+; Source is newer
+4990900B=Bron is nieuwer
+; Source is older
+1798EB18=Bron is ouder
+; Source is smaller
+9AE942A3=Bron is kleiner
+; Source site (FXP)
+12A9A4F3=Bronsite (FXP)
+; Space in use
+005474D5=Gebruikte ruimte
+; Speed Format
+1CE05628=Snelheidsindeling
+; Speed Limits
+94991C4C=Snelheidslimieten
+; SSH Host Key
+353C7710=SSH-hostsleutel
+; SSH host key
+F40753A6=SSH-hostsleutel
+; SSH Key Management
+502DA17B=SSH-sleutelbeheer
+; SSH Keys
+BB844BAD=SSH-sleutels
+; SSH keys
+1BB6E493=SSH-sleutels
+; SSL certificate
+6640FBE4=SSL-certificaat
+; Stable
+0BD3A3A1=Stabiel
+; Stack overflow
+0F775FC5=Stackoverloop
+; Stalled Transfers
+E9E218E3=Vastgelopen overdrachten
+; Standby
+51851E0F=Slaapstand
+; Start
+5EB87A8B=Starten
+; Start a new graph with each connection
+19ECE304=Bij elke verbinding een nieuwe grafiek beginnen
+; Start again when nothing arrives for
+6CB3A5E7=Opnieuw beginnen als er niets binnenkomt gedurende
+; Start in
+24335DBE=Starten in
+; Start time:
+1B6A3D8A=Begintijd:
+; Start with the Site Manager open
+B042E87B=Starten met Sitebeheer geopend
+; Statistics
+AD8E88F2=Statistieken
+; Status
+7CAC602A=Status
+; Status Window
+985CBF91=Statusvenster
+; Sticky
+94E52BF1=Sticky
+; Sto&p
+8D9C0BC8=Sto&ppen
+; Stop
+1964B988=Stoppen
+; Stop editing
+02C8DF18=Bewerken beëindigen
+; Stop the queue at
+446C6647=Wachtrij stoppen om
+; Successful
+2A703E51=Geslaagd
+; Summary
+01955FFF=Samenvatting
+; SUMMARY  %s files (%s bytes), %s failed, %s skipped
+744EA1FF=SAMENVATTING  %s bestanden (%s bytes), %s mislukt, %s overgeslagen
+; Sunday
+CBF2C4F7=Zondag
+; Swap &Panes
+4F08490B=&Panelen wisselen
+; Switch on synchronized browsing once connected
+E41B88B5=Gesynchroniseerd bladeren inschakelen na het verbinden
+; Synchronized Browsing
+54408821=Gesynchroniseerd bladeren
+; Synchronized browsing is not possible here
+04E101B7=Gesynchroniseerd bladeren is hier niet mogelijk
+; System
+CEE114BD=Systeem
+; Tab jumps between the two file lists
+D6B8146C=Tab springt tussen de twee bestandslijsten
+; Take failed transfers out of the queue
+49267899=Mislukte overdrachten uit de wachtrij halen
+; Target
+41C32ACA=Doel
+; Target already exists
+84E1A93E=Doel bestaat al
+; Target site (FXP)
+5CF10D46=Doelsite (FXP)
+; Task
+F24C741B=Taak
+; Task name:
+8FBE1790=Taaknaam:
+; Taskbar Caption
+29095290=Taakbalktitel
+; TCP buffer
+AE69EA8D=TCP-buffer
+; Temporary files of an interrupted write are left, please check: %s
+45BA3728=Er zijn tijdelijke bestanden van een onderbroken schrijfactie achtergebleven, controleer: %s
+; Test
+784DD132=Testen
+; Text
+9BB908F9=Tekst
+; Text &Editor
+027EF10C=Tekst&editor
+; Text color
+85CB4E70=Tekstkleur
+; Text Editor
+426D426A=Teksteditor
+; The certificate could not be verified
+956E35F2=Het certificaat kon niet worden geverifieerd
+; The certificate has changed!
+C1EE56A6=Het certificaat is gewijzigd!
+; The config belongs to ssh, Fileject itself does not use it. Other options of the entry stay, the old state is kept as config.old.
+4A72A69F=De config hoort bij ssh, Fileject zelf gebruikt deze niet. Andere opties van het item blijven staan, de oude versie blijft bewaard als config.old.
+; The config gets the new name, the old state is kept as config.old. Please adjust files included with Include yourself.
+691A79C1=De config krijgt de nieuwe naam, de oude versie blijft bewaard als config.old. Pas bestanden die met Include zijn opgenomen zelf aan.
+; The config has changed and was read again. Please select the entry again.
+67BEC8CC=De config is gewijzigd en opnieuw gelezen. Selecteer het item opnieuw.
+; The config is not valid UTF-8. Please use Open in Editor.
+F80DC361=De config is geen geldige UTF-8. Gebruik "Openen in editor".
+; The config still uses it for: %s
+9CBEAC43=De config gebruikt deze nog voor: %s
+; The connection is busy, please wait until the transfer is finished
+FA43B131=De verbinding is bezet, wacht tot de overdracht klaar is
+; the current remote path
+BCE812CB=het huidige externe pad
+; The downloaded file is not a valid zip archive
+91E9FDD9=Het gedownloade bestand is geen geldig zip-archief
+; The entry has changed in the meantime. Please cancel and select it again.
+3D634785=Het item is intussen gewijzigd. Annuleer en selecteer het opnieuw.
+; The event loop could not be started: 
+DBECC69E=De gebeurtenislus kon niet worden gestart: 
+; The event loop was aborted: 
+0216E37B=De gebeurtenislus is afgebroken: 
+; the first value again
+5618B1D5=de eerste waarde nogmaals
+; The folder is already in the list.
+CDC72ABE=De map staat al in de lijst.
+; The host key has changed!
+AE06C6E7=De hostsleutel is gewijzigd!
+; the host name of the session
+BA07FEF0=de hostnaam van de sessie
+; The key is in the old PEM format and is saved in the OpenSSH format. Older programs cannot read that.
+F0CD065E=De sleutel heeft de oude PEM-indeling en wordt in de OpenSSH-indeling opgeslagen. Oudere programma's kunnen die niet lezen.
+; The key is protected by a passphrase; enter it on the SFTP tab.
+21320721=De sleutel is beveiligd met een wachtwoordzin. Voer die in op het tabblad SFTP.
+; the name of the session
+64247A7E=de naam van de sessie
+; the output of the local command
+370D70AE=de uitvoer van de lokale opdracht
+; the password of the session
+5AAA0745=het wachtwoord van de sessie
+; The passwords do not match
+E37A0C9D=De wachtwoorden komen niet overeen
+; The passwords do not match.
+808977B7=De wachtwoorden komen niet overeen.
+; the path to the private key of the session
+D7F61D43=het pad naar de privésleutel van de sessie
+; the port number of the session
+91240410=het poortnummer van de sessie
+; The program is being closed.
+B0501868=Het programma wordt afgesloten.
+; The program kept running or was just being closed.
+ABF283A0=Het programma bleef actief of werd net afgesloten.
+; The PROPFIND answer has no multistatus element.
+3F36EC64=Het PROPFIND-antwoord bevat geen multistatus-element.
+; The PROPFIND answer is not valid XML.
+699A9BD6=Het PROPFIND-antwoord is geen geldige XML.
+; The PuTTY file is changed along with it.
+7261F51D=Het PuTTY-bestand wordt mee gewijzigd.
+; The release has no update information:
+F830FB44=De release heeft geen updategegevens:
+; The server allows no more requests for now, please try again in an hour
+1C10424E=De server staat voorlopig geen aanvragen meer toe, probeer het over een uur opnieuw
+; The server did not take over the file time
+21F4B106=De server heeft de bestandstijd niet overgenomen
+; The server does not know the FEAT command
+B2ADA167=De server kent de opdracht FEAT niet
+; The server redirects to another address, use this one
+3BB96DF4=De server verwijst door naar een ander adres, gebruik dat adres
+; The server's certificate could not be verified. Only accept it if the fingerprint matches.
+D7E3D448=Het certificaat van de server kon niet worden geverifieerd. Accepteer het alleen als de vingerafdruk klopt.
+; The server's host key is not known yet. Only accept it if the fingerprint matches.
+9CA48610=De hostsleutel van de server is nog niet bekend. Accepteer deze alleen als de vingerafdruk klopt.
+; The shortcuts can be changed under Options > Preferences > Interface > Shortcuts.
+27DDF3CD=De sneltoetsen kunt u wijzigen onder Opties > Voorkeuren > Interface > Sneltoetsen.
+; The Site Manager is protected with a password. Enter it to use your sites.
+6DF41A47=Sitebeheer is met een wachtwoord beveiligd. Voer het in om uw sites te gebruiken.
+; The sites in the Site Manager get the new name.
+743B584D=De sites in Sitebeheer krijgen de nieuwe naam.
+; The skip list is checked before the rule set.
+087B3196=De overslaglijst wordt vóór de regelset gecontroleerd.
+; The start folder was not found on the server
+DD6F4CAC=De startmap is niet gevonden op de server
+; The task starts Fileject with this queue file, transfers it and then performs the selected action. Save a queue with Queue > Save As.
+AE8AD88E=De taak start Fileject met dit wachtrijbestand, draagt het over en voert daarna de gekozen actie uit. Sla een wachtrij op met Wachtrij > Opslaan als.
+; The update information is not signed by the publisher
+949DA0C2=De updategegevens zijn niet door de uitgever ondertekend
+; the user name of the session
+D3EE37F5=de gebruikersnaam van de sessie
+; The window could not be opened: 
+F47347C2=Het venster kon niet worden geopend: 
+; Theme
+56B4C80C=Thema
+; Then:
+864DD7AA=Daarna:
+; There is no recycle bin at this place, the files cannot be restored.
+3509ADC6=Er is op deze locatie geen Prullenbak, de bestanden kunnen niet worden hersteld.
+; There is no such folder
+F7C1E98E=Deze map bestaat niet
+; These sites still use it: %s
+603A93C7=Deze sites gebruiken de sleutel nog: %s
+; This file already exists
+D9F72F6B=Dit bestand bestaat al
+; This folder does not exist!
+DA6B94D9=Deze map bestaat niet!
+; This host key is marked as revoked in known_hosts.
+F5462FA2=Deze hostsleutel is in known_hosts als ingetrokken gemarkeerd.
+; This installation is distributed centrally. The update comes from IT and not through LiveUpdate.
+5C1C1515=Deze installatie wordt centraal gedistribueerd. De update komt van de IT-afdeling en niet via LiveUpdate.
+; This task was not created with Fileject.
+592E847F=Deze taak is niet met Fileject gemaakt.
+; Through a proxy Fileject always uses passive mode.
+0B292D4A=Via een proxy gebruikt Fileject altijd de passieve modus.
+; Through this computer (works with any protocol)
+C95B9ACC=Via deze computer (werkt met elk protocol)
+; Thursday
+B781F0FA=Donderdag
+; Time Elapsed
+0620A1E8=Verstreken tijd
+; Time left for the queue
+F09EA96A=Resterende tijd voor de wachtrij
+; Time Remaining
+734A583F=Resterende tijd
+; Time Zone
+541793A9=Tijdzone
+; Timeout
+4EFC4C0E=Time-out
+; Times
+DC16C188=keer
+; To the clipboard
+781ED466=Naar het klembord
+; Too large to drag out, please use the queue
+5DD1A536=Te groot om naar buiten te slepen, gebruik de wachtrij
+; Too many requests
+F2093C50=Te veel aanvragen
+; Toolbar
+507852CA=Werkbalk
+; Toolbar entries (check = visible)
+4AD11ACA=Werkbalkitems (vinkje = zichtbaar)
+; Top
+2694592A=Boven
+; Total
+03EECE5A=Totaal
+; Total Connections
+043C6BA5=Totaal aantal verbindingen
+; Total Groups
+3DC4646A=Totaal aantal groepen
+; Total Sites
+C25B2396=Totaal aantal sites
+; Totals
+90B3992F=Totalen
+; Transfer
+B942C196=Overdracht
+; Transfer &Mode
+0A8B28A4=Overdrachts&modus
+; Transfer aborted
+F392CED0=Overdracht afgebroken
+; Transfer As
+54CFC378=Overdragen als
+; Transfer Error
+0888A1E1=Overdrachtsfout
+; Transfer Filename
+257598A7=Bestandsnaam
+; Transfer files
+92A172CD=Bestanden overdragen
+; Transfer From (RETR) / Active Mode (PORT)
+714BE6CC=Bron (RETR) verbindt actief (PORT)
+; Transfer Graph
+5C10184C=Overdrachtsgrafiek
+; Transfer it
+97F6F871=Overdragen
+; Transfer Progress
+3B7F8384=Overdrachtsvoortgang
+; Transfer Progressbar
+40D798E8=Voortgangsbalk
+; Transfer Queue
+2AA862F3=Wachtrij overdragen
+; Transfer Selected
+81D7CE44=Selectie overdragen
+; Transfer Speed
+5A73E366=Overdrachtssnelheid
+; Transfer To (STOR) / Passive Mode (PASV)
+32F082BF=Doel (STOR) wacht passief (PASV)
+; Transferred: %s %s in %s (%s)
+ACDC1180=Overgedragen: %s %s in %s (%s)
+; Transferring
+F76891D6=Bezig met overdragen
+; Translate
+C8E1E1D4=Vertalen
+; Translate...
+00AB3B7C=Vertalen...
+; Trusted host keys and certificates
+BB319189=Vertrouwde hostsleutels en certificaten
+; Try failed transfers again
+03D3DE90=Mislukte overdrachten opnieuw proberen
+; Tuesday
+23A08965=Dinsdag
+; Type
+2CECF817=Type
+; Under Status
+FFF15854=Onder statusvenster
+; Undo
+434214CC=Ongedaan maken
+; Unexpected answer
+1C7CC678=Onverwacht antwoord
+; Unexpected answer from the server
+C97790E8=Onverwacht antwoord van de server
+; Unexpected Content-Range, resuming is not possible
+84A8E951=Onverwachte Content-Range, hervatten is niet mogelijk
+; unknown
+AD26A7C7=onbekend
+; Unknown host key
+2CF10015=Onbekende hostsleutel
+; Unknown name
+CC554F7A=Onbekende naam
+; Unlock Site Manager
+EE092C22=Sitebeheer ontgrendelen
+; Up
+D610CAD2=Omhoog
+; Update available
+14E7B468=Update beschikbaar
+; Update now
+3A6A62B6=Nu bijwerken
+; Upload
+1011E329=Uploaden
+; Upload changed file
+1CBCBAC8=Gewijzigd bestand uploaden
+; uploading
+3A61E46E=bij uploaden
+; Uploading %s
+BC2C355D=%s uploaden
+; Upper case
+E7ADD1AB=Hoofdletters
+; Upwards
+B0238A0D=Omhoog
+; URL
+62D10724=URL
+; URL (with password)
+B7E8D08A=URL (met wachtwoord)
+; Use Compression
+724BAB1B=Compressie gebruiken
+; Use only these local ports
+C7B2E7E1=Alleen deze lokale poorten gebruiken
+; Use this list
+BF4FFFC0=Deze lijst gebruiken
+; Use to edit files
+BD4BED19=Gebruiken om bestanden te bewerken
+; Use to view files
+E6DA3F77=Gebruiken om bestanden te bekijken
+; Used by
+C2FE7835=Gebruikt door
+; User
+2DA17977=Gebruiker
+; User ID
+9994C10E=Gebruikers-ID
+; User ID for Ident
+957CEB5C=Gebruikers-ID voor Ident
+; Users
+D5428AED=Gebruikers
+; Variable
+353BE5DB=Variabele
+; Verifying signature
+5CD64634=Handtekening verifiëren
+; Version
+70A1EA5F=Versie
+; Vertical
+510016CA=Verticaal
+; Vertical ScrollBar
+921D4BFF=Verticale schuifbalk
+; Very large (150 %)
+FA55B4D8=Zeer groot (150 %)
+; View
+5ECF04B0=Beeld
+; View File
+2B64A0CF=Bestand bekijken
+; view only, editing would be very slow
+8B38D50E=alleen bekijken, bewerken zou erg traag zijn
+; Viewing and editing
+488E3B97=Bekijken en bewerken
+; Waiting
+A767B432=Wacht
+; Warnings
+903F8444=Waarschuwingen
+; Watch
+91CA6522=Bewaken
+; Watching
+C81DBD3C=Wordt bewaakt
+; Web address for "Copy URL"
+E146D0D2=Webadres voor "URL kopiëren"
+; WebDAV cannot resume uploads, the file is sent again
+380B2C34=WebDAV kan uploads niet hervatten, het bestand wordt opnieuw verzonden
+; WebDAV error
+7DB89974=WebDAV-fout
+; WebDAV over HTTPS
+2F9B4A21=WebDAV via HTTPS
+; WebDAV path
+01F43D7A=WebDAV-pad
+; Wednesday
+178F97DF=Woensdag
+; week(s) on
+08C4049B=week/weken op
+; Weekly
+5970AF12=Wekelijks
+; What would you like to do?
+8A04EC9A=Wat wilt u doen?
+; When &transfers are done
+E0C14D08=Als &overdrachten klaar zijn
+; When an edited file is saved
+8E90D1E4=Als een bewerkt bestand wordt opgeslagen
+; Window size is locked, click to unlock
+CD3D7F59=Venstergrootte is vergrendeld, klik om te ontgrendelen
+; Without entries, the built-in read access is used.
+697EF620=Zonder gegevens wordt de ingebouwde leestoegang gebruikt.
+; Without HTTPS the password is sent readable
+6FE91607=Zonder HTTPS wordt het wachtwoord leesbaar verzonden
+; Word Wrap
+FDEE89B3=Tekstterugloop
+; Wrap long lines
+F507860B=Lange regels afbreken
+; Write
+BCAA555B=Schrijven
+; Write a log
+BA58A21B=Een logboek schrijven
+; Writing...
+FB9E66B1=Schrijven...
+; Wrong passphrase
+D24CFC0D=Onjuiste wachtwoordzin
+; Wrong password
+F09B9B04=Onjuist wachtwoord
+; Yes
+4DAA7349=Ja
+; Zip old log files
+0F6B3B76=Oude logbestanden inpakken

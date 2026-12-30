@@ -1,0 +1,7 @@
+Testschlüssel, kein echter Zugang.
+
+id_ecdsa_p256 und id_rsa_3072 sind öffentliche Testvektoren aus der Rust-Crate ssh-key 0.7.0-rc.11 (tests/examples,
+MIT/Apache-2.0). Ihre .ppk-Dateien hat PuTTYgen erzeugt; sshkeys::to_ppk muss sie byte-gleich nachbauen.
+
+id_ed25519 ist ein eigener Wegwerfschlüssel. Seine .ppk stammt von sshkeys::to_ppk, zu einem Zeitpunkt, als die Funktion
+auch einen ed25519-Schlüssel byte-gleich wie PuTTYgen schrieb.

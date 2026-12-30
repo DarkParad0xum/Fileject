@@ -1,0 +1,2584 @@
+[UTF8/MIXED]
+[Options]
+NAME=Spanish
+VER=2
+REV=1
+AUTH=Fileject
+
+[Strings]
+; %d Object(s) found.
+ACEB3C4F=%d objeto(s) encontrado(s).
+; %s could not be read: %s
+182194F0=No se pudo leer %s: %s
+; %s File
+4177DF1C=%s archivo
+; %s Files
+0F4EE49B=%s archivos
+; %s Folder
+99C1D1F5=%s carpeta
+; %s Folders
+D6400849=%s carpetas
+; %s Free
+80C628C4=%s libre
+; %s handshake completed
+073A7023=Negociación %s completada
+; %s is already the new version
+85585A45=%s ya es la nueva versión
+; %s is still stored as %s
+D7AA0DEC=%s sigue guardado como %s
+; %s occurs twice
+A018BE6B=%s aparece dos veces
+; %s Total
+CB54459C=%s en total
+; %s was not replaced: %s
+CFCDC3E4=%s no se reemplazó: %s
+; %s was not written: %s
+3257DAD2=%s no se escribió: %s
+; %s. Not everything could be restored: %s
+CF072557=%s. No se pudo restaurar todo: %s
+; &Add
+9E0BC3EB=&Añadir
+; &Anonymous
+07006042=&Anónimo
+; &Apply
+DAFB138E=&Aplicar
+; &Calculate Used Site Space
+EC234AA9=&Calcular espacio usado en el sitio
+; &Cancel
+D179B23F=&Cancelar
+; &Close
+74D51E55=&Cerrar
+; &Commands
+11884194=&Comandos
+; &Connect
+7C25AB45=&Conectar
+; &Connection Type
+667DEC86=&Tipo de conexión
+; &Details
+7ACC59D0=&Detalles
+; &Directory
+8349C936=Car&peta
+; &Disconnect
+A943D44F=&Desconectar
+; &Edit Commands
+3F4B9E89=&Editar comandos
+; &Edit on server
+A04805D2=&Editar en el servidor
+; &Export
+C5E361D9=&Exportar
+; &File
+854A6B8B=&Archivo
+; &General
+C6C36410=&General
+; &Graph
+6E919A4D=&Gráfico
+; &Help
+01520137=A&yuda
+; &Horizontal
+FA7A9B90=&Horizontal
+; &Import Sites
+15EB5A80=&Importar sitios
+; &Invert Selection
+26CBE753=&Invertir selección
+; &Load
+2CD3B986=&Cargar
+; &Login Type
+38659B92=Tipo de acce&so
+; &No
+7076FD02=&No
+; &Options
+D8DFA8DD=&Opciones
+; &Paste
+FB82E709=&Pegar
+; &Queue
+1829E0F2=Co&la
+; &Raw Command (quote)
+DF8FE4DB=Comando &directo (QUOTE)
+; &Replace
+0477761F=&Reemplazar
+; &Sites
+DBD435F2=&Sitios
+; &Tools
+8D2E41E6=&Herramientas
+; &Transfer
+CB82F178=&Transferir
+; &User Name
+3A236703=&Nombre de usuario
+; &View
+F728F615=&Ver
+; &Yes
+16F685A5=&Sí
+; (auto detect)
+3B9FEFCB=(autodetectar)
+; (default)
+3C3D0DD8=(predeterminado)
+; (none)
+070BE925=(ninguno)
+; .pub does not match
+1DA18174=.pub no coincide
+; .pub is missing
+CD4232C5=Falta .pub
+; 0 means unlimited
+516EC149=0 significa sin límite
+; A different key was accepted for this server before. This can be maintenance on the server or someone intercepting the connection. Only continue if you know why it changed.
+8A1BAFE5=Antes se aceptó una clave distinta para este servidor. Puede deberse a tareas de mantenimiento en el servidor o a que alguien esté interceptando la conexión. Continúe solo si sabe por qué ha cambiado.
+; A program by
+54E24724=Un programa de
+; A semicolon separates several commands
+889F0E9D=Un punto y coma separa varios comandos
+; Abort
+3B749B20=Interrumpir
+; Aborted
+E1D57D46=Interrumpido
+; About
+74350DE7=Acerca de
+; About Fileject
+1745CC71=Acerca de Fileject
+; Accept once
+546AC73A=Aceptar una vez
+; Access violation
+A674F471=Infracción de acceso
+; Account
+B28B6F38=Cuenta
+; Action
+406089A4=Acción
+; Activate Fileject window on connect
+D0F46C6A=Activar la ventana de Fileject al conectar
+; Active
+4CB2F934=Activo
+; Active Edits
+4354FA01=Ediciones activas
+; Active Mode (PORT)
+BC2F54F5=Modo activo (PORT)
+; Add
+C5573507=Añadir
+; Add Bookmark
+2CD5D1C1=Añadir marcador
+; Add file type
+73C2E346=Añadir tipo de archivo
+; Add or remove further key folders
+886BFD4A=Añadir o quitar otras carpetas de claves
+; Add the connected server
+112D102C=Añadir el servidor conectado
+; Add to config
+E51A283C=Añadir a config
+; Add to Queue
+40B5FFC9=Añadir a la cola
+; Address
+C2F3561D=Dirección
+; Advanced
+45F80A27=Avanzado
+; Advanced Transfer
+C7CC9431=Transferencia avanzada
+; All
+0355373D=Todos
+; All Files
+E2C80DF9=Todos los archivos
+; All files
+230922FD=Todos los archivos
+; All files are transferred in the order of the priority list. Files that are not in it keep their original order.
+03A925AE=Todos los archivos se transfieren en el orden de la lista de prioridades. Los que no figuran en ella conservan su orden original.
+; All hosts
+FDF1041D=Todos los hosts
+; Also remember files edited on the server
+E546DEA2=Recordar también los archivos editados en el servidor
+; Also remember quick connections
+2FE10EA0=Recordar también las conexiones rápidas
+; Alt
+1039AF6B=Alt
+; Always
+A108392D=Siempre
+; Always accept
+188B91ED=Aceptar siempre
+; always included
+634B6B7C=siempre incluida
+; Always on Top
+BC2E86DF=Siempre visible
+; an exclamation mark
+E59359D5=un signo de exclamación
+; and
+07F59B6D=y
+; Announce this IP address in active mode
+EED6BD7A=Anunciar esta dirección IP en modo activo
+; Anonymous
+40C06F0D=Anónimo
+; ANSI (Windows-1252)
+6C62FEF3=ANSI (Windows-1252)
+; Any date
+3DAAB1C9=Cualquier fecha
+; Any size
+60F4A2D9=Cualquier tamaño
+; Application
+22C75216=Aplicación
+; Applications
+EFF8BD08=Aplicaciones
+; Apply
+7CEEA31B=Aplicar
+; Apply changes recursively to subfolders and files
+4BE26ECD=Aplicar los cambios también a subcarpetas y archivos
+; Apply changes to the saved site
+1B77F21E=Aplicar los cambios al sitio guardado
+; Apply To
+163D17D3=Aplicar a
+; Apply to:
+338FCEA6=Aplicar a:
+; As .ppk (PuTTY format 3) beside the key, with the same password
+E4A09265=Como .ppk (formato 3 de PuTTY) junto a la clave, con la misma contraseña
+; As in the settings
+2AA2DB5B=Según la configuración
+; Ascending
+12B0B60D=Ascendente
+; ASCII
+266E1849=ASCII
+; ASCII File Types
+BB0E2B1B=Tipos de archivo ASCII
+; Ask
+506BAC00=Preguntar
+; asks for a value (\? masks a question mark)
+4867ED0E=pide un valor (\? equivale a un signo de interrogación)
+; asks for a value first
+021FCC31=pide antes un valor
+; Association List
+A7E5A044=Lista de asociaciones
+; Asterisk
+C4B66A1B=Asterisco
+; At least
+D5CB4F6E=Como mínimo
+; At most
+F7DFFDB3=Como máximo
+; At the next connection Fileject asks again.
+095E43F2=En la próxima conexión, Fileject volverá a preguntar.
+; At the next connection Fileject asks again. The old state is kept as known_hosts.old.
+2E4AF4DA=En la próxima conexión, Fileject volverá a preguntar. El estado anterior se conserva como known_hosts.old.
+; Attempt to auto-detect timezone offset
+A7B6EB36=Intentar detectar automáticamente la diferencia horaria
+; Attrib
+DD3F650A=Atrib.
+; Attributes
+7EC69DA0=Atributos
+; Attributes (CHMOD)
+E057AA89=Atributos (CHMOD)
+; Authentication failed
+5AE01ACB=Error de autenticación
+; Authentication failed. Check username and password
+9BCE9A63=Error de autenticación. Compruebe el nombre de usuario y la contraseña
+; Auto
+C6888AC4=Auto
+; Auto Transfer
+E3001A98=Transferir automáticamente
+; Automatic
+FB91D6B3=Automático
+; Automatically open new sessions in PuTTY
+28558B57=Abrir automáticamente las sesiones nuevas en PuTTY
+; Back by small amount
+B61341E6=Retroceder un poco
+; Back up or restore settings
+F3BF60F0=Respaldar o restaurar la configuración
+; Background
+F335B780=Fondo
+; Background (offline)
+FAD876FB=Fondo (sin conexión)
+; Background Color
+1BFB31A3=Color de fondo
+; Backup
+385CD49A=Copia de seguridad
+; Backup copy
+2BA4C6D7=Copia de seguridad
+; Bad gateway
+AAEDCE73=Respuesta de pasarela no válida
+; Before a download, check that the disk has room
+099410C4=Antes de descargar, comprobar si hay espacio en el disco
+; Begin in the folder used last
+198F3719=Empezar en la última carpeta usada
+; Begin in these folders
+6BD30939=Empezar en estas carpetas
+; Behavior
+C2DDC2E6=Comportamiento
+; Beta
+2FA3AB5D=Beta
+; Between
+10E7219B=Entre
+; Binary
+C14CEC33=Binario
+; Bookmarks
+FA2343E3=Marcadores
+; Border
+C0596E41=Borde
+; Both
+5BE8962F=Ambos
+; Bottom
+8EF37792=Abajo
+; bytes
+B19943CE=bytes
+; C++ exception
+15B05591=Excepción de C++
+; Cache directories
+5AA88E88=Guardar carpetas en caché
+; Calculate used site space complete
+22A8B263=Cálculo del espacio usado en el sitio finalizado
+; Cancel
+51BAC044=Cancelar
+; Cancelled
+7B047964=Cancelado
+; Cannot find
+8FAEAE34=No se encuentra
+; Capitals in file names
+20930F2A=Mayúsculas en nombres de archivo
+; Caption
+39C170F9=Título
+; Case Sensitive
+F423C0DC=Distinguir mayúsculas
+; Certificate
+A700559D=Certificado
+; Certificates
+951720A7=Certificados
+; Change file type
+29C0D852=Cambiar tipo de archivo
+; Change host pattern, HostName, User, Port and key
+B59B6E7A=Cambiar patrón de host, HostName, User, Port y clave
+; Change name, comment and password
+6180BAD7=Cambiar nombre, comentario y contraseña
+; Change Password
+C4910AF7=Cambiar contraseña
+; Change selective transfer
+A23885B3=Cambiar transferencia selectiva
+; Change Site Manager Password
+6D822F5B=Cambiar contraseña del gestor de sitios
+; Changes
+EF9D81A1=Cambios
+; Changes not uploaded, local copy kept
+7FCED8E4=Cambios no subidos, se conserva la copia local
+; Character Encoding
+BB63C6BC=Codificación de caracteres
+; Character:
+7A74BBEA=Carácter:
+; Check
+FD4F8317=Comprobar
+; Check for updates
+9AE57457=Buscar actualizaciones
+; Check for updates at startup and then every
+1CF0FDFB=Buscar actualizaciones al iniciar y después cada
+; Check now
+756B126B=Comprobar ahora
+; Checksum does not match
+44FD5247=La suma de comprobación no coincide
+; Choose what to do with the existing file.
+F4E59574=Elija qué hacer con el archivo existente.
+; Choose your own program for a file type instead of the one set in Windows.
+0BCB2220=Elija un programa propio para un tipo de archivo en lugar del establecido en Windows.
+; Choose...
+D1CCE3C6=Elegir...
+; Ciphers
+5A2DE312=Cifrados
+; Classic
+7C521831=Classic
+; Clear
+2470DE02=Borrar
+; Clear History
+6F85D0F6=Borrar historial
+; Clear Marked List
+C51BF3AA=Vaciar lista de marcados
+; Clear Queue
+E1062D7C=Vaciar cola
+; Clear search
+3ECA2836=Borrar búsqueda
+; Click a command, then press the new key combination. Del clears it, Esc cancels.
+B284722C=Haga clic en un comando y pulse la nueva combinación de teclas. Supr la borra, Esc cancela.
+; Client Certificate
+ADD3D613=Certificado de cliente
+; Clip&board
+401DF7AF=&Portapapeles
+; Clipboard
+0D2A4635=Portapapeles
+; clipboard content
+650F9FA9=contenido del portapapeles
+; Close
+D2C0AEC0=Cerrar
+; Close window
+E2B4C840=Cerrar ventana
+; Closing while files are being transferred
+933FDA0E=Cerrar mientras se transfieren archivos
+; Closing with entries left in the queue
+E078B807=Cerrar con entradas pendientes en la cola
+; Color
+A79767ED=Color
+; Colors
+C512C6A9=Colores
+; Column:
+6C73001F=Columna:
+; Command
+4177D348=Comando
+; command
+8ECAEAD4=comando
+; Command &line for the server
+35A9A652=&Línea de comandos para el servidor
+; Command channel is now unencrypted (CCC)
+FD2791D5=El canal de control ya no está cifrado (CCC)
+; Command to stay connected
+24F5D0C4=Comando para mantener la conexión
+; Commands
+6348717A=Comandos
+; Commands to send after the login
+64B38B0C=Comandos que se envían tras iniciar sesión
+; Comment
+5BC96BF0=Comentario
+; Comment:
+A9E80D48=Comentario:
+; Comments above it stay. The old state is kept as config.old.
+63696127=Los comentarios situados encima se conservan. El estado anterior se guarda como config.old.
+; Compare both folders
+CAC196E1=Comparar ambas carpetas
+; Compare Date
+FE181A16=Comparar fecha
+; Compare Size
+A3460906=Comparar tamaño
+; Compiled on
+F1114535=Compilado el
+; completed at the next connection
+26F1A91F=se completa en la próxima conexión
+; Compression
+EEE26782=Compresión
+; Compression (MODE Z)
+8457329D=Compresión (MODE Z)
+; Confirmations
+8757C56B=Confirmaciones
+; Conflict, the parent folder may be missing
+1DACF91A=Conflicto, puede que falte la carpeta superior
+; Connect
+BB72C083=Conectar
+; Connect timeout
+B02D9FAE=Tiempo límite de conexión
+; Connected
+98469A16=Conectado
+; Connected to
+5DE806A6=Conectado a
+; Connecting to
+C9D58837=Conectando a
+; Connecting to %s (ip = %s) Port: %s
+21472F10=Conectando a %s (IP = %s) Puerto: %s
+; Connecting...
+82C461E5=Conectando...
+; Connection
+66AA70B6=Conexión
+; Connection attempts
+1445E6E0=Intentos de conexión
+; Connection closed
+8B895216=Conexión cerrada
+; Connection lost
+7512CA10=Conexión perdida
+; Connection Type
+19BBB6AD=Tipo de conexión
+; Contacting the server
+60731629=Contactando con el servidor
+; Copy
+ED8814BC=Copiar
+; Copy fingerprint
+A5085554=Copiar huella digital
+; Copy public key
+E5B86DD5=Copiar clave pública
+; Copy the folder listing
+EC53FC9D=Copiar la lista de la carpeta
+; Copy to clipboard
+436CF3B1=Copiar al portapapeles
+; Copy URL
+7D8CD81C=Copiar URL
+; Create
+887AE5CD=Crear
+; Create a new host entry
+D0215463=Crear una nueva entrada de host
+; Create a new key
+7891BC64=Crear una nueva clave
+; Create a rule set with the button above.
+E3A0FF50=Cree un conjunto de reglas con el botón de arriba.
+; Create folder
+7F7D5C4C=Crear carpeta
+; Create folders without trailing slash
+CB0BAA38=Crear carpetas sin barra final
+; Create Time
+B31952DB=Fecha de creación
+; Created
+7D808E24=Creado
+; Creating key...
+85906F59=Creando clave...
+; creating the folder
+5C2BA7CE=al crear la carpeta
+; Ctrl
+A210DE44=Ctrl
+; Cu&t
+6E69B475=Cor&tar
+; current folder
+F14B7361=carpeta actual
+; Custom
+F22813AD=Personalizado
+; Custom Commands
+2145A484=Comandos personalizados
+; Custom Rules
+69132ABD=Reglas personalizadas
+; Customize toolbar ...
+C254B02B=Personalizar barra de herramientas ...
+; Cut
+88BDD21D=Cortar
+; Daily
+4F5C846E=A diario
+; Dark
+BB4E12C5=Oscuro
+; Dark themes
+0BDA4990=Temas oscuros
+; Data connection from a foreign address refused
+B697D75D=Conexión de datos desde una dirección ajena rechazada
+; Data connection to %s, port %s
+EF6D1BD7=Conexión de datos con %s, puerto %s
+; Data Folder
+174C12F7=Carpeta de datos
+; Date
+0AAC9844=Fecha
+; Date Modified
+F94C20AD=Modificado
+; day(s)
+E03CF805=día(s)
+; days
+EBE4FC66=días
+; Decide by content when set to Auto
+B180DBC0=Decidir según el contenido si está en Auto
+; Default
+2CE33943=Predeterminado
+; default
+E35E00DF=predeterminado
+; Default background
+C4D7FE36=Fondo predeterminado
+; Default encoding:
+4A86E68F=Codificación predeterminada:
+; Del
+D45C4E9F=Supr
+; Delete
+3DBE79B1=Eliminar
+; Delete "Host %s" with its options from the config?
+A1F3334D=¿Eliminar "Host %s" y sus opciones del archivo config?
+; Delete %s (%s) from the known hosts?
+BDE7DF73=¿Eliminar %s (%s) de los hosts conocidos?
+; Delete a new folder if nothing could be uploaded
+3C41421B=Eliminar una carpeta nueva si no se pudo subir nada
+; Delete All
+A1A22B0A=Eliminar todo
+; Delete Entry
+6EE6ECF8=Eliminar entrada
+; Delete Host Entry
+F80D47BC=Eliminar entrada de host
+; Delete Key
+102AF17E=Eliminar clave
+; Delete Logs
+E8A23B71=Eliminar registros
+; Delete the entry, for example when a server has a new key
+980C0FD0=Eliminar la entrada, por ejemplo cuando un servidor tiene una clave nueva
+; Delete the host entry from the config
+60A7EF4A=Eliminar la entrada de host del archivo config
+; Delete the restore queue file?
+CCB13AD9=¿Eliminar el archivo de restauración de la cola?
+; Delete the selection?
+F916E183=¿Eliminar la selección?
+; Delete this key permanently?
+9A8CDF08=¿Eliminar esta clave de forma permanente?
+; deleting
+4D1A50C0=al eliminar
+; Deleting a saved queue
+EC7A9F6A=Eliminar una cola guardada
+; Deleting entries from the queue
+28864C9D=Eliminar entradas de la cola
+; Deleting files and folders
+2A9F467D=Eliminar archivos y carpetas
+; Deleting...
+4AA90BEF=Eliminando...
+; Descending
+5F7FBEA0=Descendente
+; Description
+EB78CFF1=Descripción
+; Desktop not found
+F5C4660A=No se encuentra el escritorio
+; Desktop shortcut
+C37BC698=Acceso directo (escritorio)
+; Details
+BD9B3216=Detalles
+; Direct (FXP)
+13E6FC51=Directo (FXP)
+; Direction
+BCBB5310=Dirección
+; Directory Count
+78DBBEB1=Número de carpetas
+; Directory of
+D35C34A0=Contenido de
+; Disable
+80F874CD=Desactivar
+; Disable synchronized browsing
+B5E8F147=Desactivar la navegación sincronizada
+; Disabled
+7D880CB5=Desactivado
+; Disconnect
+4F674841=Desconectar
+; Disconnect idle servers while transferring
+58EC81F4=Desconectar los servidores inactivos durante la transferencia
+; Display
+C36C4B3F=Vista
+; Do not compare size of ASCII files
+EF3E92D6=No comparar el tamaño de archivos ASCII
+; Do not follow directory links
+58B7E3A4=No seguir enlaces a carpetas
+; Do not set file times after upload
+C2FFD5D6=No ajustar la fecha del archivo tras subirlo
+; Do not trust %s any more?
+B2EEF24C=¿Dejar de confiar en %s?
+; Do not trust this certificate any more
+45D3AA82=Dejar de confiar en este certificado
+; Done
+B01F4F95=Listo
+; Dotted
+DB99C4A1=Punteado
+; Double Click
+0D1A0659=Doble clic
+; Double-click a file or drag it to the other side to transfer it. Dragging also works from and to Windows Explorer. To send several files together, put them in the queue first and then start it.
+B2DF6FFE=Haga doble clic en un archivo o arrástrelo al otro lado para transferirlo. También se puede arrastrar desde y hacia el Explorador de Windows. Para enviar varios archivos juntos, póngalos primero en la cola y después iníciela.
+; Down
+BCCD3F05=Abajo
+; Download
+816CE026=Descargar
+; downloading
+30C9F0F4=al descargar
+; Downloading %s
+6F5E57DE=Descargando %s
+; Downloading update
+B7FDBFD1=Descargando actualización
+; Downloading update information
+E3C7ED43=Descargando información de actualización
+; Downwards
+200DEA9F=Hacia abajo
+; Drag && drop
+FCA75F10=Arrastrar y soltar
+; Drag Drop
+8390F2FF=Arrastrar y soltar
+; Dragging to and from Explorer
+FA4C39ED=Arrastrar desde y hacia el Explorador
+; Drawing: CPU, no graphics card
+591BA37F=Dibujo: CPU, sin tarjeta gráfica
+; Drawing: WebGL in the browser
+5D0C11EC=Dibujo: WebGL en el navegador
+; Drop-down button
+8B369588=Botón desplegable
+; E&xit
+6ADD8CE5=&Salir
+; E-mail address for anonymous logins
+AE124960=Correo electrónico para accesos anónimos
+; Each line is sent to the server as a raw command.
+21A630D3=Cada línea se envía al servidor como comando directo.
+; Edit
+21077124=Editar
+; Edit anyway
+F4EF262C=Editar de todos modos
+; Edit Bookmark
+947E1393=Editar marcador
+; Edit Commands
+D42292A2=Editar comandos
+; Edit File
+6418D370=Editar archivo
+; Edit files on the server
+FA7B9ED4=Editar archivos en el servidor
+; Edit History
+3FB8AAA9=Historial de ediciones
+; Edit Host Entry
+8C4908FC=Editar entrada de host
+; Edit Key
+B5A1F8EE=Editar clave
+; Edit opens a file from the server. Every time you save it, it is uploaded again.
+044CF18C=Editar abre un archivo del servidor. Cada vez que lo guarda, se vuelve a subir.
+; Edit Rule
+AE5F49AC=Editar regla
+; Edited file is back on the server
+870E8F30=El archivo editado está de nuevo en el servidor
+; Empty: putty.exe is searched in PATH, next to Fileject and in Program Files\PuTTY.
+E48C4FED=Vacío: putty.exe se busca en PATH, junto a Fileject y en Archivos de programa\PuTTY.
+; Enable
+F40CCD04=Activar
+; Enable Cache
+82C51DA3=Activar caché
+; Enable compression
+D8006C3E=Activar compresión
+; Enable highlighting
+DE6844DF=Activar resaltado
+; Enable Ident
+C7CC0EF6=Activar Ident
+; Enabled
+9F448218=Activado
+; Encoding
+913E9B19=Codificación
+; Encoding:
+70F4A064=Codificación:
+; Encrypt file lists
+51B8DE37=Cifrar listas de archivos
+; Encrypt transferred files
+8D1E9612=Cifrar archivos transferidos
+; Encrypted
+D589C2D0=Cifrado
+; encrypted PEM is not supported
+F59646D4=no se admite PEM cifrado
+; Encryption
+14E0D86B=Cifrado
+; End
+38B17551=Fin
+; Enter a mask, for example *.txt:
+7865C321=Introduzca una máscara, por ejemplo *.txt:
+; Enter a name for the queue:
+FB0F7814=Introduzca un nombre para la cola:
+; Enter a value:
+C1AFEC8A=Introduzca un valor:
+; Enter Key
+99CFA274=Tecla Intro
+; Enter the command to send to the server:
+90A30264=Introduzca el comando que se enviará al servidor:
+; Enter the limit in KB/s:
+52462823=Introduzca el límite en KB/s:
+; Enter the name of the new file:
+D47BE0D2=Introduzca el nombre del nuevo archivo:
+; Enter the name of the new folder:
+80DDAC52=Introduzca el nombre de la nueva carpeta:
+; Enter the name of the new group:
+A46E2000=Introduzca el nombre del nuevo grupo:
+; Enter the name or part of the name to find:
+CDDB3D25=Introduzca el nombre o parte del nombre que busca:
+; Enter the new name:
+4363B5B1=Introduzca el nuevo nombre:
+; Enter the new password for the Site Manager.
+779988A9=Introduzca la nueva contraseña del gestor de sitios.
+; Enter the path of the file on the server:
+9DB085FE=Introduzca la ruta del archivo en el servidor:
+; Enter the permissions as an octal number, for example 644:
+7B881D88=Introduzca los permisos como número octal, por ejemplo 644:
+; Enter the target folder:
+FF1B6F8A=Introduzca la carpeta de destino:
+; Entries received so far:
+BCE50326=Entradas recibidas hasta ahora:
+; Entries with %s are not deleted
+D53F5355=Las entradas con %s no se eliminan
+; Entries without a type come from an older version and are completed at the next connection.
+21ABCB8E=Las entradas sin tipo proceden de una versión anterior y se completan en la próxima conexión.
+; Error
+9C1C9375=Error
+; Error/Transfer Status
+55D00B45=Error/Estado de transferencia
+; Evaluation
+5C7EA6A5=Evaluación
+; Event
+FA6F25A3=Evento
+; Every
+62A90443=Cada
+; Exclamation
+1D6130C3=Exclamación
+; Execute
+30DE2942=Ejecutar
+; Execute File
+AD525B7F=Ejecutar archivo
+; Existing file:
+6AC4B460=Archivo existente:
+; Existing Progress
+ACBBBFE7=Ya transferido
+; Exit
+343B2B30=Salir
+; Expand folders on their own
+3F34B46B=Desplegar carpetas automáticamente
+; Expire after
+EE4C4E9B=Caduca tras
+; Explorer
+1E89CEB8=Explorador
+; Export to Clipboard
+0AD523DF=Exportar al portapapeles
+; Export...
+9A3E5E0A=Exportar...
+; Exported %s sites.
+52E0ED62=%s sitios exportados.
+; Extension
+1D46BFD4=Extensión
+; External Applications
+2BBD12B3=Aplicaciones externas
+; F&ormat
+DA97462D=F&ormato
+; Failed
+9927A641=Fallido
+; Fault in a Windows component
+49A65F10=Error en un componente de Windows
+; File
+2CAD992E=Archivo
+; File &Associations
+1A59408A=&Asociaciones de archivos
+; File already exists
+14084C80=El archivo ya existe
+; File Associations
+81A93F88=Asociaciones de archivos
+; File Browser
+2389D759=Explorador de archivos
+; File changed, not uploaded
+48D69E40=Archivo modificado, no subido
+; File Count
+5BB26795=Número de archivos
+; File Exists
+91986A2C=El archivo ya existe
+; File Exists Rules
+1FDE549D=Reglas si el archivo existe
+; File is missing in the update information
+1ED573B3=Falta el archivo en la información de actualización
+; File List
+9475CAF5=Lista de archivos
+; File list on the server
+94C5F7AF=Lista de archivos en el servidor
+; File Listing
+329A90B7=Listas de archivos
+; File Mask
+AFD2F1DD=Máscara de archivo
+; File Name
+8E9E4CEB=Nombre de archivo
+; File Pattern
+5A2624ED=Patrón de archivos
+; File Rules
+57F1BACB=Archivos
+; File too large for the server
+258F4708=Archivo demasiado grande para el servidor
+; File Transfer
+947609FA=Transferir archivos
+; File types to leave out
+82CF5E0D=Tipos de archivo que se excluyen
+; Fileject closes and starts again to load the restored files.
+4A4AD0FF=Fileject se cierra y se inicia de nuevo para cargar los archivos restaurados.
+; Fileject could not start, the window could not be opened.
+7FF660AF=Fileject no se pudo iniciar porque no se pudo abrir la ventana.
+; Fileject is up to date
+AD6ED5C6=Fileject está actualizado
+; Fileject negotiates the strongest of these that both sides support.
+0046A4B4=Fileject negocia el más seguro de estos que admitan ambos lados.
+; Files
+C7F46F5D=Archivos
+; Files && Folders
+239CF258=Archivos && carpetas
+; Files Only
+F3FCEDC1=Solo archivos
+; Files with these extensions are transferred in ASCII mode when the transfer mode is Auto.
+8DC242FE=Los archivos con estas extensiones se transfieren en modo ASCII cuando el modo de transferencia es Automático.
+; Filter
+78685A2B=Filtro
+; Filters
+B7CA5E11=Filtros
+; Final
+2D1473C2=Final
+; Find
+699CCB3A=Buscar
+; Find &Next
+F6024D9D=Buscar &siguiente
+; Find what:
+4CF0D043=Buscar:
+; Find...
+E20807DE=Buscar...
+; Fingerprint
+7A97FA9D=Huella digital
+; Finished
+5F39C96A=Finalizado
+; first selected file
+85381C21=primer archivo seleccionado
+; Fit file list columns to their content
+29C29EEF=Ajustar columnas de las listas de archivos al contenido
+; Fit queue columns to their content
+1DEC32EF=Ajustar columnas de la cola al contenido
+; Fixed
+5F08E136=Fijo
+; Flash the window when all transfers are done
+8CCF764A=Hacer parpadear la ventana al terminar todas las transferencias
+; Folder
+EB0E0CFB=Carpeta
+; Folder %s could not be created: %s
+32053069=No se pudo crear la carpeta %s: %s
+; Folder Bookmarks
+AA48584E=Marcadores de carpetas
+; Folder Cache
+0F075BC2=Caché de carpetas
+; Folder for downloads
+FDDD8650=Carpeta de descargas
+; Folder not reachable: %s
+8DB01AE5=Carpeta no accesible: %s
+; Folder on the server that holds the website
+EC73B64D=Carpeta del servidor que contiene el sitio web
+; Folder Rules
+C7DAA919=Carpetas
+; Folder Tree
+F38D2F3E=Árbol de carpetas
+; Folder tree
+53BF8000=Árbol de carpetas
+; Folders
+318AEA93=Carpetas
+; Folders Only
+63D7FE13=Solo carpetas
+; Folders...
+4CEAC1DB=Carpetas...
+; Font
+70A6A7EC=Fuente
+; Font Size
+BE07DF17=Tamaño de fuente
+; Font size
+1E357029=Tamaño de fuente
+; Fonts
+B2C2C7FF=Fuentes
+; For file types without a program of their own.
+42E3806C=Para tipos de archivo sin programa propio.
+; For SFTP, enter a key file in the Site Manager. Without a key file and password, Fileject asks Pageant. Keys are created and managed under Options > SSH Key Management.
+4A3292E0=Para SFTP, indique un archivo de clave en el gestor de sitios. Sin archivo de clave ni contraseña, Fileject consulta a Pageant. Las claves se crean y administran en Opciones > Administración de claves SSH.
+; Forbidden
+A1B9764E=Acceso denegado
+; Format
+D91677E9=Formato
+; Forward by small amount
+A7E7B584=Avanzar un poco
+; Friday
+B71EB376=Viernes
+; from
+B91AA170=desde
+; Full URI in the Destination header
+3CC473B1=URI completo en la cabecera Destination
+; FXP Download
+B95DD3BA=Descarga FXP
+; FXP is only possible between two FTP servers
+E1A9E4AA=FXP solo es posible entre dos servidores FTP
+; FXP Total
+2CF75396=Total FXP
+; FXP Transfer
+8173F20A=Transferencia FXP
+; FXP Upload
+82EC742F=Subida FXP
+; General
+01940FD6=General
+; Generate
+027001ED=Generar
+; Give up staying connected after
+C3870B79=Dejar de mantener la conexión tras
+; Give way to other traffic (QoS)
+E878DC85=Dar prioridad a otro tráfico (QoS)
+; Global
+EFA98EB5=Global
+; Go to both folders
+FE869D1A=Ir a ambas carpetas
+; Go to Line
+9566FAEB=Ir a la línea
+; Go to Line...
+F5764495=Ir a la línea...
+; Go to the source
+E31E9E0D=Ir al origen
+; Go to the target
+FAFBCE82=Ir al destino
+; Graph
+C8842AD8=Gráfico
+; Graph background
+CDE0753B=Fondo del gráfico
+; Graphics
+39BFDE0E=Gráficos
+; Grid
+8E127609=Cuadrícula
+; Grid lines
+7F6B3227=Líneas de cuadrícula
+; Grid Style
+C21629DF=Estilo de cuadrícula
+; Group
+AC016BC1=Grupo
+; Group exchange is always tried last. If a list has nothing checked, the defaults apply.
+D4FCF329=Group Exchange se prueba siempre en último lugar. Si en una lista no hay nada marcado, se aplican los valores predeterminados.
+; Group:
+F8C1C572=Grupo:
+; Groups
+F7C13C46=Grupos
+; hashed
+9C2CDD20=con hash
+; Help
+A8B5F392=Ayuda
+; Hibernate
+6F8276A9=Hibernar
+; Hide files and folders that match
+33CDD01E=Ocultar archivos y carpetas coincidentes
+; Hide password
+58D3634C=Ocultar contraseña
+; Highlight
+4B695A97=Resaltar
+; Highlight the whole row
+CACC4A8F=Resaltar toda la fila
+; History
+E80749D7=Historial
+; Home
+D1E4A3EE=Inicio
+; Host
+6F15BCC3=Host
+; Host pattern
+F901887B=Patrón de host
+; Host pattern is missing
+42F3AF00=Falta el patrón de host
+; Host pattern must not contain #
+62E59685=El patrón de host no puede contener #
+; How data connections are opened
+76D2BCCD=Cómo se abren las conexiones de datos
+; How servers exchange files
+618E34A6=Cómo intercambian archivos los servidores
+; HTTP URL
+DA6E3FB7=URL HTTP
+; Ident
+C58F57B6=Ident
+; Idle
+7C161A2B=Inactivo
+; If a saved PuTTY session has the name of the site, it is loaded (colors, font).
+6E0472F2=Si una sesión guardada de PuTTY tiene el nombre del sitio, se carga (colores, fuente).
+; If no rule matches, the setting below the list applies.
+76357997=Si no se cumple ninguna regla, se aplica el ajuste situado bajo la lista.
+; If no rule matches, then
+822BD950=Si no se cumple ninguna regla
+; If no rule matches:
+9F6898AD=Si no se cumple ninguna regla:
+; Illegal instruction
+433CAA4F=Instrucción no válida
+; Import
+9AE2CB2B=Importar
+; Import from Clipboard
+07B7D2C5=Importar del portapapeles
+; Import...
+48519251=Importar...
+; In Folder
+C42887BF=En la carpeta
+; In passive mode, connect to the site's own address
+A340250B=En modo pasivo, conectar a la dirección propia del sitio
+; In Progress
+35086F9F=En curso
+; In the last
+E9797A5F=En los últimos
+; Include all subfolders in the listing
+A2837772=Incluir todas las subcarpetas en la lista
+; Include linked folders and their content
+584633E9=Incluir carpetas enlazadas y su contenido
+; Info
+6BBB9E69=Info
+; Information
+AFE59754=Información
+; Information Bar
+E9D6EC2A=Barra de información
+; Ins
+B27809F2=Ins
+; Install Language File...
+CAF9F0B8=Instalar archivo de idioma...
+; Installed
+DA5088BB=Instalado
+; installed for all users (centrally distributed)
+D9E573D1=instalado para todos los usuarios (distribución centralizada)
+; installed for this user
+1F49E6B2=instalado para este usuario
+; Installing
+AE483014=Instalando
+; Interface
+B6056E7E=Interfaz
+; Internal Editor
+F6BE2B07=Editor interno
+; Internal error
+6697E014=Error interno
+; Internal error in the background, the action was not finished. Please read again and check.
+61F4BDC6=Error interno en segundo plano, la acción no se completó. Vuelva a leer los datos y compruébelos.
+; Internal server error
+9083F5EA=Error interno del servidor
+; Interval
+E0B08D9D=Intervalo
+; Invalid address
+9A1D1F26=Dirección no válida
+; Invalid date or time
+9C3CCC0A=Fecha u hora no válida
+; Invalid release address
+03972FE5=Dirección de versiones no válida
+; Items found
+28BA210E=Elementos encontrados
+; its extension
+F07D3244=su extensión
+; its modified time (Unix, UTC)
+7775C4EC=su fecha de modificación (Unix, UTC)
+; its name without extension
+99AB160A=su nombre sin extensión
+; its owner / group
+F40B7679=su propietario / grupo
+; its size in bytes
+75E32903=su tamaño en bytes
+; Jost
+C51C7448=Jost
+; Keep Alives
+832BDC1E=Mantener conexión
+; Keep connections alive
+3718E92B=Mantener activas las conexiones
+; Keep the previous version on the server when uploading
+D6F1D381=Al subir, conservar la versión anterior en el servidor
+; Keep the TCP connection alive
+3238D4CA=Mantener activa la conexión TCP
+; Key
+B2DDED49=Clave
+; Key accepted, the server also wants the password.
+F7D877BC=Clave aceptada, el servidor pide además la contraseña.
+; Key converted for PuTTY
+61B525A1=Clave convertida para PuTTY
+; Key could not be converted for PuTTY
+6A350AB1=No se pudo convertir la clave para PuTTY
+; Key exchange
+2513AC0A=Intercambio de claves
+; Key file
+886CF891=Archivo de clave
+; Key file could not be read
+EA6BC441=No se pudo leer el archivo de clave
+; Key Folders
+A0B0C246=Carpetas de claves
+; Key was not created: %s
+16C06422=No se creó la clave: %s
+; Key was not written: %s
+90300791=No se escribió la clave: %s
+; Keys
+14BCEBD2=Claves
+; Known hosts
+B6456E52=Hosts conocidos
+; known_hosts has changed, please read it again
+4F79B79F=known_hosts ha cambiado, vuelva a leerlo
+; Language
+2DAD13E3=Idioma
+; Large
+98AA06BA=Grande
+; Large (125 %)
+5C2F52DE=Grande (125 %)
+; Large file
+B853A6D8=Archivo grande
+; Large info window at the tray icon
+81BED230=Ventana de información grande en el icono de la bandeja
+; Largest session log (MB)
+C01B8A72=Tamaño máx. del registro de sesión (MB)
+; Last Connected
+45AFE3DD=Última conexión
+; Last Reset
+463E1A96=Último restablecimiento
+; Last Run Time
+35A97F78=Última ejecución
+; Layout
+3D966ED4=Disposición
+; Leave as is
+E7B87973=Dejar como está
+; Leave the new password empty to keep the old one.
+B8F8AD60=Deje vacía la nueva contraseña para conservar la anterior.
+; Left
+DA554856=Izquierda
+; Left folder tree
+BC992241=Árbol de carpetas izquierdo
+; Legacy Prompt
+12B55FD4=Pregunta simple
+; Licenses
+86446D69=Licencias
+; Light
+AADB73F3=Claro
+; Light and dark like the browser
+A375314B=Claro y oscuro como el navegador
+; Light and dark like Windows
+8EB19D17=Claro y oscuro como Windows
+; Light themes
+F2829D9D=Temas claros
+; Limit the download speed
+FB39EB16=Limitar la velocidad de descarga
+; Limit the upload speed
+044753DA=Limitar la velocidad de subida
+; Line
+71261BC8=Línea
+; Line break in command, not sent
+FC43FD72=Salto de línea en el comando, no enviado
+; Line for authorized_keys to the clipboard
+61763B1A=Línea para authorized_keys al portapapeles
+; Line number:
+A07BEA6E=Número de línea:
+; Line:
+81C05AA6=Línea:
+; Lines kept in the status window
+DB972424=Líneas en la ventana de estado
+; Lines starting with ; are comments.
+6B0C26B2=Las líneas que empiezan por ; son comentarios.
+; List
+E4FA5726=Lista
+; List Command
+F0795681=Comando de lista
+; List Complete: %s bytes
+EE6CBE76=Lista completa: %s bytes
+; List folders first
+643A07CB=Mostrar primero las carpetas
+; List Icons
+A71157BD=Iconos en listas
+; List linked folders after normal ones
+77A0CE0F=Mostrar carpetas enlazadas tras las normales
+; List of proxies
+A3B01A41=Lista de proxies
+; List Parameters
+76FCA759=Parámetros de LIST
+; LIST reloads the folder.
+77B981B4=LIST recarga la carpeta.
+; Listing from cache
+C4B5989D=Lista desde la caché
+; Live Update
+6063A98F=LiveUpdate
+; LiveUpdate
+0A36D21F=LiveUpdate
+; LiveUpdate determines which updates are available.
+E80BDF91=LiveUpdate determina qué actualizaciones hay disponibles.
+; Load Queue
+F8DCABB2=Cargar cola
+; Local
+4A17A7EC=Local
+; Local Browser
+4E75FBE2=Explorador local
+; Local file list
+C77688BF=Lista de archivos local
+; Local IP address to use
+10EC9A99=Dirección IP local que se usará
+; Local Path
+A3A63A2C=Ruta local
+; Local to local
+0B745888=De local a local
+; Location
+A7E8EB9D=Ubicación
+; Lock window size
+3491B554=Bloquear tamaño de ventana
+; Log Folder
+AB89FC4B=Carpeta de registros
+; Logging
+05285B66=Registro
+; Login
+6BC9E414=Acceso
+; Login of an account with read access. Without a user name the field is used as access token.
+AB3933E9=Datos de acceso de una cuenta con permiso de lectura. Sin nombre de usuario, el campo se usa como token de acceso.
+; Login refused, please check user and password or token
+FBEED6F1=Acceso rechazado, compruebe el usuario y la contraseña o el token
+; Logs
+50BD6962=Registros
+; Look in:
+ABE80F1E=Buscar en:
+; Lower case
+45AAFF30=Minúsculas
+; MACs
+2B3A844B=MACs
+; Main
+1F1A625A=Paneles
+; Make Folder
+9B32AF28=Crear carpeta
+; Manual Get
+BD88648B=Obtener por nombre
+; Mark/Unmark
+1F2EE984=Marcar/Desmarcar
+; Marked
+71B79099=Marcado
+; Marked List
+553E54C4=Lista de marcados
+; Marked list exported to clipboard.
+20C39FA5=Lista de marcados exportada al portapapeles.
+; Marked list imported from clipboard
+878134A3=Lista de marcados importada del portapapeles
+; Mask
+DF5D6C0E=Máscara
+; Mask Select
+3EF0BE7E=Selección por máscara
+; Max Value
+172A4B8C=Valor máx.
+; Maximize
+EF6A0E4E=Maximizar
+; Maximum
+D5D0CC9A=Máximo
+; May help when the connection breaks off during transfers. Some servers cannot handle it and then cause other errors.
+62C48BFC=Puede ayudar si la conexión se corta durante las transferencias. Algunos servidores no lo admiten y provocan entonces otros errores.
+; Medium
+C1DF4081=Mediano
+; Menu
+DD3795AD=Menú
+; Menu bar
+24749004=Barra de menús
+; Menu in the title bar
+2400EE66=Menú en la barra de título
+; Message
+790009E3=Mensaje
+; Method not allowed by the server
+722EEB10=Método no permitido por el servidor
+; Minimize
+090AA1AF=Minimizar
+; Minimize to the notification area
+BD0952C3=Minimizar al área de notificación
+; Minimum
+D6232CD5=Mínimo
+; minutes
+A06B4AA3=minutos
+; missing
+F0A07BD9=falta
+; Modified
+A61D0EFA=Modificado
+; Monday
+D87E283F=Lunes
+; Monitor
+2EA8A019=Supervisión
+; month(s)
+E3F204C7=mes(es)
+; Monthly
+2518FF04=Mensual
+; More
+2B605D42=Más
+; Move
+4F0C9846=Mover
+; Move Down
+4BD6F60C=Mover abajo
+; Move down
+EBE45932=Mover abajo
+; Move the key with .pub and .ppk to the recycle bin
+501A3711=Mover la clave con .pub y .ppk a la papelera de reciclaje
+; Move this key to the recycle bin?
+1BF7DCB0=¿Mover esta clave a la papelera de reciclaje?
+; Move to folder
+9D8B5D84=Mover a la carpeta
+; Move Up
+94FCFADB=Mover arriba
+; Move up
+0178DE79=Mover arriba
+; moving
+3F30E086=al mover
+; Moving files and folders
+21450E50=Mover archivos y carpetas
+; My Computer
+C03AD36C=Este equipo
+; Name
+FE11D138=Nombre
+; Name belongs to an OpenSSH file
+C2EE6748=El nombre pertenece a un archivo de OpenSSH
+; Name contains a character Windows does not allow
+B1A1E859=El nombre contiene un carácter no permitido en Windows
+; Name is already taken
+149119A2=El nombre ya está en uso
+; Name is missing
+EE5D3604=Falta el nombre
+; Name must not end with .pub, .ppk, .old, .bak or .tmp
+21FF1C36=El nombre no puede terminar en .pub, .ppk, .old, .bak o .tmp
+; Name must not end with a dot or space
+FBA9F0D1=El nombre no puede terminar en punto o espacio
+; Name:
+3CF29F70=Nombre:
+; Named:
+600FC546=Nombre:
+; Navigation Tree
+D3CB6D10=Árbol de carpetas
+; Never show the info window
+C22A596A=No mostrar nunca la ventana de información
+; New
+53AE02A5=Nuevo
+; New &Group
+A7F3406C=Nuevo &grupo
+; New &Site
+E0852A15=Nuevo &sitio
+; New Command
+69D88C4D=Nuevo comando
+; New File
+5AB438BB=Nuevo archivo
+; New File.txt
+69C32FA3=Nuevo archivo.txt
+; New file:
+8926C707=Nuevo archivo:
+; New Folder
+46E997C3=Nueva carpeta
+; New Group
+2C1215AB=Nuevo grupo
+; New Host Entry
+812A7E62=Nueva entrada de host
+; New menu column after (lines)
+88433EC0=Nueva columna de menú tras (líneas)
+; New password
+45801D05=Nueva contraseña
+; New Progress
+AB35CBC0=Transferido ahora
+; New Rule
+90F3A267=Nueva regla
+; New Rule Set
+13FDAD82=Nuevo conjunto de reglas
+; New Session
+3756B34D=Nueva sesión
+; New SSH Key
+A8C981E5=Nueva clave SSH
+; New Task
+8455D58E=Nueva tarea
+; New version
+97B38CC6=Nueva versión
+; New...
+C6A8C5AE=Nuevo...
+; Next attempt in %d seconds (no. %d)
+D043B8A2=Próximo intento en %d segundos (n.º %d)
+; Next Run Time
+75D27608=Próxima ejecución
+; No
+F22E0CBD=No
+; No accepted FTPS certificates
+5E650639=No hay certificados FTPS aceptados
+; No backup found in this folder
+7AFA73A0=No hay copias de seguridad en esta carpeta
+; No entries in %s
+B3E36200=No hay entradas en %s
+; No files are being edited.
+84686A92=No se está editando ningún archivo.
+; No host entries in %s
+6B54673B=No hay entradas de host en %s
+; No keys in %s and %s
+13F58461=No hay claves en %s ni en %s
+; No private key
+C5098AA5=No hay clave privada
+; No Proxy
+57F6272B=Sin proxy
+; No SFTP connection
+F9D51322=Sin conexión SFTP
+; None
+DFA2AFF1=Ninguno
+; Normal
+26296DD2=Normal
+; Not a folder
+926456E9=No es una carpeta
+; not a readable key: %s
+45784509=no es una clave legible: %s
+; Not connected
+EFC1065A=No conectado
+; Not deleted: %s
+17797523=No eliminado: %s
+; Not enough free disk space
+297F60D4=No hay suficiente espacio libre en disco
+; Not enough space on the server
+38370E47=No hay suficiente espacio en el servidor
+; Not for servers in the local network
+34EEF6FE=No para servidores de la red local
+; Not Found
+B1748C4D=No encontrado
+; Not found in the archive
+AAE92580=No se encuentra en el archivo comprimido
+; Not found in the release
+E1527B01=No se encuentra en la versión publicada
+; not in config
+3F557381=no está en config
+; Not possible for local files
+94D76E78=No es posible con archivos locales
+; not readable
+A0717A4F=no legible
+; Not supported for WebDAV
+DA7C74E0=No compatible con WebDAV
+; Note
+6F8F552A=Nota
+; Notes
+C0DA8988=Notas
+; Nothing found.
+15A1E5AA=No se ha encontrado nada.
+; Now
+A941EA2F=Ahora
+; Number of quick connections to remember
+7016DE46=Número de conexiones rápidas que se recuerdan
+; Octal (e.g. 0755)
+5E74E4D9=Octal (p. ej. 0755)
+; Off
+13F11BA3=Inactivo
+; Offer saved queues at startup
+CABD57D5=Ofrecer las colas guardadas al iniciar
+; OK
+D736D92D=Aceptar
+; Old password
+69F15504=Contraseña anterior
+; Old password is missing
+3CB07AA7=Falta la contraseña anterior
+; On transfer complete (default)
+D82D4296=Al finalizar la transferencia (predeterminado)
+; On Transfer Complete:
+4DCBF807=Al finalizar la transferencia:
+; Once
+D372DCEE=Una vez
+; One connection only
+3095E93C=Una sola conexión
+; Only during a connection
+528F833C=Solo durante una conexión
+; Only for ports other than 21 and with SSL/TLS
+4EE4DFAB=Solo con puertos distintos del 21 y con SSL/TLS
+; Only while a connection is being made
+5113A69D=Solo mientras se establece la conexión
+; Only with a key file (General tab)
+34700363=Solo con archivo de clave (pestaña General)
+; Only with SFTP
+ABDD791C=Solo con SFTP
+; Open
+04422C9A=Abrir
+; Open a new folder right away
+459A3E1F=Abrir enseguida una carpeta nueva
+; Open a separate shell session in PuTTY?
+913D4645=¿Abrir una sesión de shell independiente en PuTTY?
+; Open Folder
+9E9A3BFB=Abrir carpeta
+; Open folders with a double click
+A03B49DD=Abrir carpetas con doble clic
+; Open in Editor
+01EF0A77=Abrir en el editor
+; Open in PuTTY
+0D39EEE5=Abrir en PuTTY
+; Open in terminal
+2236389E=Abrir en el terminal
+; Open Telnet sessions in PuTTY for FTP sessions
+E40525B5=Abrir sesiones Telnet en PuTTY para las sesiones FTP
+; Open the config in Notepad, for Match, Include and further options
+0A6C029F=Abrir config en el Bloc de notas, para Match, Include y otras opciones
+; Open the key in PuTTYgen (%s)
+996ED6D3=Abrir la clave en PuTTYgen (%s)
+; Open the list of edited files when editing starts
+B0AEFEF7=Abrir la lista de archivos editados al empezar a editar
+; Open with
+D8175696=Abrir con
+; Open with:
+0DBA1718=Abrir con:
+; Open...
+4B24C02B=Abrir...
+; Opening a second connection for the shell
+9237E4BD=Abrir una segunda conexión para el shell
+; Options
+1F88C31B=Opciones
+; outdated
+AC8F66E1=obsoleto
+; Overwrite
+A93002A5=Sobrescribir
+; Overwrite All
+741F8EEB=Sobrescribir todo
+; Own folder for the logs of each session
+43D170FB=Carpeta propia para los registros de cada sesión
+; Own skip list
+7D4A9B83=Lista de omisión propia
+; Owner
+0EA1C978=Propietario
+; Owner and Group
+F7FA51E4=Propietario y grupo
+; Owner and group can only be changed with SFTP
+534307F0=El propietario y el grupo solo se pueden cambiar con SFTP
+; Owner:
+4ADE6EF8=Propietario:
+; Parent Directory
+25BF4CFF=Carpeta superior
+; Partial Match
+36663625=Coincidencia parcial
+; Passive Mode (PASV)
+3BB3234B=Modo pasivo (PASV)
+; Passphrase
+FD5060B3=Frase de contraseña
+; Passphrase required
+CA9A53FE=Se requiere la frase de contraseña
+; Password
+CCB42483=Contraseña
+; Password (optional)
+3B8746F1=Contraseña (opcional)
+; Password is missing
+0D491BBD=Falta la contraseña
+; Password of the key
+F37D94D4=Contraseña de la clave
+; Password or token:
+91738FB4=Contraseña o token:
+; Password sent by keyboard-interactive login.
+D38A2366=Contraseña enviada mediante acceso keyboard-interactive.
+; Password:
+60735081=Contraseña:
+; Passwords of the sites are then only obscured, not encrypted.
+D7CB5456=Las contraseñas de los sitios quedarán entonces solo ofuscadas, no cifradas.
+; Paste
+5D97579C=Pegar
+; Path and Name
+F10A4D33=Ruta y nombre
+; Path to PuTTY terminal program:
+8F10493C=Ruta del programa de terminal PuTTY:
+; Patterns
+E8DBBF86=Patrones
+; Patterns:
+103DCB95=Patrones:
+; Pause between attempts
+D875BE25=Pausa entre intentos
+; Pause once this file is done
+BF7AE2C0=Pausar al terminar este archivo
+; PC speaker
+A21EB7B5=Altavoz del PC
+; PEM could not be read: %s
+87FB538F=No se pudo leer el PEM: %s
+; percent sign
+45842273=signo de porcentaje
+; Permissions were not copied: %s
+CCA2D879=No se copiaron los permisos: %s
+; Play sounds
+AFB909A4=Reproducir sonidos
+; Please choose a queue file
+850D473C=Elija un archivo de cola
+; Please edit in the editor: Match (%s), Include (%s)
+1400CB1C=Edítelo en el editor: Match (%s), Include (%s)
+; Please enter a name
+C4F0A858=Introduzca un nombre
+; Please enter the new password on the SFTP tab of these sites: %s
+F50491E5=Introduzca la nueva contraseña en la pestaña SFTP de estos sitios: %s
+; Please wait...
+CEB4649D=Espere...
+; Port
+E3A3F2F2=Puerto
+; Port must be between 1 and 65535
+D83B7198=El puerto debe estar entre 1 y 65535
+; portable
+C26DA664=portátil
+; Position
+BF5A86A3=Posición
+; Precondition failed, the target may already exist
+E6788924=Condición previa no cumplida, puede que el destino ya exista
+; Preferences
+6FAD2922=Preferencias
+; Press the new key combination
+80AD1D97=Pulse la nueva combinación de teclas
+; Preview
+763816AC=Vista previa
+; Print...
+435522D1=Imprimir...
+; Priority List
+E47EC614=Lista de prioridades
+; Private key for SFTP
+AE7CC73E=Clave privada para SFTP
+; Program for editing
+3D535012=Programa para editar
+; Program for viewing
+00BE8770=Programa para ver
+; Program:
+073FFE27=Programa:
+; Progress
+DB779010=Progreso
+; Prompt
+6543690E=Preguntar
+; prompt
+62EF6C38=pregunta
+; Prompts
+FCD3A165=Preguntar antes de
+; Protect passwords
+7876EBC2=Proteger contraseñas
+; Protect the Site Manager with a password. Without it the sites cannot be opened, there is no way to recover it.
+1B3B2661=Proteja el gestor de sitios con una contraseña. Sin ella no se pueden abrir los sitios y no hay forma de recuperarla.
+; Proxy
+B2B3E6BA=Proxy
+; Proxy authentication required
+4CE1D9B1=Se requiere autenticación en el proxy
+; Proxy Server
+1AD68B25=Servidor proxy
+; Public
+3C182B2B=Público
+; Public key accepted (Pageant).
+5F77301E=Clave pública aceptada (Pageant).
+; Public key accepted.
+0866626B=Clave pública aceptada.
+; public only
+E006069F=solo pública
+; Put at the end of the queue before the next attempt
+0F6F858F=Poner al final de la cola antes del siguiente intento
+; Put into the notification area when minimized
+398D5211=Colocar en el área de notificación al minimizar
+; Put the selected entries into the queue for deletion?
+F6FB5C88=¿Poner en cola las entradas seleccionadas para eliminarlas?
+; PuTTY file is outdated
+8EE3AE10=El archivo de PuTTY está obsoleto
+; PuTTY only
+CD81C24B=Solo PuTTY
+; PuTTY only reads .ppk keys. Save one with PuTTYgen beside the key file (same name plus .ppk); until then PuTTY asks for the password or uses Pageant.
+D9CB1B25=PuTTY solo lee claves .ppk. Guarde una con PuTTYgen junto al archivo de clave (mismo nombre más .ppk); hasta entonces, PuTTY pide la contraseña o usa Pageant.
+; PuTTY path in the preferences not found, searching automatically
+89914E5B=No se encuentra la ruta de PuTTY indicada en las preferencias, buscando automáticamente
+; PuTTY registry key:
+6A89F1A5=Clave del Registro de PuTTY:
+; putty.exe not found
+AE67F9E6=no se encuentra putty.exe
+; PuTTYgen could not be started: %s
+7ADBC64F=No se pudo iniciar PuTTYgen: %s
+; PuTTYgen was not found (PuTTY not installed and no puttygen.exe beside Fileject.exe)
+7E112CD0=No se encuentra PuTTYgen (PuTTY no está instalado y no hay puttygen.exe junto a Fileject.exe)
+; Question
+4F812B18=Pregunta
+; Queue
+BE3C5067=Cola
+; Queue As
+3F2E3DF8=Poner en cola como
+; Queue Complete
+98EC5999=Cola finalizada
+; Queue complete
+619A3BCF=Cola finalizada
+; Queue Delete
+054E2842=En cola: Eliminar
+; Queue File
+BD22A516=Archivo de cola
+; Queue file
+1D100A28=Poner en cola
+; Queue file:
+21A68ECF=Archivo de cola:
+; Queue List
+75756B1E=Lista de la cola
+; Queue Move
+DE83A47E=En cola: Mover
+; Queue Raw Command
+1AA1F75A=En cola: Comando directo
+; Queue Rename
+E6C1008B=En cola: Cambiar nombre
+; Queue scheduled for
+48147201=Cola programada para
+; Queue window
+B314A82E=Ventana de la cola
+; Queue/Status
+B2144130=Cola/Estado
+; Quick Connect
+77962B8E=Conexión rápida
+; Quick guide
+EED24072=Guía rápida
+; Quit Fileject
+ED4C37C3=Salir de Fileject
+; Quotation marks and line breaks are not allowed
+68ADF0B5=No se permiten comillas ni saltos de línea
+; Read
+3865EE59=Leer
+; Read only
+9C5E1AD4=Solo lectura
+; Read the files again
+5A41D413=Volver a leer los archivos
+; readable by others
+D030A2AB=legible para otros
+; Reading SSH keys...
+64CE4289=Leyendo claves SSH...
+; Reading the list of releases
+79F3FFED=Leyendo la lista de versiones
+; Reason
+3C148D3A=Motivo
+; Receive
+A0CE08AD=Recibir
+; Red: shortcut is used more than once.
+066F50E8=Rojo: el atajo se usa más de una vez.
+; Redo
+D2C0C394=Rehacer
+; Refresh
+AF3C9967=Actualizar
+; Refresh Both Sides
+3B9D0879=Actualizar ambos lados
+; Reject names in a wrong character set
+A03B79D8=Rechazar nombres con codificación incorrecta
+; Release address (Gitea or GitHub)
+2C8B9DA8=Dirección de versiones (Gitea o GitHub)
+; Release Date
+24E884B5=Fecha de publicación
+; Release Type
+02A8E4E6=Tipo de versión
+; Reload
+A514CB63=Recargar
+; Reload the list after a transfer
+D03E94BD=Recargar la lista tras una transferencia
+; Remark
+E666DD0F=Observación
+; Remember edited files
+A7A9B44A=Recordar archivos editados
+; Remember password
+2E0A27BE=Recordar contraseña
+; Remember session password and pass it to PuTTY (SSH)
+797242DE=Recordar la contraseña de la sesión y pasarla a PuTTY (SSH)
+; Remote
+5D1A7A84=Remoto
+; Remote Browser
+E9317A25=Explorador remoto
+; Remote Edit
+59E02534=Edición remota
+; Remote Path
+D3817021=Ruta remota
+; Remove
+6F2C1806=Quitar
+; Remove only takes the folder off the list, the files stay.
+46929D25=Quitar solo retira la carpeta de la lista, los archivos se conservan.
+; Remove password
+19E3B2C2=Quitar contraseña
+; Remove Selected
+4DFE29C7=Quitar seleccionados
+; Remove Site Manager Password
+9E5F946E=Quitar contraseña del gestor de sitios
+; Remove the Site Manager password?
+5559D513=¿Quitar la contraseña del gestor de sitios?
+; Removed empty folder
+6E1034A9=Carpeta vacía eliminada
+; Rename
+DE315178=Cambiar nombre
+; Repeat
+AFFBB6F6=Repetir
+; Repeat password:
+9D924378=Repetir contraseña:
+; Repeat task
+1BBA548C=Repetir tarea
+; Replace
+C3201DD9=Reemplazar
+; Replace &All
+80A296D3=Reemplazar &todo
+; Replace with:
+1DF841A1=Reemplazar por:
+; Replace...
+5C19F4B3=Reemplazar...
+; Replaced
+671100A1=Reemplazado
+; Reply, left side
+4F6829B5=Respuesta, lado izquierdo
+; Reply, right side
+21D20B08=Respuesta, lado derecho
+; Report this address instead
+A897EE01=Anunciar esta dirección en su lugar
+; Reset
+915C9049=Restablecer
+; Resource is locked
+5276D036=El recurso está bloqueado
+; Restart computer
+91E8C96D=Reiniciar el equipo
+; Restore
+486A1663=Restaurar
+; Restore Fileject for confirmations
+17E4A95E=Restaurar Fileject para las confirmaciones
+; Restore Queue
+85A2D726=Restaurar cola
+; Restore Settings
+0E1E9590=Restaurar configuración
+; Result
+14C6C425=Resultado
+; Results
+501EDD88=Resultados
+; Resume
+676DD596=Reanudar
+; Resume All
+6D8E36BF=Reanudar todo
+; Resume Support
+C1ED9635=Reanudación
+; Resume uploads with APPE
+8E84B03F=Reanudar subidas con APPE
+; retrieving properties
+C9F5B554=al obtener las propiedades
+; Retry Count
+C3C712BC=Reintentos
+; Retry Delay
+F484D645=Espera entre intentos
+; Right
+750B5A10=Derecha
+; Right folder tree
+099DB69D=Árbol de carpetas derecho
+; Rule Set
+63BFF652=Conjunto de reglas
+; Rules
+485BB638=Reglas
+; Rules are checked from top to bottom, the first matching rule decides.
+0702E412=Las reglas se comprueban de arriba abajo; decide la primera que se cumpla.
+; Rules are checked from top to bottom; the first rule whose size and date fit decides. Size and date compare the source with the existing target. Prompt asks during the transfer.
+41A9699B=Las reglas se comprueban de arriba abajo; decide la primera cuyo tamaño y fecha coincidan. El tamaño y la fecha comparan el origen con el destino existente. Preguntar consulta durante la transferencia.
+; Rules for transfers
+D924797E=Reglas para transferencias
+; Run
+683BE220=Ejecutar
+; Run failed transfers once more at the end
+7E306F89=Repetir al final una vez las transferencias fallidas
+; Run the following command on save:
+9DCE1500=Ejecutar el siguiente comando al guardar:
+; Running for
+BD31C0FF=Activo desde hace
+; S&ession
+824EE7F6=S&esión
+; Same date
+49D4BD96=Misma fecha
+; Same size
+148AAE86=Mismo tamaño
+; same, prefilled with the selected file
+D4E530A6=igual, con el archivo seleccionado como valor inicial
+; Saturday
+E91CD4E0=Sábado
+; Save
+F55495E0=Guardar
+; Save As
+2EB0FAD7=Guardar como
+; Save As...
+B7B72F3B=Guardar como...
+; Save changes to this site?
+12FC3802=¿Guardar los cambios de este sitio?
+; Save changes?
+F265990D=¿Guardar los cambios?
+; Save for PuTTY
+65D36FE0=Guardar para PuTTY
+; Save Path
+2DF566E9=Guardar ruta
+; Save Queue
+36B299C3=Guardar cola
+; Save the queue after every change
+F0724AC2=Guardar la cola tras cada cambio
+; Save the queue when closing
+736F7E32=Guardar la cola al cerrar
+; Save your servers in the Site Manager and connect from there. Quick Connect is for a one-time connection. Sites from FileZilla can be taken over with Sites > Import Sites.
+4CB20757=Guarde sus servidores en el gestor de sitios y conéctese desde allí. Conexión rápida sirve para una conexión puntual. Los sitios de FileZilla se pueden incorporar con Sitios > Importar sitios.
+; Saved Queues
+AE710781=Colas guardadas
+; Scale Values
+A60BDC64=Valores de escala
+; Scan Depth
+E963BE87=Profundidad
+; Schedule
+A34E73AD=Programación
+; Schedule At
+3DD0DCA1=Programar
+; Schedule End
+8E155B69=Fin de programación
+; Schedule Start
+95F17D1B=Inicio de programación
+; Schedule task:
+94119B33=Programar tarea:
+; Scheduled queue started
+1AA442A1=Cola programada iniciada
+; Scheduled queue stopped
+08949C97=Cola programada detenida
+; Scheduled task
+2B5993CA=Tarea programada
+; Scheduled Tasks
+A1559232=Tareas programadas
+; Search
+B35CDE91=Buscar
+; Search Depth
+ED129468=Profundidad de búsqueda
+; Search...
+9BF49121=Buscar...
+; seconds
+2FD609E6=segundos
+; Secure site to site transfers (not supported by all servers)
+380DD737=Transferencias seguras de sitio a sitio (no todos los servidores las admiten)
+; Security
+3CEDB797=Seguridad
+; Security > Set Site Manager Password protects the saved sites with a password.
+6562497E=Seguridad > Definir contraseña del gestor de sitios protege los sitios guardados con una contraseña.
+; Segoe UI
+95EF8684=Segoe UI
+; Select &All
+0D2831F4=Seleccionar &todo
+; Select a command on the left or create a new one.
+ECAA987E=Seleccione un comando a la izquierda o cree uno nuevo.
+; Select All
+27833D8A=Seleccionar todo
+; Select all
+1FCE7B6A=Seleccionar todo
+; Select key folder
+9017A88B=Seleccionar carpeta de claves
+; Select Marked
+24F9E743=Seleccionar marcados
+; Select Queue
+F56DA5D0=Seleccionar cola
+; Select the items to restore
+C370E4C9=Seleccione los elementos que desea restaurar
+; Select the last used site when the Site Manager opens
+1F469EEA=Seleccionar el último sitio usado al abrir el gestor de sitios
+; Select Unmatched
+7230DE08=Seleccionar no coincidentes
+; Selected
+61DFDDD0=Seleccionado
+; Selected Site
+482E9729=Sitio seleccionado
+; Selective &Transfer
+20046587=&Transferencia selectiva
+; Send
+074195F3=Enviar
+; Send "Translate: f" header (IIS)
+8BB8B7F3=Enviar cabecera "Translate: f" (IIS)
+; Send a command now and then to stay connected
+07CC539E=Enviar un comando de vez en cuando para mantener la conexión
+; Send command (QUOTE)
+B5D816E8=Enviar comando (QUOTE)
+; Send commands unencrypted once logged in (CCC)
+3586E30A=Enviar comandos sin cifrar tras iniciar sesión (CCC)
+; Send NOOP command during transfer. (not recommended)
+082AE339=Enviar comando NOOP durante la transferencia. (no recomendado)
+; Send NOOP during transfer (not recommended)
+A8E85204=Enviar NOOP durante la transferencia (no recomendado)
+; Sent a keep-alive
+6F5A7D92=Comando keep-alive enviado
+; Server
+5DC1D0C0=Servidor
+; Server Address
+0899B645=Dirección del servidor
+; Server Certificate
+E4F80AF3=Certificado del servidor
+; server does not support secure site to site transfers
+27C8AB33=el servidor no admite transferencias seguras de sitio a sitio
+; Server error
+1F19BA94=Error del servidor
+; Server not reachable
+D04F75F1=Servidor no accesible
+; Server peculiarities, only change when a server needs it:
+67023A8F=Particularidades del servidor, cambiar solo si un servidor lo necesita:
+; Server rejected the key
+FBAC4C3A=El servidor rechazó la clave
+; Server to server
+B4F786E7=De servidor a servidor
+; Service unavailable
+D49A8588=Servicio no disponible
+; Session logs to keep (0 = all)
+DBC26E4C=Registros de sesión que se conservan (0 = todos)
+; Set Active
+BD8A6FB7=Activar
+; Set GID
+5ED7B10C=Definir GID
+; Set Site Manager Password
+C278CC0D=Definir contraseña del gestor de sitios
+; Set UID
+4175C612=Definir UID
+; setting properties
+2C4888D2=al establecer las propiedades
+; Settings
+1C33C293=Configuración
+; SFTP Encryption
+75F209CA=Cifrado SFTP
+; SFTP has no command for this. Fileject can open a second connection with a shell on the server and run it there.
+D14D0A81=SFTP no tiene ningún comando para esto. Fileject puede abrir una segunda conexión con un shell en el servidor y ejecutarlo allí.
+; SFTP is ready
+6CD7A3C2=SFTP está listo
+; Shaded bars
+D047D18C=Barras con degradado
+; Shift
+64CA1441=Mayús
+; Shortcut
+D78E5DCA=Atajo
+; Shortcuts
+60686AF8=Atajos de teclado
+; Show confirmation
+83B24425=Mostrar confirmación
+; Show hidden entries and drives
+B05FDEF5=Mostrar entradas y unidades ocultas
+; Show hidden files (-a)
+A502B102=Mostrar archivos ocultos (-a)
+; Show labels
+A60A029F=Mostrar etiquetas
+; Show only errors and transfers at startup
+20CBF8D9=Mostrar solo errores y transferencias al iniciar
+; Show password
+90C2E0CB=Mostrar contraseña
+; Show the log folder
+591FDCE8=Mostrar la carpeta de registros
+; Show the password while its field is active
+39047CF4=Mostrar la contraseña mientras su campo está activo
+; Show the server's own listing
+54B1E31B=Mostrar la lista original del servidor
+; Show the server's welcome message in a window
+E0F2C27D=Mostrar el mensaje de bienvenida del servidor en una ventana
+; Show toolbar
+95D61E71=Mostrar barra de herramientas
+; Show warning when editing files larger than
+04C2BB4E=Mostrar advertencia al editar archivos de más de
+; Shows skipped entries in
+BEB56CB4=Mostrar entradas omitidas en
+; Shut down Windows
+CF5AA785=Apagar Windows
+; Sign out of Windows
+613A4146=Cerrar sesión de Windows
+; Simple icons for all file types
+4D79FA0A=Iconos simples para todos los tipos de archivo
+; Single menu button
+FE3F952B=Un solo botón de menú
+; Site
+C971A6DA=Sitio
+; Site File Search
+3D388D73=Buscar archivos en el sitio
+; Site File Search Complete
+98B36B4C=Búsqueda en el sitio finalizada
+; Site List
+26131F62=Lista de sitios
+; Site Manager
+A37CA62A=Gestor de sitios
+; Site Manager locked: the sites stay unavailable until the password is entered.
+7358DB10=Gestor de sitios bloqueado: los sitios no estarán disponibles hasta que se introduzca la contraseña.
+; Site Name
+3CF8997C=Nombre del sitio
+; Site not found
+5E68F152=Sitio no encontrado
+; Site to Site (FXP)
+9BCED1A8=De sitio a sitio (FXP)
+; Site:
+72C17C53=Sitio:
+; Sites
+7DC18567=Sitios
+; Size
+57F28B54=Tamaño
+; Size Format
+FDC62D31=Formato de tamaño
+; Size is:
+7EE458F6=El tamaño es:
+; Size:
+785F5159=Tamaño:
+; Skip
+5844FA43=Omitir
+; Skip All
+BD35CC1F=Omitir todo
+; Skip files on the list
+FF88E844=Omitir los archivos de la lista
+; Skip List
+31247639=Lista de omisión
+; Skip the certificate check on data connections
+62FB737B=No comprobar el certificado en conexiones de datos
+; skiplist
+7DE9C85C=lista de omisión
+; Skipped
+14DB349E=Omitido
+; Skipped: %s
+A18B622A=Omitido: %s
+; Slightly larger (110 %)
+656B498E=Algo más grande (110 %)
+; Small
+B484C517=Pequeño
+; Small (90 %)
+4212AF5C=Pequeño (90 %)
+; SOCKS4 proxy is not supported for WebDAV
+968F5D18=El proxy SOCKS4 no es compatible con WebDAV
+; Software\9bis.com\KiTTY
+5348A87B=Software\9bis.com\KiTTY
+; Software\SimonTatham\PuTTY
+8B220D6B=Software\SimonTatham\PuTTY
+; Solid
+65F9E2B8=Sólido
+; Sort
+F1165D1C=Ordenar
+; Sort By
+C267B740=Ordenar por
+; Sort by:
+5A5D56F8=Ordenar por:
+; Sort file lists by
+66111D1E=Ordenar listas de archivos por
+; Sound Events
+09285C85=Eventos de sonido
+; Source is larger
+72031184=Origen más grande
+; Source is newer
+4990900B=Origen más reciente
+; Source is older
+1798EB18=Origen más antiguo
+; Source is smaller
+9AE942A3=Origen más pequeño
+; Source site (FXP)
+12A9A4F3=Sitio de origen (FXP)
+; Space in use
+005474D5=Espacio en uso
+; Speed Format
+1CE05628=Formato de velocidad
+; Speed Limits
+94991C4C=Límites de velocidad
+; SSH Host Key
+353C7710=Clave de host SSH
+; SSH host key
+F40753A6=Clave de host SSH
+; SSH Key Management
+502DA17B=Administración de claves SSH
+; SSH Keys
+BB844BAD=Claves SSH
+; SSH keys
+1BB6E493=Claves SSH
+; SSL certificate
+6640FBE4=Certificado SSL
+; Stable
+0BD3A3A1=Estable
+; Stack overflow
+0F775FC5=Desbordamiento de pila
+; Stalled Transfers
+E9E218E3=Transferencias bloqueadas
+; Standby
+51851E0F=Suspender
+; Start
+5EB87A8B=Iniciar
+; Start a new graph with each connection
+19ECE304=Iniciar un nuevo gráfico con cada conexión
+; Start again when nothing arrives for
+6CB3A5E7=Empezar de nuevo si no llega nada durante
+; Start in
+24335DBE=Iniciar en
+; Start time:
+1B6A3D8A=Hora de inicio:
+; Start with the Site Manager open
+B042E87B=Iniciar con el gestor de sitios abierto
+; Statistics
+AD8E88F2=Estadísticas
+; Status
+7CAC602A=Estado
+; Status Window
+985CBF91=Ventana de estado
+; Sticky
+94E52BF1=Sticky
+; Sto&p
+8D9C0BC8=&Detener
+; Stop
+1964B988=Detener
+; Stop editing
+02C8DF18=Finalizar edición
+; Stop the queue at
+446C6647=Detener la cola a las
+; Successful
+2A703E51=Correcto
+; Summary
+01955FFF=Resumen
+; SUMMARY  %s files (%s bytes), %s failed, %s skipped
+744EA1FF=RESUMEN  %s archivos (%s bytes), %s fallidos, %s omitidos
+; Sunday
+CBF2C4F7=Domingo
+; Swap &Panes
+4F08490B=Intercambiar &paneles
+; Switch on synchronized browsing once connected
+E41B88B5=Activar la navegación sincronizada al conectar
+; Synchronized Browsing
+54408821=Navegación sincronizada
+; Synchronized browsing is not possible here
+04E101B7=La navegación sincronizada no es posible aquí
+; System
+CEE114BD=Sistema
+; Tab jumps between the two file lists
+D6B8146C=Tab salta entre las dos listas de archivos
+; Take failed transfers out of the queue
+49267899=Quitar de la cola las transferencias fallidas
+; Target
+41C32ACA=Destino
+; Target already exists
+84E1A93E=El destino ya existe
+; Target site (FXP)
+5CF10D46=Sitio de destino (FXP)
+; Task
+F24C741B=Tarea
+; Task name:
+8FBE1790=Nombre de la tarea:
+; Taskbar Caption
+29095290=Título en la barra de tareas
+; TCP buffer
+AE69EA8D=Búfer TCP
+; Temporary files of an interrupted write are left, please check: %s
+45BA3728=Quedan archivos temporales de una escritura interrumpida, compruébelos: %s
+; Test
+784DD132=Probar
+; Text
+9BB908F9=Texto
+; Text &Editor
+027EF10C=&Editor de texto
+; Text color
+85CB4E70=Color del texto
+; Text Editor
+426D426A=Editor de texto
+; The certificate could not be verified
+956E35F2=No se pudo verificar el certificado
+; The certificate has changed!
+C1EE56A6=¡El certificado ha cambiado!
+; The config belongs to ssh, Fileject itself does not use it. Other options of the entry stay, the old state is kept as config.old.
+4A72A69F=El archivo config pertenece a ssh, Fileject no lo utiliza. Las demás opciones de la entrada se conservan y el estado anterior se guarda como config.old.
+; The config gets the new name, the old state is kept as config.old. Please adjust files included with Include yourself.
+691A79C1=El archivo config recibe el nuevo nombre y el estado anterior se guarda como config.old. Adapte usted mismo los archivos incorporados con Include.
+; The config has changed and was read again. Please select the entry again.
+67BEC8CC=El archivo config ha cambiado y se ha vuelto a leer. Seleccione de nuevo la entrada.
+; The config is not valid UTF-8. Please use Open in Editor.
+F80DC361=El archivo config no es UTF-8 válido. Utilice Abrir en el editor.
+; The config still uses it for: %s
+9CBEAC43=El archivo config todavía la usa para: %s
+; The connection is busy, please wait until the transfer is finished
+FA43B131=La conexión está ocupada, espere a que termine la transferencia
+; the current remote path
+BCE812CB=la ruta remota actual
+; The downloaded file is not a valid zip archive
+91E9FDD9=El archivo descargado no es un archivo zip válido
+; The entry has changed in the meantime. Please cancel and select it again.
+3D634785=La entrada ha cambiado entretanto. Cancele y selecciónela de nuevo.
+; The event loop could not be started: 
+DBECC69E=No se pudo iniciar el bucle de eventos: 
+; The event loop was aborted: 
+0216E37B=El bucle de eventos se interrumpió: 
+; the first value again
+5618B1D5=el primer valor otra vez
+; The folder is already in the list.
+CDC72ABE=La carpeta ya está en la lista.
+; The host key has changed!
+AE06C6E7=¡La clave de host ha cambiado!
+; the host name of the session
+BA07FEF0=el nombre de host de la sesión
+; The key is in the old PEM format and is saved in the OpenSSH format. Older programs cannot read that.
+F0CD065E=La clave está en el antiguo formato PEM y se guarda en formato OpenSSH. Los programas antiguos no pueden leerlo.
+; The key is protected by a passphrase; enter it on the SFTP tab.
+21320721=La clave está protegida con una frase de contraseña; introdúzcala en la pestaña SFTP.
+; the name of the session
+64247A7E=el nombre de la sesión
+; the output of the local command
+370D70AE=la salida del comando local
+; the password of the session
+5AAA0745=la contraseña de la sesión
+; The passwords do not match
+E37A0C9D=Las contraseñas no coinciden
+; The passwords do not match.
+808977B7=Las contraseñas no coinciden.
+; the path to the private key of the session
+D7F61D43=la ruta de la clave privada de la sesión
+; the port number of the session
+91240410=el número de puerto de la sesión
+; The program is being closed.
+B0501868=El programa se está cerrando.
+; The program kept running or was just being closed.
+ABF283A0=El programa siguió funcionando o se estaba cerrando en ese momento.
+; The PROPFIND answer has no multistatus element.
+3F36EC64=La respuesta PROPFIND no contiene ningún elemento multistatus.
+; The PROPFIND answer is not valid XML.
+699A9BD6=La respuesta PROPFIND no es XML válido.
+; The PuTTY file is changed along with it.
+7261F51D=El archivo de PuTTY se cambia al mismo tiempo.
+; The release has no update information:
+F830FB44=La versión no tiene información de actualización:
+; The server allows no more requests for now, please try again in an hour
+1C10424E=El servidor no admite más solicitudes por ahora, inténtelo de nuevo dentro de una hora
+; The server did not take over the file time
+21F4B106=El servidor no aplicó la fecha del archivo
+; The server does not know the FEAT command
+B2ADA167=El servidor no reconoce el comando FEAT
+; The server redirects to another address, use this one
+3BB96DF4=El servidor redirige a otra dirección, utilice esta
+; The server's certificate could not be verified. Only accept it if the fingerprint matches.
+D7E3D448=No se pudo verificar el certificado del servidor. Acéptelo solo si la huella digital coincide.
+; The server's host key is not known yet. Only accept it if the fingerprint matches.
+9CA48610=La clave de host del servidor aún no se conoce. Acéptela solo si la huella digital coincide.
+; The shortcuts can be changed under Options > Preferences > Interface > Shortcuts.
+27DDF3CD=Los atajos se pueden cambiar en Opciones > Preferencias > Interfaz > Atajos de teclado.
+; The Site Manager is protected with a password. Enter it to use your sites.
+6DF41A47=El gestor de sitios está protegido con una contraseña. Introdúzcala para usar sus sitios.
+; The sites in the Site Manager get the new name.
+743B584D=Los sitios del gestor de sitios reciben el nuevo nombre.
+; The skip list is checked before the rule set.
+087B3196=La lista de omisión se comprueba antes que el conjunto de reglas.
+; The start folder was not found on the server
+DD6F4CAC=No se encontró la carpeta inicial en el servidor
+; The task starts Fileject with this queue file, transfers it and then performs the selected action. Save a queue with Queue > Save As.
+AE8AD88E=La tarea inicia Fileject con este archivo de cola, lo transfiere y después realiza la acción seleccionada. Guarde una cola con Cola > Guardar como.
+; The update information is not signed by the publisher
+949DA0C2=La información de actualización no está firmada por el editor
+; the user name of the session
+D3EE37F5=el nombre de usuario de la sesión
+; The window could not be opened: 
+F47347C2=No se pudo abrir la ventana: 
+; Theme
+56B4C80C=Tema
+; Then:
+864DD7AA=Después:
+; There is no recycle bin at this place, the files cannot be restored.
+3509ADC6=En esta ubicación no hay papelera de reciclaje, los archivos no se pueden restaurar.
+; There is no such folder
+F7C1E98E=Esa carpeta no existe
+; These sites still use it: %s
+603A93C7=Estos sitios todavía la usan: %s
+; This file already exists
+D9F72F6B=Este archivo ya existe
+; This folder does not exist!
+DA6B94D9=¡Esta carpeta no existe!
+; This host key is marked as revoked in known_hosts.
+F5462FA2=Esta clave de host está marcada como revocada en known_hosts.
+; This installation is distributed centrally. The update comes from IT and not through LiveUpdate.
+5C1C1515=Esta instalación se distribuye de forma centralizada. La actualización la proporciona el departamento de TI y no LiveUpdate.
+; This task was not created with Fileject.
+592E847F=Esta tarea no se creó con Fileject.
+; Through a proxy Fileject always uses passive mode.
+0B292D4A=A través de un proxy, Fileject siempre usa el modo pasivo.
+; Through this computer (works with any protocol)
+C95B9ACC=A través de este equipo (funciona con cualquier protocolo)
+; Thursday
+B781F0FA=Jueves
+; Time Elapsed
+0620A1E8=Tiempo transcurrido
+; Time left for the queue
+F09EA96A=Tiempo restante de la cola
+; Time Remaining
+734A583F=Tiempo restante
+; Time Zone
+541793A9=Zona horaria
+; Timeout
+4EFC4C0E=Tiempo agotado
+; Times
+DC16C188=veces
+; To the clipboard
+781ED466=Al portapapeles
+; Too large to drag out, please use the queue
+5DD1A536=Demasiado grande para arrastrarlo fuera, utilice la cola
+; Too many requests
+F2093C50=Demasiadas solicitudes
+; Toolbar
+507852CA=Barra de herramientas
+; Toolbar entries (check = visible)
+4AD11ACA=Entradas de la barra de herramientas (marca = visible)
+; Top
+2694592A=Arriba
+; Total
+03EECE5A=Total
+; Total Connections
+043C6BA5=Conexiones en total
+; Total Groups
+3DC4646A=Grupos en total
+; Total Sites
+C25B2396=Sitios en total
+; Totals
+90B3992F=Totales
+; Transfer
+B942C196=Transferencia
+; Transfer &Mode
+0A8B28A4=&Modo de transferencia
+; Transfer aborted
+F392CED0=Transferencia interrumpida
+; Transfer As
+54CFC378=Transferir como
+; Transfer Error
+0888A1E1=Error de transferencia
+; Transfer Filename
+257598A7=Nombre del archivo
+; Transfer files
+92A172CD=Transferir archivos
+; Transfer From (RETR) / Active Mode (PORT)
+714BE6CC=Origen (RETR) en modo activo (PORT)
+; Transfer Graph
+5C10184C=Gráfico
+; Transfer it
+97F6F871=Transferir
+; Transfer Progress
+3B7F8384=Progreso de transferencia
+; Transfer Progressbar
+40D798E8=Barra de progreso
+; Transfer Queue
+2AA862F3=Transferir cola
+; Transfer Selected
+81D7CE44=Transferir selección
+; Transfer Speed
+5A73E366=Velocidad de transferencia
+; Transfer To (STOR) / Passive Mode (PASV)
+32F082BF=Destino (STOR) en modo pasivo (PASV)
+; Transferred: %s %s in %s (%s)
+ACDC1180=Transferido: %s %s en %s (%s)
+; Transferring
+F76891D6=Transfiriendo
+; Translate
+C8E1E1D4=Traducir
+; Translate...
+00AB3B7C=Traducir...
+; Trusted host keys and certificates
+BB319189=Claves de host y certificados de confianza
+; Try failed transfers again
+03D3DE90=Reintentar las transferencias fallidas
+; Tuesday
+23A08965=Martes
+; Type
+2CECF817=Tipo
+; Under Status
+FFF15854=Bajo el estado
+; Undo
+434214CC=Deshacer
+; Unexpected answer
+1C7CC678=Respuesta inesperada
+; Unexpected answer from the server
+C97790E8=Respuesta inesperada del servidor
+; Unexpected Content-Range, resuming is not possible
+84A8E951=Content-Range inesperado, no es posible reanudar
+; unknown
+AD26A7C7=desconocido
+; Unknown host key
+2CF10015=Clave de host desconocida
+; Unknown name
+CC554F7A=Nombre desconocido
+; Unlock Site Manager
+EE092C22=Desbloquear gestor de sitios
+; Up
+D610CAD2=Arriba
+; Update available
+14E7B468=Actualización disponible
+; Update now
+3A6A62B6=Actualizar ahora
+; Upload
+1011E329=Subir
+; Upload changed file
+1CBCBAC8=Subir archivo modificado
+; uploading
+3A61E46E=al subir
+; Uploading %s
+BC2C355D=Subiendo %s
+; Upper case
+E7ADD1AB=Mayúsculas
+; Upwards
+B0238A0D=Hacia arriba
+; URL
+62D10724=URL
+; URL (with password)
+B7E8D08A=URL (con contraseña)
+; Use Compression
+724BAB1B=Usar compresión
+; Use only these local ports
+C7B2E7E1=Usar solo estos puertos locales
+; Use this list
+BF4FFFC0=Usar esta lista
+; Use to edit files
+BD4BED19=Usar para editar archivos
+; Use to view files
+E6DA3F77=Usar para ver archivos
+; Used by
+C2FE7835=Usada por
+; User
+2DA17977=Usuario
+; User ID
+9994C10E=ID de usuario
+; User ID for Ident
+957CEB5C=ID de usuario para Ident
+; Users
+D5428AED=Usuarios
+; Variable
+353BE5DB=Variable
+; Verifying signature
+5CD64634=Verificando firma
+; Version
+70A1EA5F=Versión
+; Vertical
+510016CA=Vertical
+; Vertical ScrollBar
+921D4BFF=Barra de desplazamiento vertical
+; Very large (150 %)
+FA55B4D8=Muy grande (150 %)
+; View
+5ECF04B0=Ver
+; View File
+2B64A0CF=Ver archivo
+; view only, editing would be very slow
+8B38D50E=solo lectura, editar sería muy lento
+; Viewing and editing
+488E3B97=Ver y editar
+; Waiting
+A767B432=En espera
+; Warnings
+903F8444=Advertencias
+; Watch
+91CA6522=Supervisar
+; Watching
+C81DBD3C=Supervisando
+; Web address for "Copy URL"
+E146D0D2=Dirección web para "Copiar URL"
+; WebDAV cannot resume uploads, the file is sent again
+380B2C34=WebDAV no puede reanudar subidas, el archivo se envía de nuevo
+; WebDAV error
+7DB89974=Error de WebDAV
+; WebDAV over HTTPS
+2F9B4A21=WebDAV sobre HTTPS
+; WebDAV path
+01F43D7A=Ruta WebDAV
+; Wednesday
+178F97DF=Miércoles
+; week(s) on
+08C4049B=semana(s) el
+; Weekly
+5970AF12=Semanal
+; What would you like to do?
+8A04EC9A=¿Qué desea hacer?
+; When &transfers are done
+E0C14D08=Al terminar las &transferencias
+; When an edited file is saved
+8E90D1E4=Al guardar un archivo editado
+; Window size is locked, click to unlock
+CD3D7F59=Tamaño de ventana bloqueado, haga clic para desbloquearlo
+; Without entries, the built-in read access is used.
+697EF620=Sin datos, se usa el acceso de lectura integrado.
+; Without HTTPS the password is sent readable
+6FE91607=Sin HTTPS, la contraseña se envía en texto legible
+; Word Wrap
+FDEE89B3=Ajuste de línea
+; Wrap long lines
+F507860B=Ajustar líneas largas
+; Write
+BCAA555B=Escribir
+; Write a log
+BA58A21B=Escribir un registro
+; Writing...
+FB9E66B1=Escribiendo...
+; Wrong passphrase
+D24CFC0D=Frase de contraseña errónea
+; Wrong password
+F09B9B04=Contraseña incorrecta
+; Yes
+4DAA7349=Sí
+; Zip old log files
+0F6B3B76=Comprimir registros antiguos

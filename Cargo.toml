@@ -1,0 +1,68 @@
+[package]
+name = "fileject"
+version = "1.1.1"
+edition = "2021"
+description = "Portable FTP, FTPS, SFTP and WebDAV client for Windows"
+license = "MIT"
+repository = "https://github.com/DarkParad0xum/Fileject"
+
+[[bin]]
+name = "Fileject"
+path = "src/main.rs"
+
+[dependencies]
+# Gezeichnet wird auf der CPU (Frameject), ohne eframe, wgpu und OpenGL.
+# Ohne eframe bringt egui nur mit "default_fonts" eine Schrift mit.
+egui = { version = "0.38", default-features = false, features = ["default_fonts"] }
+# Fenster, Titelleiste, Zeichenkern, Themes, Schrift, Symbole. Unveränderte Kopie, geholt mit hole.ps1 aus dem Repo Frameject
+frameject = { path = "vendor/frameject", default-features = false }
+image = { version = "0.25", default-features = false, features = ["png"] }
+crc32fast = "1.4"
+flate2 = "1.1"
+chrono = { version = "0.4", default-features = false, features = ["clock", "std", "serde"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12", "logging"] }
+webpki-roots = "1"
+sha2 = "0.10"
+hex = "0.4"
+rfd = "0.15"
+tokio = { version = "1", features = ["rt-multi-thread", "net", "io-util", "sync", "time", "macros", "fs"] }
+russh = { version = "0.65", default-features = false, features = ["ring", "flate2", "rsa"] }
+russh-sftp = "3"
+# schon über tokio im Projekt; lokale Adresse vor dem Verbinden setzen
+socket2 = "0.6.5"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ring = "0.17"
+rand = { version = "0.10", features = ["thread_rng"] }
+# PPK v3 mit Passphrase (Argon2id); steckt über russh schon im Baum
+argon2 = "0.6"
+zeroize = "1.9"
+# WebDAV (src/dav.rs): HTTP über rustls mit dem eigenen Prüfer, ohne aws-lc
+reqwest = { version = "0.13", default-features = false, features = ["blocking", "rustls-no-provider", "socks"] }
+roxmltree = "0.21"
+digest_auth = "0.3"
+percent-encoding = "2.3"
+url = "2.5"
+httpdate = "1.0"
+base64 = "0.22"
+
+[dev-dependencies]
+anyhow = "1"
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_Security", "Win32_Security_Authorization", "Win32_Storage_FileSystem", "Win32_UI_Shell", "Win32_Globalization", "Win32_UI_WindowsAndMessaging", "Win32_System_Diagnostics_Debug", "Win32_System_Registry", "Win32_Graphics_Gdi", "Win32_System_LibraryLoader", "Win32_System_DataExchange", "Win32_System_Memory", "Win32_Security_Cryptography", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse"] }
+# Ziehen aus Fileject in den Explorer (dragout.rs): COM-Objekte IDataObject/IDropSource,
+# Version 0.62 wie windows-core
+windows = { version = "0.62", features = ["Win32_Foundation", "Win32_Graphics_Gdi", "Win32_System_Com", "Win32_System_Com_StructuredStorage", "Win32_System_Ole", "Win32_System_SystemServices", "Win32_System_Memory", "Win32_UI_Shell", "Win32_Storage_FileSystem"] }
+windows-core = "0.62"
