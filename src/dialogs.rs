@@ -555,11 +555,7 @@ fn show_one(app: &mut App, ctx: &egui::Context, d: Dialog, actions: &mut Vec<Act
                 let panel = f.rect(0.0, 0.0, 420.0, 137.0);
                 f.ui.painter().rect_filled(panel, 0.0, pal.surface);
                 f.ui.painter().hline(panel.x_range(), panel.bottom(), egui::Stroke::new(1.0, pal.line));
-                if crate::style::modern() {
-                    crate::iconui::paint(f.ui.painter(), f.rect(16.0, 16.0, 32.0, 32.0), input_art(&kind), true);
-                } else {
-                    crate::style::task_icon(f.ui.painter(), f.rect(16.0, 16.0, 32.0, 32.0), crate::style::TaskIcon::Question);
-                }
+                crate::iconui::paint(f.ui.painter(), f.rect(16.0, 16.0, 32.0, 32.0), input_art(&kind), true);
                 f.ui.painter().text(f.o + vec2(80.0, 21.0), egui::Align2::LEFT_TOP, &title, egui::FontId::proportional(15.0), pal.heading);
                 f.note(80.0, 55.0, 329.0, &input_prompt(&kind));
                 let r = f.place(f.rect(80.0, 85.0, 329.0, 22.0), |ui| ui.add(egui::TextEdit::singleline(&mut value).id_salt(("te", 190)).frame(crate::style::field_frame()).desired_width(319.0)));
@@ -1139,12 +1135,7 @@ fn show_one(app: &mut App, ctx: &egui::Context, d: Dialog, actions: &mut Vec<Act
                     let head = f.rect(0.0, 0.0, 307.0, 97.0);
                     f.ui.painter().rect_filled(head, 0.0, pal.surface);
                     let lock = egui::Rect::from_center_size(head.left_center() + vec2(30.0, 0.0), vec2(26.0, 30.0));
-                    if crate::style::modern() {
-                        crate::iconui::paint(f.ui.painter(), lock.expand(3.0), Art::Lock, true);
-                    } else {
-                    f.ui.painter().rect(egui::Rect::from_min_max(lock.min + vec2(0.0, 12.0), lock.max), 3.0, egui::Color32::from_rgb(0xe0, 0xa8, 0x20), egui::Stroke::NONE, egui::StrokeKind::Inside);
-                    f.ui.painter().circle_stroke(lock.center_top() + vec2(0.0, 11.0), 8.0, egui::Stroke::new(3.0, egui::Color32::from_rgb(0x80, 0x80, 0x80)));
-                    }
+                    crate::iconui::paint(f.ui.painter(), lock.expand(3.0), Art::Lock, true);
                     let text = match mode {
                         0 => tr("The Site Manager is protected with a password. Enter it to use your sites."),
                         2 => tr("Enter the new password for the Site Manager."),
@@ -1252,8 +1243,8 @@ fn show_one(app: &mut App, ctx: &egui::Context, d: Dialog, actions: &mut Vec<Act
                 let (_, c) = crate::style::dialog_body(ui, Art::Warning, &title, true, |ui| {
                     use crate::exists::Act;
                     let pal = crate::style::pal();
-                    // Mit Symbolen brauchen die acht Knöpfe mehr Breite
-                    let more = if crate::style::modern() { 13.0 } else { 0.0 };
+                    // Zuschlag je Knopf, damit die acht mit ihren Symbolen passen
+                    let more = 13.0;
                     let wide = 540.0 + 4.0 * more;
                     let mut f = crate::style::Form::new(ui, wide, 318.0);
                     // weißer Kopf, darin bestehende und neue Datei
@@ -2682,23 +2673,15 @@ fn tree_row(ui: &mut egui::Ui, depth: usize, selected: bool, icon: u8, text: &st
         toggled = resp.double_clicked() || (resp.clicked() && on_arrow);
     }
     let ic = egui::Rect::from_min_size(egui::pos2(x, r.top() + 1.0), vec2(16.0, 16.0));
-    match icon {
-        _ if crate::style::modern() => {
-            let art = match icon {
-                0 => Art::Monitor,
-                1 => Art::Folder,
-                3 => Art::Terminal,
-                4 => Art::Connect,
-                5 => Art::Hosts,
-                _ => Art::Host,
-            };
-            crate::iconui::paint(p, ic, art, true);
-        }
-        0 => crate::icons::computer(p, ic),
-        1 | 4 | 5 => crate::icons::folder(p, ic),
-        3 => crate::icons::file(p, ic, crate::style::pal().accent),
-        _ => crate::icons::computer(p, ic),
-    }
+    let art = match icon {
+        0 => Art::Monitor,
+        1 => Art::Folder,
+        3 => Art::Terminal,
+        4 => Art::Connect,
+        5 => Art::Hosts,
+        _ => Art::Host,
+    };
+    crate::iconui::paint(p, ic, art, true);
     let galley = p.layout_no_wrap(text.to_string(), egui::FontId::proportional(12.0), crate::style::pal().text);
     let tr_rect = egui::Rect::from_min_size(egui::pos2(x + 20.0, r.center().y - galley.size().y / 2.0), galley.size()).expand2(vec2(3.0, 1.0));
     if selected {
@@ -2865,7 +2848,7 @@ fn site_manager(app: &mut App, ctx: &egui::Context, m: &mut SiteMgr, actions: &m
                         ui.horizontal(|ui| {
                             ui.add_space(6.0);
                             let (r, _) = ui.allocate_exact_size(vec2(16.0, 16.0), egui::Sense::hover());
-                            lens(ui.painter(), r.center(), 2.2);
+                            lens(ui.painter(), r.center());
                             let r = ui.add(egui::TextEdit::singleline(&mut m.search).id_salt(("te", 776)).frame(crate::style::field_frame()).hint_text(format!("{}...", tr("Search"))).desired_width(lw - 44.0));
                             let name = tr("Search");
                             r.widget_info(|| egui::WidgetInfo::labeled(egui::Role::TextInput, true, name.clone()));
@@ -3324,11 +3307,11 @@ fn tab_strip(ui: &mut egui::Ui, m: &mut SiteMgr, t: ConnType) {
             let sel = m.tab == k;
             let t = name(label);
             let b = egui::Button::new(RichText::new(&t).size(12.0))
-                .fill(if sel { crate::style::pal().page_bg } else if crate::style::modern() { crate::style::pal().strip } else { crate::style::pal().bg })
+                .fill(if sel { crate::style::pal().page_bg } else { crate::style::pal().strip })
                 .stroke(egui::Stroke::new(1.0, if sel { crate::style::pal().border } else { crate::style::pal().line }))
                 .corner_radius(0.0);
             let r = ui.add(b);
-            if sel && crate::style::modern() {
+            if sel {
                 frameject::look::mark(ui.painter(), r.rect, crate::style::tokens());
             }
             r.widget_info(|| egui::WidgetInfo::selected(egui::Role::Tab, true, sel, t.clone()));
@@ -3496,11 +3479,11 @@ fn bookmarks_table(ui: &mut egui::Ui, v: &mut crate::prefs::Vals) {
             ui.horizontal(|ui| {
                 ui.label(RichText::new(tr("Bookmarks")).family(egui::FontFamily::Name("bold".into())));
                 ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                    if small_tool(ui, Art::Delete, "\u{00d7}", &tr("Delete")) && !rows.is_empty() {
+                    if small_tool(ui, Art::Delete, &tr("Delete")) && !rows.is_empty() {
                         rows.pop();
                         changed = true;
                     }
-                    if small_tool(ui, Art::Add, "+", &tr("&Add")) {
+                    if small_tool(ui, Art::Add, &tr("&Add")) {
                         rows.push([tr("New Folder"), "/".into(), String::new()]);
                         changed = true;
                     }
@@ -4041,7 +4024,7 @@ fn prefs(app: &mut App, ctx: &egui::Context, p: &mut Prefs, actions: &mut Vec<Ac
                     let r = ui.interact(row, ui.id().with(("pref_tree", k)), egui::Sense::click());
                     let sel = p.page == k;
                     let font = egui::FontId::proportional(12.0);
-                    let sym = if crate::style::modern() { crate::iconui::SIDE + 4.0 } else { 0.0 };
+                    let sym = crate::iconui::SIDE + 4.0;
                     let room = row.right() - (row.left() + 4.0 + indent + sym) - 8.0;
                     let mut job = egui::text::LayoutJob::simple_singleline(label.clone(), font.clone(), pal.text);
                     job.wrap = egui::text::TextWrapping { max_width: room, max_rows: 1, break_anywhere: true, overflow_character: Some('\u{2026}') };
@@ -4054,10 +4037,8 @@ fn prefs(app: &mut App, ctx: &egui::Context, p: &mut Prefs, actions: &mut Vec<Ac
                         ui.painter().rect_filled(hl, 2.0, pal.hover);
                     }
                     ui.painter().galley(egui::pos2(hl.left() + 4.0, row.center().y - galley.size().y / 2.0), galley, pal.text);
-                    if sym > 0.0 {
-                        let at = egui::Rect::from_min_size(egui::pos2(row.left() + 3.0 + indent, row.center().y - 8.0), vec2(16.0, 16.0));
-                        crate::iconui::paint(ui.painter(), at, crate::prefs::page_art(k), true);
-                    }
+                    let at = egui::Rect::from_min_size(egui::pos2(row.left() + 3.0 + indent, row.center().y - 8.0), vec2(16.0, 16.0));
+                    crate::iconui::paint(ui.painter(), at, crate::prefs::page_art(k), true);
                     if tw >= room - 1.0 {
                         r.clone().on_hover_text(&label);
                     }
@@ -4323,8 +4304,7 @@ fn sounds_table(ui: &mut egui::Ui, v: &mut crate::prefs::Vals) {
             v.map.insert(key, cur.to_string());
         }
         let test = tr("Test");
-        // in "Classic" ein normaler Knopf, größer als die in den Listenköpfen
-        let play = if crate::style::modern() { crate::iconui::tool(ui, vec2(24.0, 20.0), Art::Play, &test, true) } else { ui.button("\u{25ba}").on_hover_text(&test).clicked() };
+        let play = crate::iconui::tool(ui, vec2(24.0, 20.0), Art::Play, &test, true);
         if play {
             let mut ini = crate::data::Ini::default();
             ini.set("sounds", "Active", "1");
@@ -4721,7 +4701,7 @@ fn skip_modal(ctx: &egui::Context, id: &str, s: &mut SkipDlg) -> Option<bool> {
             if let Some(on) = s.enabled.as_mut() {
                 f.check(8.0, 240.0, 180.0, &tr("Use this list"), on, true);
             }
-            if f.button_sized(if crate::style::modern() { 205.0 } else { 197.0 }, 236.0, if crate::style::modern() { 64.0 } else { crate::style::BTN.0 }, crate::style::BTN.1, Art::Check, &tr("OK"), true) {
+            if f.button_sized(205.0, 236.0, 64.0, crate::style::BTN.1, Art::Check, &tr("OK"), true) {
                 s.rules.retain(|r| !r.mask.trim().is_empty());
                 result = Some(true);
             }
@@ -4788,88 +4768,30 @@ enum Tool {
 
 /// Knopf mit Pfeil nach oben (Hochladen) in der Leiste der aktiven Bearbeitungen.
 fn edit_bar_button(ui: &mut egui::Ui, _up: bool, tip: &str, enabled: bool) -> bool {
-    if crate::style::modern() {
-        return crate::iconui::tool(ui, vec2(24.0, 22.0), Art::Upload, tip, enabled);
-    }
-    let (r, resp) = ui.allocate_exact_size(vec2(24.0, 22.0), if enabled { egui::Sense::click() } else { egui::Sense::hover() });
-    let pal = crate::style::pal();
-    if enabled && resp.hovered() {
-        ui.painter().rect(r, 2.0, pal.hover, egui::Stroke::new(1.0, pal.hover_border), egui::StrokeKind::Inside);
-    }
-    let c = r.center();
-    let col = if enabled { egui::Color32::from_rgb(0x2e, 0x7d, 0xd2) } else { pal.weak };
-    ui.painter().add(egui::Shape::convex_polygon(vec![c + vec2(0.0, -7.0), c + vec2(6.0, -1.0), c + vec2(-6.0, -1.0)], col, egui::Stroke::NONE));
-    ui.painter().rect_filled(egui::Rect::from_center_size(c + vec2(0.0, 3.0), vec2(4.0, 8.0)), 0.0, col);
-    let clicked = resp.clicked();
-    resp.on_hover_text(tip);
-    enabled && clicked
+    crate::iconui::tool(ui, vec2(24.0, 22.0), Art::Upload, tip, enabled)
 }
 
-/// Lupe vor einem Suchfeld, `grip` ist die Dicke des Griffs in "Classic".
-fn lens(p: &egui::Painter, center: egui::Pos2, grip: f32) {
-    if crate::style::modern() {
-        return crate::iconui::paint(p, egui::Rect::from_center_size(center, vec2(16.0, 16.0)), Art::Search, true);
-    }
-    let (c, col) = (center - vec2(1.5, 1.5), crate::style::pal().accent);
-    p.circle_stroke(c, 4.5, egui::Stroke::new(1.6, col));
-    p.line_segment([c + vec2(3.2, 3.2), c + vec2(7.0, 7.0)], egui::Stroke::new(grip, col));
+/// Lupe vor einem Suchfeld.
+fn lens(p: &egui::Painter, center: egui::Pos2) {
+    crate::iconui::paint(p, egui::Rect::from_center_size(center, vec2(16.0, 16.0)), Art::Search, true)
 }
 
-/// Kleiner Knopf mit Symbol, in "Classic" mit dem Zeichen `sign`.
-fn small_tool(ui: &mut egui::Ui, art: Art, sign: &str, tip: &str) -> bool {
-    if crate::style::modern() { crate::iconui::tool(ui, vec2(24.0, 20.0), art, tip, true) } else { ui.small_button(sign).on_hover_text(tip).clicked() }
+/// Kleiner Knopf mit Symbol.
+fn small_tool(ui: &mut egui::Ui, art: Art, tip: &str) -> bool {
+    crate::iconui::tool(ui, vec2(24.0, 20.0), art, tip, true)
 }
 
 /// Kleiner Werkzeugknopf für Listen.
 fn tool_button(ui: &mut egui::Ui, tool: Tool, tip: &str, enabled: bool) -> bool {
-    if crate::style::modern() {
-        let art = match tool {
-            Tool::New => Art::Add,
-            Tool::Delete => Art::Delete,
-            Tool::Edit => Art::Edit,
-            Tool::Group => Art::FolderAdd,
-            Tool::Up => Art::ArrowUp,
-            Tool::Down => Art::ArrowDown,
-        };
-        return crate::iconui::tool(ui, vec2(24.0, 22.0), art, tip, enabled);
-    }
-    let (r, resp) = ui.allocate_exact_size(vec2(24.0, 22.0), if enabled { egui::Sense::click() } else { egui::Sense::hover() });
-    let pal = crate::style::pal();
-    let p = ui.painter();
-    if enabled && resp.hovered() {
-        p.rect(r, 2.0, pal.hover, egui::Stroke::new(1.0, pal.hover_border), egui::StrokeKind::Inside);
-    }
-    let c = r.center();
-    let col = |x: egui::Color32| if enabled { x } else { pal.weak };
-    match tool {
-        Tool::New | Tool::Delete | Tool::Edit | Tool::Group => {
-            crate::icons::file(p, egui::Rect::from_center_size(c - vec2(2.0, 0.0), vec2(13.0, 16.0)), egui::Color32::TRANSPARENT);
-            let m = c + vec2(4.0, 4.0);
-            match tool {
-                Tool::New => {
-                    let s = egui::Stroke::new(2.0, col(egui::Color32::from_rgb(0x2e, 0x9e, 0x3e)));
-                    p.line_segment([m - vec2(4.0, 0.0), m + vec2(4.0, 0.0)], s);
-                    p.line_segment([m - vec2(0.0, 4.0), m + vec2(0.0, 4.0)], s);
-                }
-                Tool::Delete => {
-                    let s = egui::Stroke::new(2.0, col(egui::Color32::from_rgb(0xd1, 0x34, 0x38)));
-                    p.line_segment([m - vec2(3.5, 3.5), m + vec2(3.5, 3.5)], s);
-                    p.line_segment([m + vec2(-3.5, 3.5), m + vec2(3.5, -3.5)], s);
-                }
-                _ => {
-                    p.line_segment([m + vec2(-5.0, 4.0), m + vec2(3.0, -4.0)], egui::Stroke::new(2.5, col(egui::Color32::from_rgb(0xe0, 0x8a, 0x1e))));
-                }
-            }
-        }
-        Tool::Up | Tool::Down => {
-            let (a, b) = if tool == Tool::Up { (-3.0, 3.0) } else { (3.0, -3.0) };
-            let pts = vec![egui::pos2(c.x, c.y + a * 1.3), egui::pos2(c.x + 5.0, c.y + b), egui::pos2(c.x - 5.0, c.y + b)];
-            p.add(egui::Shape::convex_polygon(pts, col(pal.text), egui::Stroke::NONE));
-        }
-    }
-    let clicked = resp.clicked();
-    resp.on_hover_text(tip);
-    enabled && clicked
+    let art = match tool {
+        Tool::New => Art::Add,
+        Tool::Delete => Art::Delete,
+        Tool::Edit => Art::Edit,
+        Tool::Group => Art::FolderAdd,
+        Tool::Up => Art::ArrowUp,
+        Tool::Down => Art::ArrowDown,
+    };
+    crate::iconui::tool(ui, vec2(24.0, 22.0), art, tip, enabled)
 }
 
 /// Haken in einer Tabellenzelle.
@@ -5154,7 +5076,7 @@ fn space_form(app: &mut App, ui: &mut egui::Ui, s: &mut SpaceDlg, h: f32) {
         s.selected = true;
     }
     // Mit Symbol sind die Knöpfe rechts breiter
-    let (bx, bw) = if crate::style::modern() { (378.0, 96.0) } else { (400.0, crate::style::BTN.0) };
+    let (bx, bw) = (378.0, 96.0);
     f.group(8.0, 72.0, bx - 19.0, 96.0, &tr("Options"));
     {
         let mut g = f.at(8.0, 72.0);
@@ -5359,7 +5281,7 @@ fn find_form(app: &mut App, ui: &mut egui::Ui, f: &mut FindDlg, actions: &mut Ve
             }
         }
     }
-    let (bx, bw) = if crate::style::modern() { (496.0, 84.0) } else { (505.0, 75.0) };
+    let (bx, bw) = (496.0, 84.0);
     if form.button_sized(bx, 28.0, bw, 25.0, Art::Search, &tr("Find"), !running) && app.panes[f.pane].connected() {
         let id = app.next_id;
         app.next_id += 1;
@@ -5474,7 +5396,7 @@ fn find_form(app: &mut App, ui: &mut egui::Ui, f: &mut FindDlg, actions: &mut Ve
     let bar = form.rect(0.0, 349.0, w, 29.0);
     form.ui.painter().rect_filled(bar, 0.0, pal.bg);
     // Lupe
-    lens(form.ui.painter(), egui::pos2(bar.left() + 13.5, bar.center().y + 0.5), 2.0);
+    lens(form.ui.painter(), egui::pos2(bar.left() + 13.5, bar.center().y + 0.5));
     let r = form.rect(26.0, 353.0, 556.0, 22.0);
     form.place(r, |ui| ui.add(egui::TextEdit::singleline(&mut f.filter).hint_text(tr("Search...")).desired_width(546.0).frame(crate::style::field_frame())));
     let sb = form.rect(0.0, 378.0, w, 19.0);

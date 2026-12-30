@@ -145,7 +145,10 @@ pub fn local_name(name: &str) -> String {
         s.push('_');
     }
     let stem = s.split('.').next().unwrap_or_default().to_ascii_uppercase();
-    let device = matches!(stem.as_str(), "CON" | "PRN" | "AUX" | "NUL") || (stem.len() == 4 && (stem.starts_with("COM") || stem.starts_with("LPT")) && stem.as_bytes()[3].is_ascii_digit());
+    let stem = stem.trim_end();
+    // COM1 bis LPT9 auch mit hochgestellter Ziffer
+    let port = stem.strip_prefix("COM").or_else(|| stem.strip_prefix("LPT")).is_some_and(|n| n.chars().count() == 1 && n.chars().all(|c| c.is_ascii_digit() || "¹²³".contains(c)));
+    let device = port || matches!(stem, "CON" | "PRN" | "AUX" | "NUL" | "CONIN$" | "CONOUT$");
     if device {
         s.insert(0, '_');
     }
@@ -1746,6 +1749,11 @@ mod tests {
         assert_eq!(local_name(r"C:\Windows\evil.dll"), "C__Windows_evil.dll");
         assert_eq!(local_name("datei.txt:stream"), "datei.txt_stream");
         assert_eq!(local_name("a/b"), "a_b");
+        for n in ["COM1", "lpt9.txt", "COM\u{b9}", "LPT\u{b3}.log", "conin$", "CONOUT$.x", "nul .txt"] {
+            assert_eq!(local_name(n), format!("_{n}"));
+        }
+        assert_eq!(local_name("COMX"), "COMX");
+        assert_eq!(local_name("com12"), "com12");
         assert_eq!(local_name(".."), "__");
         assert_eq!(local_name("."), "_");
         assert_eq!(local_name(""), "_");

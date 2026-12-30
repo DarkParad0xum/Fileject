@@ -6,7 +6,6 @@ use crate::iconui::Art;
 use egui::{vec2, Color32, RichText};
 use std::collections::HashMap;
 
-pub const HEAD_LINE: Color32 = Color32::from_rgb(0xf3, 0x9c, 0x3a);
 
 #[derive(Clone)]
 pub enum W {
@@ -176,13 +175,7 @@ pub fn heading(ui: &mut egui::Ui, text: &str) {
     let y = ui.cursor().top();
     let w = r.width().min(ui.available_width());
     let p = ui.painter();
-    let steps = 24;
-    for i in 0..steps {
-        let a = 1.0 - i as f32 / steps as f32;
-        let x0 = r.left() + w * i as f32 / steps as f32;
-        let x1 = r.left() + w * (i + 1) as f32 / steps as f32;
-        p.line_segment([egui::pos2(x0, y), egui::pos2(x1, y)], egui::Stroke::new(1.0, if crate::style::modern() { crate::style::pal().line } else { HEAD_LINE.gamma_multiply(a) }));
-    }
+    p.line_segment([egui::pos2(r.left(), y), egui::pos2(r.left() + w, y)], egui::Stroke::new(1.0, crate::style::pal().line));
     ui.add_space(4.0);
 }
 
@@ -193,11 +186,11 @@ fn tri(ui: &mut egui::Ui, state: Option<bool>, label: &str) -> egui::Response {
     let p = ui.painter();
     match state {
         None => {
-            p.rect_filled(b, 2.0, if crate::style::modern() { crate::style::pal().accent } else { Color32::from_rgb(0x00, 0x67, 0xc0) });
+            p.rect_filled(b, 2.0, crate::style::pal().accent);
             p.line_segment([egui::pos2(b.left() + 3.5, b.center().y), egui::pos2(b.right() - 3.5, b.center().y)], egui::Stroke::new(1.6, Color32::WHITE));
         }
         Some(true) => {
-            p.rect_filled(b, 2.0, if crate::style::modern() { crate::style::pal().accent } else { Color32::from_rgb(0x00, 0x67, 0xc0) });
+            p.rect_filled(b, 2.0, crate::style::pal().accent);
             p.line_segment([egui::pos2(b.left() + 3.0, b.center().y), egui::pos2(b.center().x - 1.0, b.bottom() - 3.5)], egui::Stroke::new(1.6, Color32::WHITE));
             p.line_segment([egui::pos2(b.center().x - 1.0, b.bottom() - 3.5), egui::pos2(b.right() - 3.0, b.top() + 3.5)], egui::Stroke::new(1.6, Color32::WHITE));
         }
@@ -386,12 +379,9 @@ pub fn render(ui: &mut egui::Ui, ws: &[W], v: &mut Vals, cx: &mut Ctx) {
                 ui.horizontal(|ui| {
                     let page = Color32::from_rgb(d[0], d[1], d[2]);
                     let theme = crate::style::theme_default(k);
-                    let mut c = match theme {
-                        Some(t) => crate::style::own_color(v.get(k), page).unwrap_or(t),
-                        None => v.get(k).and_then(color_of).unwrap_or(page),
-                    };
+                    let mut c = crate::style::own_color(v.get(k), page).unwrap_or(theme);
                     if ui.color_edit_button_srgba(&mut c).changed() {
-                        v.set(k, crate::style::color_value(c, page, theme.unwrap_or(page)));
+                        v.set(k, crate::style::color_value(c, page, theme));
                     }
                     ui.label(lit(l));
                 });
@@ -489,8 +479,8 @@ pub fn page_art(k: usize) -> Art {
 }
 
 /// Pfeilknopf im Kopf einer Liste.
-fn step(ui: &mut egui::Ui, art: Art, sign: &str, tip: &str) -> bool {
-    if crate::style::modern() { crate::iconui::tool(ui, vec2(22.0, 18.0), art, tip, true) } else { ui.small_button(sign).clicked() }
+fn step(ui: &mut egui::Ui, art: Art, tip: &str) -> bool {
+    crate::iconui::tool(ui, vec2(22.0, 18.0), art, tip, true)
 }
 
 /// Algorithm list with check boxes and up/down buttons; stored as "name=c,name=u" in order.
@@ -513,12 +503,12 @@ fn algo_list(ui: &mut egui::Ui, key: &str, title: &str, names: &[&str], n_on: us
                     let tw = (ui.available_width() - 52.0).max(20.0);
                     ui.allocate_ui_with_layout(vec2(tw, 18.0), egui::Layout::left_to_right(egui::Align::Center), |ui| { ui.set_width(tw); ui.add(egui::Label::new(RichText::new(lit(title)).family(egui::FontFamily::Name("bold".into()))).truncate()) });
                     ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
-                        if step(ui, Art::ArrowDown, "\u{25bc}", &tr("Move Down")) && sel + 1 < items.len() {
+                        if step(ui, Art::ArrowDown, &tr("Move Down")) && sel + 1 < items.len() {
                             items.swap(sel, sel + 1);
                             sel += 1;
                             changed = true;
                         }
-                        if step(ui, Art::ArrowUp, "\u{25b2}", &tr("Move Up")) && sel > 0 && sel < items.len() {
+                        if step(ui, Art::ArrowUp, &tr("Move Up")) && sel > 0 && sel < items.len() {
                             items.swap(sel, sel - 1);
                             sel -= 1;
                             changed = true;
@@ -547,24 +537,13 @@ fn algo_list(ui: &mut egui::Ui, key: &str, title: &str, names: &[&str], n_on: us
     }
 }
 
-/// The page frame of the preferences: dark title bar ("Group > Page") and a light page.
+/// The page frame of the preferences: title bar ("Group > Page") and a light page.
 pub fn page_frame(ui: &mut egui::Ui, title: &str, add: impl FnOnce(&mut egui::Ui)) {
     let (r, _) = ui.allocate_exact_size(vec2(ui.available_width(), 30.0), egui::Sense::hover());
     let p = ui.painter();
-    let modern = crate::style::modern();
-    let top = Color32::from_rgb(0x7a, 0x7a, 0x7a);
-    let bottom = Color32::from_rgb(0x52, 0x52, 0x52);
-    for i in 0..if modern { 0 } else { 30 } {
-        let t = i as f32 / 29.0;
-        let c = Color32::from_rgb(
-            (top.r() as f32 * (1.0 - t) + bottom.r() as f32 * t) as u8,
-            (top.g() as f32 * (1.0 - t) + bottom.g() as f32 * t) as u8,
-            (top.b() as f32 * (1.0 - t) + bottom.b() as f32 * t) as u8,
-        );
-        p.line_segment([egui::pos2(r.left(), r.top() + i as f32), egui::pos2(r.right(), r.top() + i as f32)], egui::Stroke::new(1.0, c));
-    }
-    p.line_segment([r.left_bottom(), r.right_bottom()], if modern { egui::Stroke::new(1.0, crate::style::pal().line) } else { egui::Stroke::new(2.0, HEAD_LINE) });
-    p.text(r.left_center() + vec2(6.0, 0.0), egui::Align2::LEFT_CENTER, title, egui::FontId::new(15.0, egui::FontFamily::Name("bold".into())), if modern { crate::style::pal().heading } else { Color32::WHITE });
+    let pal = crate::style::pal();
+    p.line_segment([r.left_bottom(), r.right_bottom()], egui::Stroke::new(1.0, pal.line));
+    p.text(r.left_center() + vec2(6.0, 0.0), egui::Align2::LEFT_CENTER, title, egui::FontId::new(15.0, egui::FontFamily::Name("bold".into())), pal.heading);
     egui::Frame::new().fill(crate::style::pal().page_bg).inner_margin(egui::Margin { left: 10, right: 10, top: 6, bottom: 10 }).show(ui, |ui| {
         let w = ui.available_width();
         ui.set_min_size(vec2(w, ui.available_height()));

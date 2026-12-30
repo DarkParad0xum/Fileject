@@ -753,6 +753,9 @@ fn menu(ui: &mut egui::Ui, ed: &mut TextEditor, keep: &mut bool) {
     let ctx = ui.ctx().clone();
     let item = |ui: &mut egui::Ui, art: Art, t: String, k: &str| ui.add(mi(art, t).shortcut_text(k.to_string())).clicked();
     egui::MenuBar::new().ui(ui, |ui| {
+        // Abstände wie in der Menüzeile des Hauptfensters
+        ui.spacing_mut().button_padding = vec2(7.0, 2.0);
+        ui.spacing_mut().item_spacing.x = 4.0;
         ui.menu_button(tr("&File").replace('&', ""), |ui| {
             if item(ui, Art::New, tr("New"), "") {
                 ed.guarded(After::New);
@@ -876,104 +879,23 @@ enum Tb {
 
 /// Symbol der Werkzeugleiste.
 fn tb_icon(p: &egui::Painter, r: egui::Rect, t: Tb, on: bool) {
-    if crate::style::modern() {
-        let art = match t {
-            Tb::Save => Art::Disk,
-            Tb::Reload => Art::Refresh,
-            Tb::Copy => Art::Copy,
-            Tb::Cut => Art::Cut,
-            Tb::Paste => Art::Paste,
-            Tb::Delete => Art::Delete,
-            Tb::SelectAll => Art::SelectAll,
-            Tb::Undo => Art::Undo,
-            Tb::Redo => Art::Redo,
-            Tb::Find => Art::Search,
-            Tb::Replace => Art::Replace,
-            Tb::FindNext => Art::FindNext,
-            Tb::Goto => Art::Goto,
-            Tb::Settings => Art::Gear,
-        };
-        return crate::iconui::paint(p, egui::Rect::from_center_size(r.center(), vec2(16.0, 16.0)), art, on);
-    }
-    let pal = crate::style::pal();
-    let c = r.center();
-    let g = |x: Color32| if on { x } else { pal.weak };
-    let blue = Color32::from_rgb(0x1e, 0x6f, 0xc8);
-    let blue = g(blue);
-    let dark = g(pal.text);
-    let s = |w: f32, col: Color32| egui::Stroke::new(w, col);
-    let sheet = |p: &egui::Painter, o: egui::Pos2| {
-        let rr = egui::Rect::from_min_size(o, vec2(9.0, 11.0));
-        p.rect(rr, 0.0, Color32::WHITE, s(1.0, dark), egui::StrokeKind::Inside);
+    let art = match t {
+        Tb::Save => Art::Disk,
+        Tb::Reload => Art::Refresh,
+        Tb::Copy => Art::Copy,
+        Tb::Cut => Art::Cut,
+        Tb::Paste => Art::Paste,
+        Tb::Delete => Art::Delete,
+        Tb::SelectAll => Art::SelectAll,
+        Tb::Undo => Art::Undo,
+        Tb::Redo => Art::Redo,
+        Tb::Find => Art::Search,
+        Tb::Replace => Art::Replace,
+        Tb::FindNext => Art::FindNext,
+        Tb::Goto => Art::Goto,
+        Tb::Settings => Art::Gear,
     };
-    match t {
-        Tb::Save => {
-            let rr = egui::Rect::from_center_size(c, vec2(13.0, 13.0));
-            p.rect(rr, 1.0, blue, egui::Stroke::NONE, egui::StrokeKind::Inside);
-            p.rect_filled(egui::Rect::from_min_size(rr.min + vec2(3.0, 1.0), vec2(7.0, 4.0)), 0.0, Color32::WHITE);
-            p.rect_filled(egui::Rect::from_min_size(rr.min + vec2(3.0, 8.0), vec2(7.0, 4.0)), 0.0, g(Color32::from_gray(0xdd)));
-        }
-        Tb::Reload => {
-            p.add(egui::Shape::Path(egui::epaint::PathShape::line((0..=18).map(|k| { let a = 0.6 + k as f32 * 0.28; c + vec2(a.cos() * 5.5, a.sin() * 5.5) }).collect(), s(2.0, g(Color32::from_rgb(0x2e, 0x9e, 0x3e))))));
-            p.add(egui::Shape::convex_polygon(vec![c + vec2(2.0, -8.5), c + vec2(6.5, -5.0), c + vec2(1.5, -2.5)], g(Color32::from_rgb(0x2e, 0x9e, 0x3e)), egui::Stroke::NONE));
-        }
-        Tb::Copy => {
-            sheet(p, c + vec2(-7.0, -7.0));
-            sheet(p, c + vec2(-2.0, -3.0));
-        }
-        Tb::Cut => {
-            p.line_segment([c + vec2(-4.0, -7.0), c + vec2(3.0, 4.0)], s(1.6, dark));
-            p.line_segment([c + vec2(4.0, -7.0), c + vec2(-3.0, 4.0)], s(1.6, dark));
-            p.circle_stroke(c + vec2(-4.0, 5.5), 2.5, s(1.5, blue));
-            p.circle_stroke(c + vec2(4.0, 5.5), 2.5, s(1.5, blue));
-        }
-        Tb::Paste => {
-            let rr = egui::Rect::from_center_size(c + vec2(-1.0, 1.0), vec2(11.0, 13.0));
-            p.rect(rr, 1.0, g(Color32::from_rgb(0xc8, 0x8a, 0x3c)), egui::Stroke::NONE, egui::StrokeKind::Inside);
-            sheet(p, c + vec2(-1.0, -2.0));
-        }
-        Tb::Delete => {
-            p.line_segment([c + vec2(-5.0, -5.0), c + vec2(5.0, 5.0)], s(2.2, dark));
-            p.line_segment([c + vec2(-5.0, 5.0), c + vec2(5.0, -5.0)], s(2.2, dark));
-        }
-        Tb::SelectAll => {
-            let rr = egui::Rect::from_center_size(c, vec2(14.0, 14.0));
-            p.rect(rr, 0.0, Color32::TRANSPARENT, s(1.5, blue), egui::StrokeKind::Inside);
-            p.text(c, egui::Align2::CENTER_CENTER, "a", egui::FontId::proportional(12.0), blue);
-        }
-        Tb::Undo | Tb::Redo => {
-            let dir = if t == Tb::Undo { -1.0 } else { 1.0 };
-            p.add(egui::Shape::Path(egui::epaint::PathShape::line((0..=12).map(|k| { let a = std::f32::consts::PI * (1.0 - k as f32 / 12.0); c + vec2(-dir * a.cos() * 5.0, -a.sin() * 5.0 + 3.0) }).collect(), s(2.0, blue))));
-            let tip = c + vec2(dir * 5.0, 3.0);
-            p.add(egui::Shape::convex_polygon(vec![tip + vec2(-dir * 3.0, -1.0), tip + vec2(dir * 0.5, 4.0), tip + vec2(dir * 3.5, -1.0)], blue, egui::Stroke::NONE));
-        }
-        Tb::Find | Tb::FindNext => {
-            p.circle_stroke(c + vec2(-2.0, -2.0), 4.5, s(1.8, dark));
-            p.line_segment([c + vec2(1.5, 1.5), c + vec2(6.0, 6.0)], s(2.4, dark));
-            if t == Tb::FindNext {
-                p.add(egui::Shape::convex_polygon(vec![c + vec2(3.0, -7.0), c + vec2(7.5, -4.0), c + vec2(3.0, -1.0)], blue, egui::Stroke::NONE));
-            }
-        }
-        Tb::Replace => {
-            p.text(c + vec2(-3.0, -3.0), egui::Align2::CENTER_CENTER, "ab", egui::FontId::proportional(9.0), dark);
-            p.text(c + vec2(3.0, 4.0), egui::Align2::CENTER_CENTER, "ac", egui::FontId::proportional(9.0), blue);
-        }
-        Tb::Goto => {
-            for k in 0..3 {
-                p.hline(c.x - 1.0..=c.x + 7.0, c.y - 4.0 + k as f32 * 4.0, s(1.5, dark));
-            }
-            p.add(egui::Shape::convex_polygon(vec![c + vec2(-7.0, -3.0), c + vec2(-2.0, 0.0), c + vec2(-7.0, 3.0)], blue, egui::Stroke::NONE));
-        }
-        Tb::Settings => {
-            let gold = g(Color32::from_rgb(0xf0, 0xb0, 0x20));
-            for k in 0..8 {
-                let a = k as f32 * std::f32::consts::PI / 4.0;
-                p.line_segment([c, c + vec2(a.cos() * 7.0, a.sin() * 7.0)], s(3.0, gold));
-            }
-            p.circle_filled(c, 5.0, gold);
-            p.circle_filled(c, 2.2, Color32::WHITE);
-        }
-    }
+    crate::iconui::paint(p, egui::Rect::from_center_size(r.center(), vec2(16.0, 16.0)), art, on)
 }
 
 fn tb_button(ui: &mut egui::Ui, t: Tb, tip: &str, on: bool) -> bool {

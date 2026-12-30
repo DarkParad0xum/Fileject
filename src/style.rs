@@ -1,13 +1,14 @@
-//! Look: white panes, Windows-like light controls, Segoe UI when the system has it.
+//! Aussehen: die Farben des laufenden Themes und der Stil der Widgets.
 
 use crate::iconui::{bt, Art};
 use egui::{Color32, Stroke};
+use frameject::look::{Theme, Tokens};
 use frameject::theme::{Choice, ThemeMode};
 use std::sync::OnceLock;
 
 pub static CTX: OnceLock<egui::Context> = OnceLock::new();
 
-/// Farben je Rolle, hell oder dunkel (Ansicht > Design).
+/// Farben je Rolle (Ansicht > Themes).
 #[derive(Clone, Copy, Debug, PartialEq)]
 pub struct Palette {
     /// Flächen: Dateilisten, Eingabefelder, Kopfzeilen der Listen
@@ -36,7 +37,6 @@ pub struct Palette {
     pub select_off_border: Color32,
     pub hover: Color32,
     pub hover_border: Color32,
-    pub pressed: Color32,
     pub accent: Color32,
     /// Kopf der Seitenliste und der Algorithmen-Listen
     pub header: Color32,
@@ -62,102 +62,47 @@ pub struct Palette {
     pub menu_border: Color32,
     /// Menüleiste, Werkzeugleiste, Pfadzeile, Spaltenköpfe
     pub chrome: Color32,
-    /// Leiste hinter den Reitern (nur Modern)
+    /// Leiste hinter den Reitern
     pub strip: Color32,
     /// Hintergrund von Menüs
     pub raised: Color32,
-    /// Liniensymbole (nur Modern)
+    /// Liniensymbole
     pub icon: Color32,
 }
 
-/// Die bisherigen, Windows-hellen Farben.
-pub const LIGHT: Palette = Palette {
-    surface: Color32::WHITE,
-    bg: Color32::from_gray(0xf3),
-    page_bg: Color32::from_rgb(0xfb, 0xfb, 0xfb),
-    text: Color32::BLACK,
-    head_text: Color32::from_gray(0x1e),
-    weak: Color32::from_gray(0x80),
-    note: Color32::from_gray(0x55),
-    border: Color32::from_gray(0xab),
-    split: Color32::from_rgb(0xa1, 0xa1, 0xa1),
-    line: Color32::from_gray(0xdd),
-    grid: Color32::from_rgb(0xee, 0xf5, 0xfe),
-    select: Color32::from_rgb(0xcc, 0xe8, 0xff),
-    select_border: Color32::from_rgb(0x99, 0xd1, 0xff),
-    select_off: Color32::from_rgb(0xd9, 0xd9, 0xd9),
-    select_off_border: Color32::from_gray(0xc2),
-    hover: Color32::from_rgb(0xe5, 0xf1, 0xfb),
-    hover_border: Color32::from_rgb(0xcc, 0xe4, 0xf7),
-    pressed: Color32::from_rgb(0xcc, 0xe4, 0xf7),
-    accent: Color32::from_rgb(0x00, 0x78, 0xd7),
-    header: Color32::from_rgb(0xdd, 0xe9, 0xf6),
-    heading: Color32::from_rgb(0x15, 0x2a, 0x8c),
-    danger: Color32::from_rgb(0xc0, 0x00, 0x00),
-    error_bg: Color32::from_rgb(0xff, 0xf1, 0xf0),
-    active_text: Color32::from_rgb(0x00, 0x50, 0xb0),
-    status_active: Color32::from_rgb(0xc9, 0xec, 0x52),
-    status_off: Color32::from_rgb(0xf5, 0xf5, 0xf5),
-    progress: Color32::from_rgb(0xbc, 0xe6, 0x8c),
-    scroll_thumb: Color32::from_gray(0xc0),
-    scroll_track: Color32::from_gray(0xf0),
-    button: Color32::from_gray(0xfd),
-    button_border: Color32::from_gray(0xd0),
-    combo_border: Color32::from_gray(0xd0),
-    combo_border_off: Color32::from_gray(0xe0),
-    control_hover: Color32::from_gray(0xf3),
-    control_pressed: Color32::from_gray(0xea),
-    menu_hover: Color32::from_gray(0xf0),
-    menu_border: Color32::from_gray(0xe0),
-    chrome: Color32::WHITE,
-    strip: Color32::from_rgb(0xdd, 0xe9, 0xf6),
-    raised: Color32::WHITE,
-    icon: Color32::from_gray(0x40),
-};
-
-/// Dunkel, fein abgestuft.
-pub const DARK: Palette = Palette {
-    surface: Color32::from_rgb(0x2a, 0x2c, 0x30),
-    bg: Color32::from_rgb(0x1e, 0x1f, 0x22),
-    page_bg: Color32::from_rgb(0x25, 0x27, 0x2a),
-    text: Color32::from_rgb(0xe5, 0xe7, 0xeb),
-    head_text: Color32::from_rgb(0xd1, 0xd5, 0xdb),
-    weak: Color32::from_rgb(0x9c, 0xa3, 0xaf),
-    note: Color32::from_rgb(0xa8, 0xae, 0xb8),
-    border: Color32::from_rgb(0x4a, 0x4e, 0x55),
-    split: Color32::from_rgb(0x4a, 0x4e, 0x55),
-    line: Color32::from_rgb(0x3c, 0x3f, 0x45),
-    grid: Color32::from_rgb(0x33, 0x36, 0x3b),
-    select: Color32::from_rgb(0x1f, 0x3b, 0x73),
-    select_border: Color32::from_rgb(0x4f, 0x8c, 0xff),
-    select_off: Color32::from_rgb(0x3a, 0x3d, 0x42),
-    select_off_border: Color32::from_rgb(0x55, 0x59, 0x60),
-    hover: Color32::from_rgb(0x26, 0x33, 0x4a),
-    hover_border: Color32::from_rgb(0x3a, 0x5a, 0x8a),
-    pressed: Color32::from_rgb(0x1f, 0x3b, 0x73),
-    accent: Color32::from_rgb(0x4f, 0x8c, 0xff),
-    header: Color32::from_rgb(0x26, 0x33, 0x4a),
-    heading: Color32::from_rgb(0x8a, 0xb4, 0xff),
-    danger: Color32::from_rgb(0xf8, 0x71, 0x71),
-    error_bg: Color32::from_rgb(0x4a, 0x24, 0x24),
-    active_text: Color32::from_rgb(0x7a, 0xb4, 0xff),
-    status_active: Color32::from_rgb(0x4d, 0x6e, 0x12),
-    status_off: Color32::from_rgb(0x2a, 0x2c, 0x30),
-    progress: Color32::from_rgb(0x3e, 0x6b, 0x24),
-    scroll_thumb: Color32::from_rgb(0x55, 0x59, 0x60),
-    scroll_track: Color32::from_rgb(0x25, 0x27, 0x2a),
-    button: Color32::from_rgb(0x36, 0x39, 0x3f),
-    button_border: Color32::from_rgb(0x5a, 0x5e, 0x66),
-    combo_border: Color32::from_rgb(0x5a, 0x5e, 0x66),
-    combo_border_off: Color32::from_rgb(0x44, 0x47, 0x4d),
-    control_hover: Color32::from_rgb(0x3e, 0x41, 0x47),
-    control_pressed: Color32::from_rgb(0x30, 0x33, 0x38),
-    menu_hover: Color32::from_rgb(0x3a, 0x3d, 0x42),
-    menu_border: Color32::from_rgb(0x44, 0x47, 0x4d),
-    chrome: Color32::from_rgb(0x2a, 0x2c, 0x30),
-    strip: Color32::from_rgb(0x26, 0x33, 0x4a),
-    raised: Color32::from_rgb(0x2a, 0x2c, 0x30),
-    icon: Color32::from_rgb(0xd1, 0xd5, 0xdb),
+/// Das dunkle "Klassisch". Frameject kennt es nur als Kennung, seine Farben gehören dem Programm.
+static CLASSIC: Theme = Theme {
+    id: frameject::theme::CLASSIC,
+    name: "Klassisch",
+    tokens: Tokens {
+        dark: true,
+        chrome: Color32::from_rgb(0x2a, 0x2c, 0x30),
+        strip: Color32::from_rgb(0x26, 0x33, 0x4a),
+        surface: Color32::from_rgb(0x2a, 0x2c, 0x30),
+        raised: Color32::from_rgb(0x2a, 0x2c, 0x30),
+        text: Color32::from_rgb(0xe5, 0xe7, 0xeb),
+        weak: Color32::from_rgb(0x9c, 0xa3, 0xaf),
+        icon: Color32::from_rgb(0xd1, 0xd5, 0xdb),
+        border: Color32::from_rgb(0x4a, 0x4e, 0x55),
+        button_border: Color32::from_rgb(0x5a, 0x5e, 0x66),
+        split: Color32::from_rgb(0x4a, 0x4e, 0x55),
+        line: Color32::from_rgb(0x3c, 0x3f, 0x45),
+        grid: Color32::from_rgb(0x33, 0x36, 0x3b),
+        select: Color32::from_rgb(0x1f, 0x3b, 0x73),
+        select_off: Color32::from_rgb(0x3a, 0x3d, 0x42),
+        hover: Color32::from_rgb(0x26, 0x33, 0x4a),
+        control_hover: Color32::from_rgb(0x3e, 0x41, 0x47),
+        control_pressed: Color32::from_rgb(0x4a, 0x4e, 0x55),
+        button: Color32::from_rgb(0x36, 0x39, 0x3f),
+        accent: Color32::from_rgb(0x4f, 0x8c, 0xff),
+        link: Color32::from_rgb(0x7a, 0xb4, 0xff),
+        danger: Color32::from_rgb(0xf8, 0x71, 0x71),
+        error_bg: Color32::from_rgb(0x4a, 0x24, 0x24),
+        progress: Color32::from_rgb(0x3e, 0x6b, 0x24),
+        scroll_thumb: Color32::from_rgb(0x55, 0x59, 0x60),
+        scroll_track: Color32::from_rgb(0x25, 0x27, 0x2a),
+        menu_border: Color32::from_rgb(0x44, 0x47, 0x4d),
+    },
 };
 
 /// Rollen des Programms aus den Farben eines Themes von Frameject.
@@ -180,7 +125,6 @@ const fn from_tokens(t: &frameject::look::Tokens) -> Palette {
         select_off_border: t.select_off,
         hover: t.hover,
         hover_border: t.control_hover,
-        pressed: t.control_pressed,
         accent: t.accent,
         header: t.strip,
         heading: t.text,
@@ -207,52 +151,37 @@ const fn from_tokens(t: &frameject::look::Tokens) -> Palette {
     }
 }
 
-fn palettes() -> &'static [Palette] {
-    static P: OnceLock<Vec<Palette>> = OnceLock::new();
-    P.get_or_init(|| frameject::look::THEMES.iter().map(|t| from_tokens(&t.tokens)).collect())
+/// Alle Themes mit ihren Farben, zuletzt das dunkle "Klassisch".
+fn looks() -> &'static [(&'static Theme, Palette)] {
+    static L: OnceLock<Vec<(&'static Theme, Palette)>> = OnceLock::new();
+    L.get_or_init(|| {
+        let mut all: Vec<_> = frameject::look::THEMES.iter().map(|t| (t, from_tokens(&t.tokens))).collect();
+        // Dialoge und Einstellungsseiten sind hier dunkler als Leisten und Listen
+        let (bg, page_bg) = (Color32::from_rgb(0x1e, 0x1f, 0x22), Color32::from_rgb(0x25, 0x27, 0x2a));
+        all.push((&CLASSIC, Palette { bg, page_bg, heading: Color32::from_rgb(0x8a, 0xb4, 0xff), ..from_tokens(&CLASSIC.tokens) }));
+        all
+    })
 }
 
-static DARK_MODE: std::sync::atomic::AtomicBool = std::sync::atomic::AtomicBool::new(false);
+/// Platz des laufenden Themes in [`looks`].
+static LOOK: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(0);
 
-pub fn is_dark() -> bool {
-    DARK_MODE.load(std::sync::atomic::Ordering::Relaxed)
-}
-
-/// Platz des Themes in `frameject::look::THEMES`, NO_THEME ist das klassische Aussehen.
-static THEME: std::sync::atomic::AtomicUsize = std::sync::atomic::AtomicUsize::new(NO_THEME);
-const NO_THEME: usize = usize::MAX;
-
-fn theme_index() -> Option<usize> {
-    let i = THEME.load(std::sync::atomic::Ordering::Relaxed);
-    (i < frameject::look::THEMES.len()).then_some(i)
-}
-
-/// Läuft ein Theme und nicht das klassische Aussehen?
-pub fn modern() -> bool {
-    theme_index().is_some()
+fn look() -> &'static (&'static Theme, Palette) {
+    &looks()[LOOK.load(std::sync::atomic::Ordering::Relaxed)]
 }
 
 /// Farben für die Bausteine aus `frameject::look`.
-pub fn tokens() -> &'static frameject::look::Tokens {
-    match theme_index() {
-        Some(i) => &frameject::look::THEMES[i].tokens,
-        None if is_dark() => &frameject::look::DARK,
-        None => &frameject::look::LIGHT,
-    }
+pub fn tokens() -> &'static Tokens {
+    &look().0.tokens
 }
 
-/// Helle bzw. dunkle Palette des klassischen Aussehens, mit einem Theme dessen Farben.
-pub fn light() -> &'static Palette {
-    theme_index().map_or(&LIGHT, |i| &palettes()[i])
+pub fn is_dark() -> bool {
+    tokens().dark
 }
 
-pub fn dark() -> &'static Palette {
-    theme_index().map_or(&DARK, |i| &palettes()[i])
-}
-
-/// Die Palette des eingestellten Aussehens.
+/// Die Palette des laufenden Themes.
 pub fn pal() -> &'static Palette {
-    if is_dark() { dark() } else { light() }
+    &look().1
 }
 
 /// Grund einer Leiste, je nach Wahl mit sanftem Verlauf.
@@ -276,17 +205,6 @@ pub fn store_choice(ini: &mut crate::data::Ini, c: &Choice) {
     ini.set("main", "Gloss", if c.gloss { "1" } else { "0" });
 }
 
-/// Eine Farbe aus Einstellungen > Farben: im Dunkelmodus gilt der gespeicherte Wert nur,
-/// wenn er vom hellen Standard abweicht (also selbst gewählt ist), sonst das dunkle
-/// Gegenstück.
-pub fn user_color(stored: Option<Color32>, light_default: Color32, dark_default: Color32, dark: bool) -> Color32 {
-    match stored {
-        Some(c) if c != light_default => c,
-        _ if dark => dark_default,
-        _ => light_default,
-    }
-}
-
 /// Selbst gewählte Farbe, sonst None. Einstellungen > OK speichert jede Farbe, auch die nie
 /// geänderten; was dem Standard der Seite entspricht, zählt darum nur, wenn es mit `#` als bewusst
 /// gewählt gespeichert ist (siehe [`color_value`]).
@@ -302,23 +220,10 @@ pub fn color_value(c: Color32, page_default: Color32, shown_default: Color32) ->
     format!("{mark}{:02X}{:02X}{:02X}", c.r(), c.g(), c.b())
 }
 
-/// Wie `user_color`, dazu der Standard der Farben-Seite: Hell gilt jede gespeicherte Farbe,
-/// dunkel nur eine, die weder dem Code- noch dem Seiten-Standard entspricht.
-pub fn theme_color(stored: Option<Color32>, page_default: Option<Color32>, light: Color32, dark_default: Color32, dark: bool) -> Color32 {
-    if !dark {
-        return stored.unwrap_or(light);
-    }
-    user_color(stored.filter(|c| Some(*c) != page_default), light, dark_default, true)
-}
-
-/// Was ein Theme für einen Eintrag der Seiten Farben, Graph und Editor nimmt, solange dort nichts
-/// selbst gewählt ist. None, wo die Standards der Seite gelten, also bei "Classic".
-pub fn theme_default(key: &str) -> Option<Color32> {
-    // Der Editor folgt auch dem dunklen Classic
-    if !modern() && !(is_dark() && key.starts_with("edit/")) {
-        return None;
-    }
-    color_in(pal(), is_dark(), key)
+/// Was das laufende Theme für einen Eintrag der Seiten Farben, Graph und Editor nimmt, solange dort
+/// nichts selbst gewählt ist.
+pub fn theme_default(key: &str) -> Color32 {
+    color_in(pal(), is_dark(), key).unwrap_or(pal().text)
 }
 
 fn color_in(p: &Palette, dark: bool, key: &str) -> Option<Color32> {
@@ -401,16 +306,10 @@ pub const TEXT: f32 = 12.5;
 /// Setzt das Aussehen für das Gerüst und alle Widgets; die selbst gezeichneten Teile holen ihre
 /// Farben über `pal()`.
 pub fn apply_theme(ctx: &egui::Context, choice: &Choice) {
-    let fp = choice.palette();
-    let dark = fp.dark;
-    DARK_MODE.store(dark, std::sync::atomic::Ordering::Relaxed);
-    let index = fp.look.and_then(|t| frameject::look::THEMES.iter().position(|o| o.id == t.id));
-    THEME.store(index.unwrap_or(NO_THEME), std::sync::atomic::Ordering::Relaxed);
-    let p = pal();
-    let own = match fp.look {
-        Some(_) => fp,
-        None => frameject::theme::Palette { menubar: p.chrome, panel: p.bg, bg: p.bg, text: p.text, text_weak: p.weak, ..fp },
-    };
+    let at = looks().iter().position(|l| l.0.id == choice.id()).unwrap_or(0);
+    LOOK.store(at, std::sync::atomic::Ordering::Relaxed);
+    let (p, dark) = (pal(), is_dark());
+    let own = frameject::theme::Palette { gloss: choice.gloss, ..frameject::theme::Palette::from_theme(looks()[at].0) };
     frameject::theme::apply(ctx, &own, choice.mode);
     // Eingabefelder wie bisher, ihre Rahmen kommen aus `field_frame`
     ctx.replace_widget_theme::<egui::widget_style::TextEditStyle>(egui::theme::DefaultStyle);
@@ -457,9 +356,7 @@ pub fn apply_theme(ctx: &egui::Context, choice: &Choice) {
     v.window_shadow = egui::epaint::Shadow { offset: [0, 8], blur: 24, spread: 0, color: Color32::from_black_alpha(if dark { 110 } else { 45 }) };
     v.popup_shadow = egui::epaint::Shadow { offset: [0, 4], blur: 14, spread: 0, color: Color32::from_black_alpha(if dark { 100 } else { 38 }) };
     v.window_stroke = Stroke::new(1.0, p.menu_border);
-    if modern() {
-        frameject::look::apply(&mut style, tokens());
-    }
+    frameject::look::apply(&mut style, tokens());
     // Abstände bleiben egui-Standard, daran ist das Layout ausgerichtet. Schrift wie in den anderen Programmen,
     // egui selbst nähme 13
     for t in [egui::TextStyle::Body, egui::TextStyle::Button] {
@@ -478,10 +375,10 @@ pub use frameject::look::{RADIUS_CONTROL, RADIUS_WINDOW};
 pub fn fluent_menu_style(style: &mut egui::Style) {
     let p = pal();
     egui::containers::menu::menu_style(style);
-    // Mit einem Theme stehen Symbol und Schrift da, wo das Gerüst sie in seinen Untermenüs hat
-    style.spacing.button_padding = if modern() { egui::vec2(4.0, 2.0) } else { egui::vec2(12.0, 3.0) };
-    style.spacing.interact_size.y = if modern() { 22.0 } else { 24.0 };
-    style.spacing.menu_margin = egui::Margin::same(if modern() { 2 } else { 4 });
+    // Symbol und Schrift stehen da, wo das Gerüst sie in seinen Untermenüs hat
+    style.spacing.button_padding = egui::vec2(4.0, 2.0);
+    style.spacing.interact_size.y = 22.0;
+    style.spacing.menu_margin = egui::Margin::same(2);
     style.spacing.item_spacing.y = 1.0;
     let v = &mut style.visuals;
     v.window_fill = p.raised;
@@ -554,17 +451,9 @@ pub fn dialog_body<R>(ui: &mut egui::Ui, art: Art, title: &str, closable: bool, 
     let (bg, fg) = frameject::dialog::caption_colors(&look);
     let p = ui.painter();
     p.add(frameject::theme::bar_rounded(bar, RADIUS_WINDOW, bg, &look));
-    // Mit Theme trägt jedes Fenster sein eigenes Symbol, "Classic" das Programmsymbol
-    let mut tx = 10.0;
     let at = egui::Rect::from_center_size(bar.left_center() + egui::vec2(18.0, 0.0), egui::vec2(16.0, 16.0));
-    if modern() {
-        crate::iconui::paint(p, at, art, true);
-        tx = 32.0;
-    } else if let Some(t) = app_icon(ui.ctx()) {
-        p.image(t.id(), at, egui::Rect::from_min_max(egui::pos2(0.0, 0.0), egui::pos2(1.0, 1.0)), Color32::WHITE);
-        tx = 32.0;
-    }
-    p.text(bar.left_center() + egui::vec2(tx, 0.0), egui::Align2::LEFT_CENTER, title, egui::FontId::proportional(12.0), fg);
+    crate::iconui::paint(p, at, art, true);
+    p.text(bar.left_center() + egui::vec2(32.0, 0.0), egui::Align2::LEFT_CENTER, title, egui::FontId::proportional(12.0), fg);
     let mut close = false;
     if closable {
         let xr = egui::Rect::from_min_max(egui::pos2(bar.max.x - 46.0, bar.min.y), bar.max);
@@ -606,23 +495,7 @@ impl TaskIcon {
 }
 
 pub fn task_icon(p: &egui::Painter, r: egui::Rect, icon: TaskIcon) {
-    if modern() {
-        return crate::iconui::paint(p, r, icon.art(), true);
-    }
-    let c = r.center();
-    let font = egui::FontId::proportional(r.height() * 0.62);
-    match icon {
-        TaskIcon::Question | TaskIcon::Info => {
-            p.circle_filled(c, r.width() / 2.0, Color32::from_rgb(0x00, 0x67, 0xc0));
-            let g = if icon == TaskIcon::Question { "?" } else { "i" };
-            p.text(c + egui::vec2(0.0, 0.5), egui::Align2::CENTER_CENTER, g, font, Color32::WHITE);
-        }
-        TaskIcon::Warning => {
-            let pts = vec![egui::pos2(c.x, r.top() + 2.0), egui::pos2(r.right(), r.bottom() - 2.0), egui::pos2(r.left(), r.bottom() - 2.0)];
-            p.add(egui::Shape::convex_polygon(pts, Color32::from_rgb(0xff, 0xc8, 0x3d), Stroke::new(1.0, Color32::from_rgb(0xc8, 0x8a, 0x00))));
-            p.text(c + egui::vec2(0.0, 3.0), egui::Align2::CENTER_CENTER, "!", font, Color32::BLACK);
-        }
-    }
+    crate::iconui::paint(p, r, icon.art(), true);
 }
 
 /// Innenteil eines Dialogs wie unter Windows: weißer Inhalt, darunter eine graue Leiste mit
@@ -704,20 +577,6 @@ fn ctx_item_spacing(ui: &egui::Ui) -> egui::Vec2 {
     ui.ctx().global_style().spacing.item_spacing
 }
 
-/// Windows-like edit box: white, thin grey border.
-/// Programmsymbol als Textur (für die Titelleisten der Dialoge).
-pub fn app_icon(ctx: &egui::Context) -> Option<egui::TextureHandle> {
-    static T: OnceLock<Option<egui::TextureHandle>> = OnceLock::new();
-    T.get_or_init(|| {
-        let img = image::load_from_memory_with_format(include_bytes!("../assets/fileject.png"), image::ImageFormat::Png).ok()?;
-        let img = img.resize(32, 32, image::imageops::FilterType::Triangle).into_rgba8();
-        let (w, h) = img.dimensions();
-        let ci = egui::ColorImage::from_rgba_unmultiplied([w as usize, h as usize], img.as_raw());
-        Some(ctx.load_texture("app_icon", ci, egui::TextureOptions::LINEAR))
-    })
-    .clone()
-}
-
 /// Dialoginhalt nach festen Koordinaten (Ursprung oben links).
 pub struct Form<'a> {
     pub ui: &'a mut egui::Ui,
@@ -774,7 +633,7 @@ impl<'a> Form<'a> {
     pub fn button_sized(&mut self, x: f32, y: f32, w: f32, h: f32, art: Art, text: &str, enabled: bool) -> bool {
         let (mut x, mut w) = (x, w);
         // Mit Symbol reicht die Grundbreite nicht jedem Text
-        if modern() && text != "..." {
+        if text != "..." {
             let off = self.o - self.ui.max_rect().min;
             let row = self.ui.scope_id().with(("knopfzeile", (off.y + y).round() as i32, off.x.round() as i32));
             (x, w) = crate::iconui::place_in_row(self.ui, row, x, w, text);
@@ -891,14 +750,12 @@ impl<'a> Form<'a> {
             let on = k == *sel;
             let r = if on { self.rect(tx - 2.0, y, tw + 4.0, 22.0) } else { self.rect(tx, y + 2.0, tw, 19.0) };
             let resp = self.ui.interact(r, self.ui.id().with(("tab", x as i32, y as i32, k)), egui::Sense::click());
-            let fill = if on { pal().page_bg } else if resp.hovered() { pal().hover } else if modern() { pal().strip } else { pal().bg };
+            let fill = if on { pal().page_bg } else if resp.hovered() { pal().hover } else { pal().strip };
             let p = self.ui.painter();
             p.rect(r, egui::CornerRadius { nw: 2, ne: 2, sw: 0, se: 0 }, fill, Stroke::new(1.0, pal().border), egui::StrokeKind::Inside);
             if on {
                 p.hline(r.x_range().shrink(1.0), r.bottom(), Stroke::new(2.0, pal().page_bg));
-                if modern() {
-                    frameject::look::mark(p, r, tokens());
-                }
+                frameject::look::mark(p, r, tokens());
             }
             p.text(r.center(), egui::Align2::CENTER_CENTER, l, font.clone(), pal().text);
             if resp.clicked() {
@@ -909,13 +766,13 @@ impl<'a> Form<'a> {
         (x + 4.0, y + 25.0)
     }
 
-    /// Fortschrittsbalken wie unter Windows (grün).
+    /// Fortschrittsbalken.
     pub fn progress(&mut self, x: f32, y: f32, w: f32, h: f32, frac: f32) {
         let r = self.rect(x, y, w, h);
         let p = self.ui.painter();
         p.rect(r, 0.0, Color32::from_gray(if is_dark() { 0x33 } else { 0xe6 }), Stroke::new(1.0, pal().border), egui::StrokeKind::Inside);
         let f = egui::Rect::from_min_size(r.min + egui::vec2(1.0, 1.0), egui::vec2((r.width() - 2.0) * frac.clamp(0.0, 1.0), r.height() - 2.0));
-        p.rect_filled(f, 0.0, if modern() { pal().accent } else { Color32::from_rgb(0x06, 0xb0, 0x25) });
+        p.rect_filled(f, 0.0, pal().accent);
     }
 }
 
@@ -923,7 +780,7 @@ pub fn field_frame() -> egui::Frame {
     egui::Frame::new()
         .fill(pal().surface)
         .stroke(Stroke::new(1.0, pal().button_border))
-        .corner_radius(if modern() { RADIUS_CONTROL } else { 0 })
+        .corner_radius(RADIUS_CONTROL)
         .inner_margin(egui::Margin { left: 4, right: 4, top: 3, bottom: 3 })
 }
 
@@ -971,36 +828,32 @@ mod tests {
         assert!(w(&tiny) <= 10.0 && tiny.starts_with('…'), "zu schmal: nur noch das Ende, {tiny}");
     }
 
+    /// Das dunkle "Klassisch" sieht aus wie jedes Theme, nur die Farben sind eigene.
     #[test]
-    fn light_palette_keeps_todays_colors() {
-        assert_eq!(LIGHT.surface, Color32::WHITE);
-        // Fensterhintergrund wie Windows 11 (vorher das klassische F0)
-        assert_eq!(LIGHT.bg, Color32::from_gray(0xf3));
-        assert_eq!(LIGHT.text, Color32::BLACK);
-        assert_eq!(LIGHT.select, Color32::from_rgb(0xcc, 0xe8, 0xff));
-        assert_eq!(LIGHT.status_active, Color32::from_rgb(0xc9, 0xec, 0x52));
-    }
-
-    #[test]
-    fn dark_palette_is_dark() {
-        let lum = |c: Color32| c.r() as u32 + c.g() as u32 + c.b() as u32;
-        assert!(lum(DARK.surface) < 3 * 0x40, "Fläche dunkel");
-        assert!(lum(DARK.text) > 3 * 0xc0, "Text hell");
-        assert!(lum(DARK.bg) < lum(DARK.surface) + 1, "Hintergrund nicht heller als Fläche");
-    }
-
-    #[test]
-    fn user_colors_survive_only_if_changed() {
-        let light_default = Color32::WHITE;
-        let dark_default = DARK.surface;
-        // nie geändert oder auf dem hellen Standard: im Dunkelmodus das dunkle Gegenstück
-        assert_eq!(user_color(None, light_default, dark_default, true), dark_default);
-        assert_eq!(user_color(Some(Color32::WHITE), light_default, dark_default, true), dark_default);
-        // selbst gewählt: bleibt in beiden Modi
-        let own = Color32::from_rgb(10, 20, 30);
-        assert_eq!(user_color(Some(own), light_default, dark_default, true), own);
-        assert_eq!(user_color(Some(own), light_default, dark_default, false), own);
-        assert_eq!(user_color(None, light_default, dark_default, false), light_default);
+    fn dark_classic_is_a_theme_with_readable_text() {
+        let ctx = egui::Context::default();
+        apply_theme(&ctx, &Choice::new(ThemeMode::Dark, "classic", true));
+        let fp = frameject::theme::current(&ctx);
+        assert_eq!((fp.look.map(|t| t.id), fp.dark, fp.gloss), (Some(frameject::theme::CLASSIC), true, true));
+        assert_eq!(fp.strip, CLASSIC.tokens.strip, "Fensterköpfe wie die Leiste der Reiter");
+        let (t, p) = (&CLASSIC.tokens, &looks().last().unwrap().1);
+        for (what, fg, bg) in [
+            ("Leiste", p.text, p.chrome),
+            ("Dialog", p.text, p.bg),
+            ("Liste", p.text, p.surface),
+            ("Auswahl", p.text, p.select),
+            ("Auswahl ohne Fokus", p.text, p.select_off),
+            ("Fortschritt", p.text, p.progress),
+            ("Nebentext", p.weak, p.chrome),
+            ("Nebentext im Reiter", p.weak, p.strip),
+            ("Überschrift", p.heading, p.page_bg),
+            ("Fehler", p.danger, p.surface),
+            ("Fehlerzeile", p.danger, p.error_bg),
+            ("farbiger Text", t.link, p.surface),
+        ] {
+            let c = frameject::look::contrast(fg, bg);
+            assert!(c >= 4.5, "{what}: {c:.2}");
+        }
     }
 
     #[test]
@@ -1016,7 +869,7 @@ mod tests {
         let (white, gray) = (Color32::WHITE, Color32::from_gray(0x45));
         let v = color_value(white, white, gray);
         assert_eq!(own_color(Some(&v), white), Some(white), "Weiß im dunklen Theme");
-        assert_eq!(color_value(white, white, white), "FFFFFF", "Classic hell speichert wie bisher");
+        assert_eq!(color_value(white, white, white), "FFFFFF", "ohne Marke, wo der Standard der Seite gilt");
         assert_eq!(color_value(gray, white, gray), "454545");
     }
 
@@ -1024,7 +877,7 @@ mod tests {
     fn themes_know_every_color_of_the_settings_pages() {
         let keys = crate::prefs::color_keys();
         assert!(keys.len() > 20, "{}", keys.len());
-        for (t, p) in frameject::look::THEMES.iter().zip(palettes()) {
+        for (t, p) in looks() {
             for k in &keys {
                 assert!(color_in(p, t.tokens.dark, k).is_some(), "{k}");
             }
@@ -1033,15 +886,5 @@ mod tests {
                 assert!(frameject::look::contrast(c, p.surface) >= 4.5, "{} {k}", t.id);
             }
         }
-    }
-
-    #[test]
-    fn light_mode_uses_any_stored_color() {
-        // Im hellen Modus gilt jede gespeicherte Farbe, auch wenn sie ein Standard ist
-        // (etwa F0F0F0 für die Offline-Liste von der Farben-Seite).
-        let stored = Color32::from_gray(0xf0);
-        assert_eq!(theme_color(Some(stored), Some(stored), Color32::WHITE, DARK.page_bg, false), stored);
-        // Im Dunkelmodus ist genau dieser Seiten-Standard nicht selbst gewählt.
-        assert_eq!(theme_color(Some(stored), Some(stored), Color32::WHITE, DARK.page_bg, true), DARK.page_bg);
     }
 }

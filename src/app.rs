@@ -32,15 +32,13 @@ pub struct Lasso {
 const DRAG_OUT_LIMIT: u64 = 100 * 1024 * 1024;
 /// So oft sieht das laufende Programm nach, ob eine Update-Prüfung fällig ist.
 const UPDATE_LOOK: std::time::Duration = std::time::Duration::from_secs(3600);
-pub const TOOLBAR_H: f32 = 38.0;
+pub const TOOLBAR_H: f32 = 34.0;
 pub const PATHBAR_H: f32 = 37.0;
-pub const PANE_STATUS_H: f32 = 37.0;
-/// Serverleiste unter der Pfadleiste.
-pub const SITEBAR_H: f32 = 22.0;
-/// Reiter im Design "Modern", über den Seiten und über Warteschlange und Protokoll.
+pub const PANE_STATUS_H: f32 = 24.0;
+/// Reiter über den Seiten und über Warteschlange und Protokoll.
 const TAB_H: f32 = 28.0;
 
-/// Reiter über einem unteren Bereich ("Modern"); gibt den Platz darunter zurück.
+/// Reiter über einem unteren Bereich; gibt den Platz darunter zurück.
 fn area_tab(ui: &egui::Ui, rect: Rect, art: Art, title: &str) -> Rect {
     let t = crate::style::tokens();
     let p = ui.painter_at(rect);
@@ -1285,18 +1283,9 @@ Zeile zwei
         }
     }
 
-    /// Farbe aus Einstellungen > Farben. `light`/`dark` sind die Standards je Design; eine
-    /// gespeicherte Farbe, die nur einem hellen Standard entspricht (dem im Code oder dem
-    /// der Einstellungsseite), zählt nicht als selbst gewählt.
-    pub fn color(&self, k: &str, light: Color32, dark: Color32) -> Color32 {
-        let (s, key) = Self::key(k);
-        let raw = self.settings.ini.get(s, key);
-        let page = crate::prefs::color_default(k);
-        if let Some(c) = crate::style::theme_default(k) {
-            return crate::style::own_color(raw, page.unwrap_or(light)).unwrap_or(c);
-        }
-        let stored = raw.and_then(crate::prefs::color_of);
-        crate::style::theme_color(stored, page, light, dark, crate::style::is_dark())
+    /// Farbe aus Einstellungen > Farben: die selbst gewählte, sonst die des Themes.
+    pub fn color(&self, k: &str) -> Color32 {
+        self.chosen_color(k).unwrap_or_else(|| crate::style::theme_default(k))
     }
 
     /// Selbst gewählte Farbe, None beim Standard der Seite.
@@ -4058,8 +4047,8 @@ impl App {
             let avail = ui.available_height();
             let on_top = self.num("ui/QSPos", 0) == 1;
             let panel = if on_top { egui::Panel::top("bottom") } else { egui::Panel::bottom("bottom") };
-            // Reiter ("Modern") gehen vom Platz ab, übereinander sind es zwei
-            let tabs = if !crate::style::modern() { 0.0 } else if self.show_queue && self.show_status && self.num("ui/QS", 0) == 1 { 2.0 } else { 1.0 };
+            // Reiter gehen vom Platz ab, übereinander sind es zwei
+            let tabs = if self.show_queue && self.show_status && self.num("ui/QS", 0) == 1 { 2.0 } else { 1.0 };
             let least = 60.0 + tabs * (TAB_H - 2.0);
             let h = share_size(avail, self.bottom_share, least).min((avail - 200.0).max(least));
             let r = panel
@@ -4781,17 +4770,10 @@ impl App {
             actions.push(Action::Activate(i));
         }
         // Trennlinie am rechten Rand der linken Seite
-        let modern = crate::style::modern();
-        if modern {
-            self.pane_tab(ui, i, actions);
-        }
+        self.pane_tab(ui, i, actions);
         self.toolbar(ui, i, actions);
         self.path_bar(ui, i, actions);
-        if !modern {
-            self.site_bar(ui, i);
-        }
-        let status_h = if modern { 24.0 } else { PANE_STATUS_H };
-        let list_h = (ui.available_height() - status_h).max(40.0);
+        let list_h = (ui.available_height() - PANE_STATUS_H).max(40.0);
         let (area, _) = ui.allocate_exact_size(vec2(ui.available_width(), list_h), Sense::hover());
         // Ansicht > Baum: links neben (vertikal) oder über (horizontal) der Liste
         let list_rect = if self.panes[i].show_tree {
@@ -4812,22 +4794,15 @@ impl App {
         self.panes[i].list_rect = list_rect;
         let mut child = ui.new_child(egui::UiBuilder::new().max_rect(list_rect).layout(egui::Layout::top_down(egui::Align::Min)));
         self.file_list(&mut child, i, actions);
-        // Pane status: summary and title on green when active.
-        let (srect, sresp) = ui.allocate_exact_size(vec2(ui.available_width(), status_h), Sense::click());
+        let (srect, sresp) = ui.allocate_exact_size(vec2(ui.available_width(), PANE_STATUS_H), Sense::click());
         let pane_name = self.panes[i].title();
         sresp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Pane, true, pane_name.clone()));
         let p = ui.painter();
         let active = self.active == i;
-        let (on, off) = (self.color("color/InfoActive", crate::style::light().status_active, crate::style::dark().status_active), self.color("color/InfoNormal", crate::style::light().status_off, crate::style::dark().status_off));
+        let (on, off) = (self.color("color/InfoActive"), self.color("color/InfoNormal"));
         p.rect_filled(srect, 0.0, if active { on } else { off });
         p.line_segment([srect.left_top(), srect.right_top()], Stroke::new(1.0, crate::style::pal().line));
-        let font = FontId::proportional(11.0);
-        if modern {
-            p.text(pos2(srect.left() + 8.0, srect.center().y), Align2::LEFT_CENTER, self.panes[i].summary(), font, crate::style::pal().weak);
-        } else {
-            p.text(pos2(srect.center().x, srect.top() + 11.0), Align2::CENTER_CENTER, self.panes[i].summary(), font.clone(), crate::style::pal().text);
-            p.text(pos2(srect.center().x, srect.top() + 27.0), Align2::CENTER_CENTER, self.panes[i].title(), font, crate::style::pal().text);
-        }
+        p.text(pos2(srect.left() + 8.0, srect.center().y), Align2::LEFT_CENTER, self.panes[i].summary(), FontId::proportional(11.0), crate::style::pal().weak);
         if sresp.clicked() {
             actions.push(Action::Activate(i));
         }
@@ -4843,8 +4818,7 @@ impl App {
         });
     }
 
-    /// Design "Modern": Reiter über der Seite mit Name und Verbindung, statt Serverleiste und
-    /// grüner Statusfläche. Die aktive Seite trägt oben einen Strich in der Akzentfarbe.
+    /// Reiter über der Seite mit Name und Verbindung. Die aktive Seite trägt oben einen Strich in der Akzentfarbe.
     fn pane_tab(&mut self, ui: &mut egui::Ui, i: usize, actions: &mut Vec<Action>) {
         let (rect, resp) = ui.allocate_exact_size(vec2(ui.available_width(), TAB_H), Sense::click());
         let computer = std::env::var("COMPUTERNAME").unwrap_or_default();
@@ -4871,86 +4845,31 @@ impl App {
         });
     }
 
-    /// Leiste unter der Pfadleiste: mit welchem Server diese Seite verbunden ist. Steht auf
-    /// beiden Seiten immer da, damit die Spaltenköpfe auf gleicher Höhe bleiben.
-    fn site_bar(&mut self, ui: &mut egui::Ui, i: usize) {
-        let (rect, resp) = ui.allocate_exact_size(vec2(ui.available_width(), SITEBAR_H), Sense::hover());
-        let computer = std::env::var("COMPUTERNAME").unwrap_or_default();
-        let (name, detail) = self.panes[i].site_line(&computer);
-        let pal = crate::style::pal();
-        let p = ui.painter_at(rect);
-        p.rect_filled(rect, 0.0, pal.header);
-        p.line_segment([rect.left_bottom() - vec2(0.0, 0.5), rect.right_bottom() - vec2(0.0, 0.5)], Stroke::new(1.0, pal.line));
-        // Name fett und Verbindungsdaten grau, zusammen mittig.
-        let bold = FontId::new(12.0, egui::FontFamily::Name("bold".into()));
-        let g_name = p.layout_no_wrap(name.clone(), bold, pal.text);
-        let g_detail = (!detail.is_empty()).then(|| p.layout_no_wrap(detail.clone(), FontId::proportional(11.5), pal.weak));
-        let gap = if g_detail.is_some() { 10.0 } else { 0.0 };
-        let total = g_name.size().x + gap + g_detail.as_ref().map(|g| g.size().x).unwrap_or(0.0);
-        let mut x = (rect.center().x - total / 2.0).max(rect.left() + 8.0);
-        let name_w = g_name.size().x;
-        p.galley(pos2(x, rect.center().y - g_name.size().y / 2.0), g_name, pal.text);
-        x += name_w + gap;
-        if let Some(g) = g_detail {
-            p.galley(pos2(x, rect.center().y - g.size().y / 2.0), g, pal.weak);
-        }
-        let label = if detail.is_empty() { name } else { format!("{name}  {detail}") };
-        resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Label, true, label.clone()));
-        resp.on_hover_text(label);
-    }
-
     fn toolbar(&mut self, ui: &mut egui::Ui, i: usize, actions: &mut Vec<Action>) {
         let (_, kt) = self.key_labels();
-        let (rect, tb) = ui.allocate_exact_size(vec2(ui.available_width(), if crate::style::modern() { 34.0 } else { TOOLBAR_H }), Sense::hover());
-        let modern = crate::style::modern();
+        let (rect, tb) = ui.allocate_exact_size(vec2(ui.available_width(), TOOLBAR_H), Sense::hover());
         let tb_name = format!("{} toolbar", self.panes[i].title());
         tb.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Toolbar, true, tb_name.clone()));
         let painter = ui.painter_at(rect);
         crate::style::bar(&painter, rect, crate::style::pal().chrome);
         painter.line_segment([rect.left_bottom() - vec2(0.0, 1.0), rect.right_bottom() - vec2(0.0, 1.0)], Stroke::new(1.0, crate::style::pal().line));
         let pane = &self.panes[i];
-        let mut x = rect.left() + 4.0;
-        let y = rect.top() + if modern { 3.0 } else { 2.0 };
-        if modern {
-            x = rect.left() + 6.0;
-        } else if !pane.is_remote() {
-            let g = painter.layout_no_wrap(tr("Local Browser"), FontId::proportional(14.0), crate::style::pal().weak);
-            let tr_rect = Rect::from_min_size(pos2(x + 2.0, rect.center().y - g.size().y / 2.0), g.size());
-            painter.galley(tr_rect.min, g, crate::style::pal().weak);
-            let resp = ui.interact(tr_rect, ui.id().with(("title", i)), Sense::click());
-            resp.context_menu(|ui| {
-                if ui.add(mi(Art::Hosts, trd("Site Manager"))).clicked() {
-                    actions.push(Action::Open(Dialog::site_manager_for(i)));
-                    ui.close();
-                }
-                if ui.add(mi(Art::Connect, trd("Quick Connect"))).clicked() {
-                    actions.push(Action::Open(Dialog::quick_for(i)));
-                    ui.close();
-                }
-            });
-            x = rect.left() + 120.0;
-        }
+        let mut x = rect.left() + 6.0;
+        let y = rect.top() + 3.0;
         let connected = pane.connected();
         let usable = pane.usable();
         let any_transfer = self.progress.is_some();
         let has_queue = !self.queue.is_empty();
         let btn = |ui: &mut egui::Ui, x: &mut f32, icon: Icon, enabled: bool, tip: String, toggled: bool| -> bool {
-            let side = if modern { 28.0 } else { 34.0 };
-            let r = Rect::from_min_size(pos2(*x, y), vec2(side, side));
-            *x += if modern { 31.0 } else { 38.5 };
+            let r = Rect::from_min_size(pos2(*x, y), vec2(28.0, 28.0));
+            *x += 31.0;
             let resp = ui.interact(r, ui.id().with(("tb", i, icon as u8, *x as i32)), if enabled { Sense::click() } else { Sense::hover() });
             let p = ui.painter();
-            if modern {
-                let pal = crate::style::pal();
-                if toggled || (enabled && resp.hovered()) {
-                    p.rect_filled(r, crate::style::RADIUS_CONTROL, if toggled { pal.control_pressed } else { pal.control_hover });
-                }
-            } else if toggled {
-                p.rect(r, 0.0, crate::style::pal().pressed, Stroke::new(1.0, crate::style::pal().accent), StrokeKind::Inside);
-            } else if enabled && resp.hovered() {
-                p.rect(r, 0.0, crate::style::pal().hover, Stroke::new(1.0, crate::style::pal().pressed), StrokeKind::Inside);
+            let pal = crate::style::pal();
+            if toggled || (enabled && resp.hovered()) {
+                p.rect_filled(r, crate::style::RADIUS_CONTROL, if toggled { pal.control_pressed } else { pal.control_hover });
             }
-            icons::draw(p, r.shrink(if modern { 4.0 } else { 1.0 }), icon, enabled);
+            icons::draw(p, r.shrink(4.0), icon, enabled);
             let clicked = resp.clicked();
             let name = tip.clone();
             resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, enabled, name.clone()));
@@ -4972,7 +4891,7 @@ impl App {
                 actions.push(Action::Abort);
             }
         }
-        if modern && pane.is_remote() {
+        if pane.is_remote() {
             frameject::look::tool_sep(&painter, &mut x, rect, crate::style::tokens());
         }
         if btn(ui, &mut x, Icon::Pause, any_transfer, format!("{}{}", tr("Pause once this file is done"), kt(KCmd::QueueStopAfter)), self.stop_after_current) {
@@ -4982,7 +4901,7 @@ impl App {
             actions.push(Action::QueueStart);
         }
         // Drop-down next to "transfer queue": queue actions.
-        let dd = Rect::from_min_size(pos2(x - 4.0, y), vec2(12.0, if modern { 28.0 } else { 34.0 }));
+        let dd = Rect::from_min_size(pos2(x - 4.0, y), vec2(12.0, 28.0));
         icons::dropdown(ui.painter(), dd.center(), has_queue);
         let dresp = ui.interact(dd, ui.id().with(("dd", i)), Sense::click());
         egui::Popup::menu(&dresp).show(|ui| {
@@ -5000,9 +4919,7 @@ impl App {
             }
         });
         x += 16.0;
-        if modern {
-            frameject::look::tool_sep(&painter, &mut x, rect, crate::style::tokens());
-        }
+        frameject::look::tool_sep(&painter, &mut x, rect, crate::style::tokens());
         let other_usable = self.panes[1 - i].usable() && (pane.is_remote() || self.panes[1 - i].is_remote());
         let can_transfer = usable && other_usable && !self.panes[i].sel.is_empty();
         if btn(ui, &mut x, Icon::Transfer, can_transfer, format!("{}{}", tr("Transfer Selected"), kt(KCmd::Transfer)), false) {
@@ -5011,9 +4928,7 @@ impl App {
         if btn(ui, &mut x, Icon::Refresh, usable, format!("{}{}", tr("Refresh"), kt(KCmd::Refresh)), false) {
             actions.push(Action::Refresh(i));
         }
-        if modern {
-            frameject::look::tool_sep(&painter, &mut x, rect, crate::style::tokens());
-        }
+        frameject::look::tool_sep(&painter, &mut x, rect, crate::style::tokens());
         // Haus (gedrückt) = lokaler Browser, Kugel = Remote Browser; ein Klick
         // schaltet die Seite um. So lassen sich auch links Server verbinden (FXP).
         if !pane.is_remote() {
@@ -5056,20 +4971,16 @@ impl App {
         let (_, kt) = self.key_labels();
         let (rect, _) = ui.allocate_exact_size(vec2(ui.available_width(), PATHBAR_H), Sense::hover());
         let p = ui.painter_at(rect);
-        p.line_segment([rect.left_bottom() - vec2(0.0, 1.0), rect.right_bottom() - vec2(0.0, 1.0)], Stroke::new(1.0, if crate::style::modern() { crate::style::pal().line } else { crate::style::pal().border }));
+        p.line_segment([rect.left_bottom() - vec2(0.0, 1.0), rect.right_bottom() - vec2(0.0, 1.0)], Stroke::new(1.0, crate::style::pal().line));
         let usable = self.panes[i].usable();
         let y = rect.top() + 7.0;
         let small = |ui: &mut egui::Ui, x: f32, icon: Icon, usable: bool, tip: String| -> bool {
             let r = Rect::from_min_size(pos2(x, y), vec2(22.0, 22.0));
             let resp = ui.interact(r, ui.id().with(("pb", i, icon as u8)), if usable { Sense::click() } else { Sense::hover() });
             if usable && resp.hovered() {
-                if crate::style::modern() {
-                    ui.painter().rect_filled(r, crate::style::RADIUS_CONTROL, crate::style::pal().control_hover);
-                } else {
-                    ui.painter().rect_filled(r, 0.0, crate::style::pal().hover);
-                }
+                ui.painter().rect_filled(r, crate::style::RADIUS_CONTROL, crate::style::pal().control_hover);
             }
-            icons::draw(ui.painter(), r.shrink(if crate::style::modern() { 3.0 } else { 2.0 }), icon, usable);
+            icons::draw(ui.painter(), r.shrink(3.0), icon, usable);
             let c = resp.clicked();
             let name = tip.clone();
             resp.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Button, usable, name.clone()));
@@ -5092,7 +5003,7 @@ impl App {
         }
         let combo = Rect::from_min_size(pos2(rect.left() + 85.0, rect.top() + 5.0), vec2(rect.width() - if shell { 114.0 } else { 89.0 }, 22.0));
         let border = if usable { crate::style::pal().combo_border } else { crate::style::pal().combo_border_off };
-        ui.painter().rect(combo, if crate::style::modern() { crate::style::RADIUS_CONTROL } else { 0 }, crate::style::pal().surface, Stroke::new(1.0, border), StrokeKind::Inside);
+        ui.painter().rect(combo, crate::style::RADIUS_CONTROL, crate::style::pal().surface, Stroke::new(1.0, border), StrokeKind::Inside);
         if !self.panes[i].is_remote() {
             icons::folder(ui.painter(), Rect::from_min_size(pos2(combo.left() + 5.0, combo.center().y - 7.0), vec2(14.0, 14.0)));
         }
@@ -5163,13 +5074,13 @@ impl App {
     fn file_list(&mut self, ui: &mut egui::Ui, i: usize, actions: &mut Vec<Action>) {
         let cols = self.columns(i);
         let rect = ui.max_rect();
-        let list_text = self.color("color/ListText", crate::style::light().text, crate::style::dark().text);
-        let marked_color = self.color("color/Marked", Color32::from_rgb(255, 0, 0), Color32::from_rgb(0xff, 0x6b, 0x6b));
+        let list_text = self.color("color/ListText");
+        let marked_color = self.color("color/Marked");
         // Optionen > Filter: Hervorheben und übersprungene Einträge
         let highlight = self.opt("filter/HighlightOn", true).then(|| self.settings.highlight());
         let skip_rules = if self.settings.ini.get_num("SkipList", "Enabled", 0) == 1 { crate::skip::decode_list(self.settings.ini.get_or("SkipList", "Entries", "")) } else { Vec::new() };
-        let skip_color = self.color("filter/SkipColor", Color32::from_gray(0x80), Color32::from_gray(0x90));
-        let list_bg = if self.panes[i].usable() { self.color("color/ListBg", crate::style::light().surface, crate::style::dark().surface) } else { self.color("color/ListBgOff", crate::style::light().surface, crate::style::dark().page_bg) };
+        let skip_color = self.color("filter/SkipColor");
+        let list_bg = if self.panes[i].usable() { self.color("color/ListBg") } else { self.color("color/ListBgOff") };
         let grid_lines = self.opt("browse/Grid", false);
         let focused = ui.input(|inp| inp.viewport().focused.unwrap_or(true));
         let active = self.active == i && focused && self.screenshot.is_none();
@@ -5761,7 +5672,7 @@ impl App {
     /// der Weg bis zum aktuellen Ordner und dessen Unterordner.
     fn tree_ui(&mut self, ui: &mut egui::Ui, i: usize, actions: &mut Vec<Action>) {
         let rect = ui.max_rect();
-        ui.painter().rect_filled(rect, 0.0, self.color("color/ListBg", crate::style::light().surface, crate::style::dark().surface));
+        ui.painter().rect_filled(rect, 0.0, self.color("color/ListBg"));
         let remote = self.panes[i].is_remote();
         let cur = self.panes[i].path.clone();
         if remote && !self.panes[i].usable() {
@@ -5909,14 +5820,13 @@ impl App {
     /// Ansicht > Grafik: Geschwindigkeitsverlauf mit Einstellungen > Grafik.
     fn graph_ui(&mut self, ui: &mut egui::Ui) {
         let rect = ui.max_rect();
-        let c = |k: &str, d: [u8; 3]| self.color(k, Color32::from_rgb(d[0], d[1], d[2]), Color32::from_rgb(d[0], d[1], d[2]));
         let (c_xfer, c_text, c_grid, c_border, c_graph_bg, c_bg) = (
-            c("Graph/C1", [0x80, 0x99, 0x00]),
-            c("Graph/C2", [0, 0, 0]),
-            c("Graph/C3", [0x66, 0x66, 0x66]),
-            c("Graph/C4", [0x66, 0x66, 0x66]),
-            c("Graph/C5", [255, 255, 255]),
-            c("Graph/C6", [240, 240, 240]),
+            self.color("Graph/C1"),
+            self.color("Graph/C2"),
+            self.color("Graph/C3"),
+            self.color("Graph/C4"),
+            self.color("Graph/C5"),
+            self.color("Graph/C6"),
         );
         let p = ui.painter_at(rect);
         p.rect_filled(rect, 0.0, c_bg);
@@ -5989,10 +5899,7 @@ impl App {
     }
 
     fn queue_ui(&mut self, ui: &mut egui::Ui, actions: &mut Vec<Action>) {
-        let mut rect = ui.max_rect();
-        if crate::style::modern() {
-            rect = area_tab(ui, rect, Art::Queue, &tr("Queue"));
-        }
+        let rect = area_tab(ui, ui.max_rect(), Art::Queue, &tr("Queue"));
         let painter = ui.painter_at(rect);
         let font = FontId::proportional(11.0);
         let w = rect.width();
@@ -6017,15 +5924,14 @@ impl App {
         };
         let header = Rect::from_min_size(rect.min, vec2(w, HEADER_H));
         painter.rect_filled(header, 0.0, crate::style::pal().chrome);
-        let dy = if crate::style::modern() { 0.0 } else { 2.0 };
         let mut x = rect.left();
         let mut edges = Vec::new();
         for (c, (t, right)) in titles.iter().enumerate() {
             let cr = Rect::from_min_size(pos2(x, header.top()), vec2(widths[c], HEADER_H));
             if *right {
-                painter.text(pos2(cr.right() - 6.0, cr.center().y + dy), Align2::RIGHT_CENTER, t, font.clone(), crate::style::pal().head_text);
+                painter.text(pos2(cr.right() - 6.0, cr.center().y), Align2::RIGHT_CENTER, t, font.clone(), crate::style::pal().head_text);
             } else {
-                painter.text(pos2(cr.left() + 6.0, cr.center().y + dy), Align2::LEFT_CENTER, t, font.clone(), crate::style::pal().head_text);
+                painter.text(pos2(cr.left() + 6.0, cr.center().y), Align2::LEFT_CENTER, t, font.clone(), crate::style::pal().head_text);
             }
             painter.line_segment([pos2(cr.right() - 0.5, header.top()), pos2(cr.right() - 0.5, header.bottom())], Stroke::new(1.0, crate::style::pal().line));
             let hr = ui.interact(cr, ui.id().with(("qhdr", c)), Sense::hover());
@@ -6152,10 +6058,7 @@ impl App {
     }
 
     fn log_ui(&mut self, ui: &mut egui::Ui, actions: &mut Vec<Action>) {
-        let mut rect = ui.max_rect();
-        if crate::style::modern() {
-            rect = area_tab(ui, rect, Art::Logbook, &tr("Status Window"));
-        }
+        let rect = area_tab(ui, ui.max_rect(), Art::Logbook, &tr("Status Window"));
         ui.painter().line_segment([rect.left_top(), rect.left_bottom()], Stroke::new(1.0, crate::style::pal().split));
         let fs = crate::style::LIST_FONT;
         let line_h = 15.0;
@@ -6170,14 +6073,14 @@ impl App {
         let mut open_data = false;
         // Preferences > Interface > Colors > Status Window.
         // Vorgaben für Einstellungen > Interface > Farben
-        let c_cmd = self.color("color/Command", crate::style::light().text, crate::style::dark().text);
-        let c_reply = self.color("color/Reply", Color32::from_rgb(0x00, 0x00, 0xff), Color32::from_rgb(0x7a, 0xb4, 0xff));
-        let c_reply2 = self.color("color/Reply2", Color32::from_rgb(0x00, 0x80, 0x00), Color32::from_rgb(0x6c, 0xd0, 0x6c));
-        let c_err = self.color("color/Error", Color32::from_rgb(0xff, 0x00, 0x00), Color32::from_rgb(0xf8, 0x71, 0x71));
-        let c_done = self.color("color/QDone", Color32::from_rgb(0x80, 0x00, 0x00), Color32::from_rgb(0xe8, 0xa0, 0x7a));
-        let c_info = self.color("color/Info", Color32::from_rgb(0x80, 0x00, 0x00), Color32::from_rgb(0xe8, 0xa0, 0x7a));
-        let c_url = self.color("color/Url", Color32::from_rgb(0xf0, 0x6a, 0x2a), Color32::from_rgb(0xf5, 0xa0, 0x60));
-        ui.painter().rect_filled(Rect::from_min_max(pos2(rect.left() + 1.0, rect.top()), rect.max), 0.0, self.color("color/LogBg", crate::style::light().surface, crate::style::dark().surface));
+        let c_cmd = self.color("color/Command");
+        let c_reply = self.color("color/Reply");
+        let c_reply2 = self.color("color/Reply2");
+        let c_err = self.color("color/Error");
+        let c_done = self.color("color/QDone");
+        let c_info = self.color("color/Info");
+        let c_url = self.color("color/Url");
+        ui.painter().rect_filled(Rect::from_min_max(pos2(rect.left() + 1.0, rect.top()), rect.max), 0.0, self.color("color/LogBg"));
         let mut area = egui::ScrollArea::vertical()
             .auto_shrink([false, false])
             // sonst nimmt egui mindestens 64 px und die letzte Zeile liegt unter dem Rand
@@ -6241,9 +6144,9 @@ impl App {
             });
         }
         let max_off = (out.content_size.y - out.inner_rect.height()).max(0.0);
-        // Klassischer Rollbalken
+        // Rollbalken
         let p = ui.painter();
-        p.rect_filled(bar, 0.0, if crate::style::modern() { crate::style::pal().scroll_track } else { crate::style::pal().bg });
+        p.rect_filled(bar, 0.0, crate::style::pal().scroll_track);
         let up = Rect::from_min_size(bar.min, vec2(bar_w, bar_w));
         let down = Rect::from_min_size(pos2(bar.left(), bar.bottom() - bar_w), vec2(bar_w, bar_w));
         for (r, dir, name) in [
@@ -6270,7 +6173,7 @@ impl App {
             let frac = out.inner_rect.height() / out.content_size.y;
             let h = (track.height() * frac).max(20.0);
             let y = track.top() + (track.height() - h) * (self.log_offset / max_off);
-            ui.painter().rect_filled(Rect::from_min_size(pos2(track.left(), y), vec2(track.width(), h)).shrink2(vec2(if crate::style::modern() { 2.5 } else { 0.0 }, 0.0)), if crate::style::modern() { 4.0 } else { 0.0 }, crate::style::pal().scroll_thumb);
+            ui.painter().rect_filled(Rect::from_min_size(pos2(track.left(), y), vec2(track.width(), h)).shrink2(vec2(2.5, 0.0)), 4.0, crate::style::pal().scroll_thumb);
         }
         if open_data {
             open_path(&self.paths.data_dir.to_string_lossy());
@@ -6318,10 +6221,10 @@ impl App {
                 let (old, all) = progress_fracs(pr.first_done, pr.done, pr.total);
                 let w = half - 4.0;
                 let bar = Rect::from_min_size(pos2(rect.left() + 2.0, rect.top() + 3.0), vec2(w * all, rect.height() - 6.0));
-                p.rect_filled(bar, 0.0, self.color("color/ProgNew", crate::style::light().progress, crate::style::dark().progress));
+                p.rect_filled(bar, 0.0, self.color("color/ProgNew"));
                 if old > 0.0 {
                     let o = Rect::from_min_size(bar.min, vec2(w * old, bar.height()));
-                    p.rect_filled(o, 0.0, self.color("color/ProgOld", crate::style::light().progress, crate::style::dark().progress));
+                    p.rect_filled(o, 0.0, self.color("color/ProgOld"));
                 }
             }
         }
@@ -6477,7 +6380,7 @@ pub fn show_menu(ui: &egui::Ui, id: egui::Id, width: f32, add: impl FnOnce(&mut 
 
 /// Spalte in "Sortieren nach", die aktuelle ist markiert.
 fn pick_sort(ui: &mut egui::Ui, on: bool, name: String) -> bool {
-    if crate::style::modern() { choice(ui, on, name).clicked() } else { ui.add(egui::Button::new(name).selected(on)).clicked() }
+    choice(ui, on, name).clicked()
 }
 
 /// Symbol zu einem Ziel in der Pfadauswahl: Arbeitsplatz, Laufwerk oder Ordner.
@@ -6896,23 +6799,16 @@ fn header_cell(ui: &egui::Ui, painter: &egui::Painter, cr: Rect, id: egui::Id, t
     let resp = ui.interact(cr.shrink2(vec2(4.0, 0.0)), id, Sense::click());
     if resp.hovered() {
         let pal = crate::style::pal();
-        painter.rect_filled(cr.shrink(0.5), 0.0, if crate::style::modern() { pal.control_hover } else { pal.hover });
+        painter.rect_filled(cr.shrink(0.5), 0.0, pal.control_hover);
     }
-    let modern = crate::style::modern();
-    let dy = if modern { 0.0 } else { 2.0 };
     let font = FontId::proportional(11.0);
     let shown = if right {
-        painter.text(pos2(cr.right() - 6.0, cr.center().y + dy), Align2::RIGHT_CENTER, title, font, crate::style::pal().head_text)
+        painter.text(pos2(cr.right() - 6.0, cr.center().y), Align2::RIGHT_CENTER, title, font, crate::style::pal().head_text)
     } else {
-        painter.text(pos2(cr.left() + 6.0, cr.center().y + dy), Align2::LEFT_CENTER, title, font, crate::style::pal().head_text)
+        painter.text(pos2(cr.left() + 6.0, cr.center().y), Align2::LEFT_CENTER, title, font, crate::style::pal().head_text)
     };
     if let Some(asc) = sort {
-        // "Modern": Pfeil neben dem Titel statt darüber
-        let at = match (modern, right) {
-            (false, _) => pos2(cr.center().x, cr.top() + 4.0),
-            (true, true) => pos2(shown.left() - 9.0, cr.center().y),
-            (true, false) => pos2(shown.right() + 9.0, cr.center().y),
-        };
+        let at = pos2(if right { shown.left() - 9.0 } else { shown.right() + 9.0 }, cr.center().y);
         icons::sort_arrow(painter, at, asc);
     }
     painter.line_segment([pos2(cr.right() - 0.5, cr.top()), pos2(cr.right() - 0.5, cr.bottom())], Stroke::new(1.0, crate::style::pal().line));

@@ -1,7 +1,6 @@
-//! Menüzeilen, Knöpfe und Fensterköpfe mit Symbol. Symbole gibt es nur mit einem Theme,
-//! "Classic" bleibt ohne.
+//! Menüzeilen, Knöpfe und Fensterköpfe mit Symbol.
 
-use egui::{vec2, Atom, Button, Color32, Rect, Response, Stroke, Ui};
+use egui::{vec2, Atom, Button, Color32, Rect, Response, Ui};
 pub use frameject::look::Art;
 
 /// Kantenlänge der Symbole in Menüs, Knöpfen und Fensterköpfen.
@@ -26,13 +25,13 @@ fn atom(art: Option<Art>) -> Atom<'static> {
 /// Menüeintrag mit Symbol links.
 pub fn mi(art: Art, text: impl Into<String>) -> Button<'static> {
     let text = text.into();
-    if crate::style::modern() { Button::new((atom(Some(art)), text)).gap(MENU_GAP) } else { Button::new(text) }
+    Button::new((atom(Some(art)), text)).gap(MENU_GAP)
 }
 
 /// Knopf in einem Dialog: Symbol am linken Rand, Schrift mittig im Rest.
 pub fn bt(art: Art, text: impl Into<String>) -> Button<'static> {
     let text = text.into();
-    if crate::style::modern() { Button::new((atom(Some(art)), Atom::grow(), text, Atom::grow())).gap(2.0) } else { Button::new(text) }
+    Button::new((atom(Some(art)), Atom::grow(), text, Atom::grow())).gap(2.0)
 }
 
 /// Mindestbreite eines Knopfes mit Symbol: Innenabstand, Symbol, Lücke, Schrift.
@@ -98,52 +97,33 @@ pub fn place_in_row(ui: &Ui, id: egui::Id, x: f32, w: f32, text: &str) -> (f32, 
     }
 }
 
-/// Knopf zum Durchsuchen: offener Ordner, in "Classic" drei Punkte.
+/// Knopf zum Durchsuchen: offener Ordner.
 pub fn browse() -> Button<'static> {
-    if crate::style::modern() { Button::new(atom(Some(Art::Open))) } else { Button::new("...") }
+    Button::new(atom(Some(Art::Open)))
 }
 
 /// Untermenü mit Symbol.
 pub fn sub(ui: &mut Ui, art: Art, text: impl Into<String>, add: impl FnOnce(&mut Ui)) {
-    if crate::style::modern() {
-        use egui::containers::menu::SubMenuButton;
-        SubMenuButton::from_button(mi(art, text).right_text(SubMenuButton::arrow_atom(None))).ui(ui, add);
-    } else {
-        ui.menu_button(text.into(), add);
-    }
+    use egui::containers::menu::SubMenuButton;
+    SubMenuButton::from_button(mi(art, text).right_text(SubMenuButton::arrow_atom(None))).ui(ui, add);
 }
 
-/// Eintrag einer Auswahl, von der genau einer gilt: Haken in der Symbolspalte, in "Classic"
-/// ein Optionsfeld.
+/// Eintrag einer Auswahl, von der genau einer gilt: Haken in der Symbolspalte.
 pub fn choice(ui: &mut Ui, on: bool, text: impl Into<String>) -> Response {
     let text = text.into();
-    if !crate::style::modern() {
-        return ui.radio(on, text);
-    }
     let r = ui.add(Button::new((atom(on.then_some(Art::Check)), text.clone())).gap(MENU_GAP));
     r.widget_info(|| egui::WidgetInfo::selected(egui::Role::RadioButton, ui.is_enabled(), on, text.clone()));
     r
 }
 
-/// Eintrag zum Ein- und Ausschalten: mit Theme das Symbol links und der Haken rechts, in
-/// "Classic" nur der Haken links wie in Windows 11, kein Kästchen. `true`, wenn geklickt.
+/// Eintrag zum Ein- und Ausschalten: Symbol links, Haken rechts. `true`, wenn geklickt.
 pub fn check_item(ui: &mut Ui, art: Art, on: bool, text: impl Into<String>, key: &str) -> bool {
     toggle(ui, atom(Some(art)), on, text.into(), key)
 }
 
 fn toggle(ui: &mut Ui, left: Atom<'static>, on: bool, text: String, key: &str) -> bool {
-    let r = if crate::style::modern() {
-        let b = Button::new((left, text.clone())).gap(MENU_GAP);
-        ui.add(if on { b.shortcut_text((key.to_string(), atom(Some(Art::Check)))) } else { b.shortcut_text(key.to_string()) })
-    } else {
-        let r = ui.add(Button::new(format!("      {text}")).shortcut_text(key.to_string()));
-        if on {
-            let c = egui::pos2(r.rect.left() + 17.0, r.rect.center().y);
-            let stroke = Stroke::new(1.6, crate::style::pal().text);
-            ui.painter().line(vec![c + vec2(-4.0, 0.0), c + vec2(-1.0, 3.5), c + vec2(5.0, -4.0)], stroke);
-        }
-        r
-    };
+    let b = Button::new((left, text.clone())).gap(MENU_GAP);
+    let r = ui.add(if on { b.shortcut_text((key.to_string(), atom(Some(Art::Check)))) } else { b.shortcut_text(key.to_string()) });
     r.widget_info(|| egui::WidgetInfo::selected(egui::Role::CheckBox, ui.is_enabled(), on, text.clone()));
     r.clicked()
 }
